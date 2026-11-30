@@ -14,7 +14,7 @@ import PostGrid from '@/components/blog/PostGrid'
 
 const CATEGORY_INTRO: Record<BlogCategory, string> = {
   'Visa Guides':
-    'Step-by-step visa guides for every major route — eligibility, documents, fees, processing times, and approval tips, verified against official embassy sources.',
+    'Step-by-step visa guides for every major route — eligibility, documents, fees, processing times, and approval tips, with links to official embassy sources.',
   'Country Guides':
     'Destination-by-destination travel and visa guides covering entry rules, requirements, and what to expect on arrival.',
   'Document Help':

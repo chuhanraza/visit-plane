@@ -120,9 +120,45 @@ export default function EditorialStandardsPage() {
             drafting assistant — <strong className="text-[#0f1419]">never the source of truth</strong>.
           </p>
           <p className="text-sm leading-relaxed text-gray-500">
-            No visa requirement is published on the strength of an AI answer alone. The authoritative
-            value always comes from the official government, embassy, or IATA source, confirmed by a
-            human before publication.
+            A route is only marked <strong className="text-[#0f1419]">verified</strong> when a human has
+            confirmed it against an official government, embassy, or IATA source. Verified routes are
+            never published on the strength of an AI answer alone.
+          </p>
+        </div>
+
+        {/* Verified vs not yet verified */}
+        <div className="mt-6 rounded-2xl border border-gray-100 bg-white p-8 shadow-sm">
+          <h2 className="mb-4 text-xl font-bold">Verified routes and routes we have not yet checked</h2>
+          <p className="text-sm leading-relaxed text-gray-500 mb-4">
+            VisitPlane covers tens of thousands of passport-to-destination routes, and we have not
+            manually checked all of them yet. Each route page says which kind it is:
+          </p>
+          <ul className="list-disc space-y-2 pl-5 text-sm leading-relaxed text-gray-500">
+            <li>
+              <strong className="text-[#0f1419]">Verified routes</strong> list the official government
+              source and the date we last checked it.
+            </li>
+            <li>
+              <strong className="text-[#0f1419]">Routes not yet independently verified</strong> are
+              labelled as such. Treat them as a starting point and confirm with the official source.
+            </li>
+          </ul>
+        </div>
+
+        {/* Affiliate links */}
+        <div className="mt-6 rounded-2xl border border-gray-100 bg-white p-8 shadow-sm">
+          <h2 className="mb-4 text-xl font-bold">Affiliate links and partners</h2>
+          <p className="text-sm leading-relaxed text-gray-500 mb-4">
+            VisitPlane is free to use. We earn a commission if you buy through some partner links, such
+            as travel insurance, flights, and, on selected verified eVisa pages, an optional private
+            visa-application service. These links are labelled <strong className="text-[#0f1419]">Sponsored</strong>{' '}
+            and never cost you extra.
+          </p>
+          <p className="text-sm leading-relaxed text-gray-500">
+            Partner links never change our visa requirements, fees, or verification labels. On pages
+            that show a private visa service, we always link the official government portal next to it
+            and say that the service charges its own fee on top of the government fee. VisitPlane is not
+            a government agency, embassy, or visa processor.
           </p>
         </div>
 

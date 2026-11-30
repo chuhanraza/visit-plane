@@ -80,7 +80,14 @@ export default function TripEssentials({
             const href = affiliateTrackingUrl(c.partner, { placement, destIso, routePassport: passportIso, source })
             return (
               <div key={key} className="flex flex-col rounded-2xl border border-gray-200 bg-gray-50/60 p-5">
-                <div className="text-2xl mb-2">{c.icon}</div>
+                <div className="mb-2 flex items-center justify-between">
+                  <span className="text-2xl">{c.icon}</span>
+                  {key === 'ivisa' && (
+                    <span className="rounded bg-slate-200 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-slate-700">
+                      Sponsored
+                    </span>
+                  )}
+                </div>
                 <h3 className="font-bold text-[#1F2937] text-sm mb-1">{c.label}</h3>
                 <p className="text-xs text-gray-500 leading-relaxed flex-1 mb-4">{c.desc}</p>
                 <div className="flex items-center justify-between gap-2 mt-auto">

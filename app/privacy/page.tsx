@@ -34,7 +34,7 @@ const sections = [
   },
   {
     title: '7. Advertising & Affiliate Links',
-    body: `We do not run banner advertising on VisitPlane and we do not sell your data to advertisers. Some pages contain affiliate links to partners such as travel insurance or flight providers; if you click one, the partner may set its own cookies and we may earn a commission. We do not allow third-party advertising networks to place tracking pixels on this site. Our goal is to provide useful information, not to monetize your attention.`,
+    body: `We do not run banner advertising on VisitPlane and we do not sell your data to advertisers. Some pages contain affiliate links to partners such as travel insurance providers, flight providers, or (on selected verified eVisa pages) an optional private visa-application service; if you click one, the partner may set its own cookies and we may earn a commission. We do not allow third-party advertising networks to place tracking pixels on this site. Our goal is to provide useful information, not to monetize your attention.`,
   },
   {
     title: '8. Data Security',

@@ -19,7 +19,7 @@ export async function generateMetadata({
   const name = tagFromSlug(tag)
   if (!name) return { title: 'Tag Not Found' }
   const canonical = `https://www.visitplane.com/blog/tag/${tag}`
-  const description = `Visa guides and travel articles tagged “${name}” — verified against official sources by the VisitPlane Editorial team.`
+  const description = `Visa guides and travel articles tagged “${name}” — from the VisitPlane Editorial team, with links to official sources.`
   return {
     title: `${name} — VisitPlane Visa Blog`,
     description: description.slice(0, 155),
