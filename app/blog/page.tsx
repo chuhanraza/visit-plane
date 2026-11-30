@@ -183,7 +183,7 @@ export default function BlogPage() {
                 Visa Guides for Every Passport
               </h1>
               <p className="mt-2 text-sm leading-relaxed sm:text-base" style={{ color: 'var(--vp-body)' }}>
-                Know exactly what documents, fees, and processing times to expect — for 197 countries, verified against official sources.
+                Know exactly what documents, fees, and processing times to expect — for 197 countries, with links to official sources.
               </p>
               <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs font-semibold uppercase tracking-wide" style={{ color: 'var(--vp-muted)' }}>
                 <span>{blogPosts.length}+ Guides</span>

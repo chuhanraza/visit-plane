@@ -13,7 +13,7 @@ const organizationSchema = {
   url: 'https://www.visitplane.com',
   logo: 'https://www.visitplane.com/logo-v2.png',
   description:
-    'Free visa requirements and travel tools for 197 countries — verified against official government and embassy sources.',
+    'Free visa requirements and travel tools for 197 countries, with links to official government sources.',
   founder: {
     '@type': 'Person',
     name: founder.name,
@@ -38,7 +38,7 @@ const VALUES = [
   {
     icon: '🎯',
     title: 'Accuracy First',
-    desc: 'We obsess over data quality. Every visa requirement is cross-referenced with official government sources before it goes live on VisitPlane.',
+    desc: 'We care about data quality. Routes we have checked show the official source and the date we checked it; routes we have not yet checked are labelled as such.',
   },
   {
     icon: '🌍',
@@ -120,9 +120,10 @@ export default function AboutPage() {
             </p>
             <p className="text-sm leading-relaxed text-gray-500">
               The goal is the tool he wished existed — one that gives you a clear answer in seconds,
-              covers 197 countries, and costs nothing to use. No account, no upsell, no agency fees.
-              Every route is verified against official government and embassy sources before it goes
-              live. Read exactly how on our{' '}
+              covers 197 countries, and costs nothing to use. No account and no fees from us. We earn
+              a commission only if you choose a clearly labelled partner link. Routes we have checked
+              link to the official government source and show the date we checked them; routes we have
+              not yet checked are labelled. Read exactly how on our{' '}
               <Link href="/editorial-standards" className="font-semibold text-teal-500 hover:text-teal-600 transition">
                 editorial standards page
               </Link>
