@@ -20,6 +20,12 @@ interface Props {
   heading?: string
   subheading?: string
   show?: Essential[]
+  /**
+   * Honesty layer for the iVisa card: plain-words note shown under the cards
+   * whenever 'ivisa' is visible. It must name the official government channel
+   * and fee, and say iVisa is a private service with its own service fee.
+   */
+  ivisaNote?: string
 }
 
 const CARDS: Record<Essential, { partner: AffiliatePartner; icon: string; label: string; desc: string; price: string; cta: string }> = {
@@ -49,7 +55,7 @@ const CARDS: Record<Essential, { partner: AffiliatePartner; icon: string; label:
 }
 
 export default function TripEssentials({
-  placement, source, destIso, passportIso,
+  placement, source, destIso, passportIso, ivisaNote,
   heading = 'Plan the rest of your trip',
   subheading = 'Once your visa is sorted, these are the essentials travelers book next.',
   show = ['insurance', 'esim', 'flights'],
@@ -88,6 +94,11 @@ export default function TripEssentials({
             )
           })}
         </div>
+        {ivisaNote && visible.includes('ivisa') && (
+          <p className="mt-4 rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-xs leading-relaxed text-amber-900">
+            {ivisaNote}
+          </p>
+        )}
         <p className="mt-4 text-[11px] text-gray-400 text-center leading-relaxed">
           Affiliate links — VisitPlane may earn a small commission at no extra cost to you.
           We only feature partners with ≥4★ Trustpilot ratings.

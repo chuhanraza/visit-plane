@@ -343,6 +343,10 @@ export default async function Template1Page({
   const maxStay        = verifiedReq?.max_stay_days ? `${verifiedReq.max_stay_days} days` : 'Check destination requirements'
   const appUrl         = verifiedReq?.application_url ?? OFFICIAL_VISA_PORTALS[destinationCountry.iso3]?.url
   const portalName     = OFFICIAL_VISA_PORTALS[destinationCountry.iso3]?.name ?? `${destinationName} Official Portal`
+  // iVisa offer: ONLY where an online eVisa really exists AND our requirement
+  // row is verified with at least one official source. Never on unverified or
+  // legacy-fallback data (iVisa terms forbid misleading claims).
+  const showIvisa = visaCategory === 'evisa' && !!verifiedReq && (verifiedReq.official_sources?.length ?? 0) > 0
   const documents: Array<{ name: string; detail: string; mandatory: boolean }> = verifiedReq?.required_documents ?? []
 
   // Intro paragraph — use Gemini-generated if available, else template
@@ -794,8 +798,11 @@ export default async function Template1Page({
               source={`/seo/req/${passportSlug}/${destinationSlug}`}
               destIso={destinationCountry.iso3.toLowerCase()}
               passportIso={passportCountry.iso3.toLowerCase()}
-              show={['insurance', 'flights']}
-              subheading={`${passportName} travelers to ${destinationName} sort these next — insurance may be required for some visa types, and flights are worth comparing before you book.`}
+              show={showIvisa ? ['ivisa', 'insurance', 'flights'] : ['insurance', 'flights']}
+              ivisaNote={showIvisa
+                ? `Applying for the ${destinationName} eVisa yourself on the official government portal${appUrl ? ` (${appUrl.replace(/^https?:\/\//, '').replace(/\/$/, '')})` : ''} costs ${fee} — you do not need a middleman. iVisa is a private company, not the government: it reviews your documents and supports you through the application, and charges its own service fee on top of the official fee. VisitPlane may earn a commission if you use it.`
+                : undefined}
+              subheading={`${passportName} travelers to ${destinationName} sort these next — ${showIvisa ? 'application help is optional, ' : ''}insurance may be required for some visa types, and flights are worth comparing before you book.`}
             />
 
             {/* FAQ */}
