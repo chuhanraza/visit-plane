@@ -122,9 +122,8 @@ export const AFFILIATE_PARTNERS: Record<AffiliatePartner, AffiliatePartnerConfig
     commission: 'Via Travelpayouts',
   },
   // Monetizes the "apply for X visa" intent we can't serve ourselves (we don't
-  // process visas). Apply at ivisa.com/affiliates; set NEXT_PUBLIC_IVISA_TRACKING_URL
-  // to the tracking link from the dashboard once approved. Until then /go/ivisa
-  // redirects to ivisa.com unattributed. Always show the official government
+  // process visas). APPROVED 1 Dec 2026 (20% of service fees; only on routes
+  // listed in src/lib/ivisa-routes.ts). Partner link: ivisa.com/?utm_source=visitplane. Always show the official government
   // channel + fee alongside any iVisa CTA (honesty layer).
   ivisa: {
     id: 'ivisa',
@@ -276,7 +275,9 @@ export function buildAffiliateUrl(
           ? tracking.replaceAll('{subId}', encodeURIComponent(subId))
           : tracking
       }
-      return 'https://www.ivisa.com/?utm_source=visitplane&utm_medium=referral'
+      // Approved partner link (iVisa, 1 Dec 2026). Can be overridden by
+      // NEXT_PUBLIC_IVISA_TRACKING_URL from the dashboard.
+      return 'https://www.ivisa.com/?utm_source=visitplane'
     }
 
     case 'airhelp': {

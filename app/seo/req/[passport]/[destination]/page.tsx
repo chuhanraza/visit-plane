@@ -18,6 +18,7 @@ import { PHASE_PRODUCTION_BUILD } from 'next/constants'
 import { COUNTRIES, BY_NATIONALITY, BY_SLUG, resolveCountry, OFFICIAL_VISA_PORTALS } from '@/lib/seo/countries'
 import type { VisaRequirement } from '@/components/visa/VisaRequirementsBlock'
 import TripEssentials from '@/components/affiliate/TripEssentials'
+import { ivisaOffersRoute } from '@/src/lib/ivisa-routes'
 
 // ── ISR ────────────────────────────────────────────────────────────────────────
 // 30-day edge cache per route (was 24h — the 197×197 param space regenerating
@@ -346,7 +347,9 @@ export default async function Template1Page({
   // iVisa offer: ONLY where an online eVisa really exists AND our requirement
   // row is verified with at least one official source. Never on unverified or
   // legacy-fallback data (iVisa terms forbid misleading claims).
+  // Also only on routes iVisa confirmed it offers (allowlist in src/lib/ivisa-routes.ts).
   const showIvisa = visaCategory === 'evisa' && !!verifiedReq && (verifiedReq.official_sources?.length ?? 0) > 0
+    && ivisaOffersRoute(passportCountry?.iso3, destinationCountry?.iso3)
   const documents: Array<{ name: string; detail: string; mandatory: boolean }> = verifiedReq?.required_documents ?? []
 
   // Intro paragraph — use Gemini-generated if available, else template
