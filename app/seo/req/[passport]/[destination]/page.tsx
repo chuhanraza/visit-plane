@@ -343,6 +343,9 @@ export default async function Template1Page({
   const fee            = verifiedReq ? feeDisplay(verifiedReq) : (primary?.pricing ?? 'Check official source')
   // 'Free' must read naturally in sentences (never "costs Free" / "Pay Free").
   const feeIsFree      = fee === 'Free'
+  // When the fee is not confirmed we say so, instead of "The fee is Check official source".
+  const feeKnown       = fee !== 'Check official source'
+  const feeText        = feeKnown ? fee : 'the fee shown on the official portal'
   const maxStay        = verifiedReq?.max_stay_days ? `${verifiedReq.max_stay_days} days` : 'Check destination requirements'
   const appUrl         = verifiedReq?.application_url ?? OFFICIAL_VISA_PORTALS[destinationCountry.iso3]?.url
   const portalName     = OFFICIAL_VISA_PORTALS[destinationCountry.iso3]?.name ?? `${destinationName} Official Portal`
@@ -391,7 +394,7 @@ export default async function Template1Page({
     {
       q: `Do ${passportName} citizens need a visa to visit ${destinationName}?`,
       a: verifiedReq
-        ? `${passportName} passport holders require a ${visaLabel} to enter ${destinationName}. ${visaCategory === 'visa_free' ? 'No visa application is needed.' : `${feeIsFree ? 'There is no government fee' : `The fee is ${fee}`} and processing takes ${processingTime}.`}`
+        ? `${passportName} passport holders require a ${visaLabel} to enter ${destinationName}. ${visaCategory === 'visa_free' ? 'No visa application is needed.' : `${feeIsFree ? 'There is no government fee' : feeKnown ? `The fee is ${fee}` : 'The fee is shown on the official portal'} and processing takes ${processingTime}.`}`
         : primary?.visa_type
         ? `${passportName} citizens need: ${primary.visa_type}. ${primary.processing_time ? `Processing time: ${primary.processing_time}.` : ''}`
         : `Verify current requirements at the official ${destinationName} immigration authority.`,
@@ -460,14 +463,14 @@ export default async function Template1Page({
       { n: 1, title: 'Prepare required documents', desc: `Before flying, prepare: valid passport (6+ months), return ticket, hotel booking, bank statement, and ${feeIsFree ? 'no fee is due' : fee !== 'Check official source' ? `exact fee of ${fee} in cash` : 'the visa fee in cash (local or USD)'}.` },
       { n: 2, title: 'Land and proceed to VOA counter', desc: `Follow signs to "Visa on Arrival" after landing in ${destinationName}. Queues can be long — allow 45–90 minutes for the process.` },
       { n: 3, title: 'Complete application form', desc: 'Fill out the form at the counter or kiosk. Write clearly and accurately. Any discrepancy with your passport causes delays.' },
-      { n: 4, title: feeIsFree ? 'No fee to pay' : 'Pay the visa fee', desc: feeIsFree ? 'There is no visa fee. Keep your passport and documents ready for the officer.' : `Pay ${fee} at the counter. Bring exact change or accept that you may not receive change. Some airports accept cards.` },
+      { n: 4, title: feeIsFree ? 'No fee to pay' : 'Pay the visa fee', desc: feeIsFree ? 'There is no visa fee. Keep your passport and documents ready for the officer.' : `Pay ${feeText} at the counter. Bring exact change or accept that you may not receive change. Some airports accept cards.` },
       { n: 5, title: 'Receive your visa stamp',    desc: `Your visa is stamped in your passport. Check the dates carefully before leaving the counter. You're authorized to stay ${maxStay}.` },
     ]
     if (visaCategory === 'evisa') return [
       { n: 1, title: 'Create your account',        desc: `Visit ${appUrl ?? 'the official eVisa portal'} and create an applicant account using your email. Use an email you check regularly — approvals arrive there.` },
       { n: 2, title: 'Fill in application form',   desc: `Complete the online form with your personal details, travel dates, and purpose. Match every field exactly with your passport.` },
       { n: 3, title: 'Upload documents',           desc: `Upload scanned copies of: passport data page (clear, no glare), recent passport photo (white background), and any additional required documents.` },
-      { n: 4, title: feeIsFree ? 'No fee to pay' : 'Pay the visa fee', desc: feeIsFree ? 'There is no visa fee. You still have to submit the application online before you travel. Keep your application reference number.' : `Pay ${fee} online using a credit or debit card. Keep the payment reference number.` },
+      { n: 4, title: feeIsFree ? 'No fee to pay' : 'Pay the visa fee', desc: feeIsFree ? 'There is no visa fee. You still have to submit the application online before you travel. Keep your application reference number.' : `Pay ${feeText} online using a credit or debit card. Keep the payment reference number.` },
       { n: 5, title: 'Wait for approval',          desc: `Processing takes ${processingTime}. You'll receive an approval email. Check spam folders. If no response after ${processingTime}, check your application status online.` },
       { n: 6, title: 'Print and travel',           desc: `Print your approved eVisa (or save it digitally). Present it at immigration on arrival in ${destinationName}. Some airports require a printed copy.` },
     ]
@@ -476,7 +479,7 @@ export default async function Template1Page({
       { n: 2, title: 'Book an appointment',         desc: `Schedule an appointment at the ${destinationName} embassy or an authorised Visa Application Centre (VFS Global / BLS International) in ${passportName}.` },
       { n: 3, title: 'Prepare your documents',     desc: `Gather all required documents. Missing even one document is grounds for rejection. Use the checklist above.` },
       { n: 4, title: 'Attend in person',           desc: `Attend your appointment with original documents. Dress professionally — first impressions can affect officer interactions.` },
-      { n: 5, title: feeIsFree ? 'Submit your application' : 'Pay the fee and submit', desc: feeIsFree ? 'There is no visa fee. Submit your application and keep the confirmation.' : `Pay the visa fee (${fee}) and submit your application. Keep the receipt.` },
+      { n: 5, title: feeIsFree ? 'Submit your application' : 'Pay the fee and submit', desc: feeIsFree ? 'There is no visa fee. Submit your application and keep the confirmation.' : `Pay the visa fee${feeKnown ? ` (${fee})` : ' shown on the official portal'} and submit your application. Keep the receipt.` },
       { n: 6, title: 'Wait for processing',        desc: `Processing takes ${processingTime}. Track your application online or via the VAC. Do not book non-refundable travel until your visa is approved.` },
       { n: 7, title: 'Collect your passport',      desc: `Collect your passport with the visa stamped, or arrange courier delivery. Check all details — name spelling, dates, number of entries.` },
     ]
