@@ -341,6 +341,8 @@ export default async function Template1Page({
   const categoryColors = visaCategoryColor(visaCategory)
   const processingTime = processHours(verifiedReq?.processing_min_hours, verifiedReq?.processing_max_hours, verifiedReq?.processing_label ?? primary?.processing_time)
   const fee            = verifiedReq ? feeDisplay(verifiedReq) : (primary?.pricing ?? 'Check official source')
+  // 'Free' must read naturally in sentences (never "costs Free" / "Pay Free").
+  const feeIsFree      = fee === 'Free'
   const maxStay        = verifiedReq?.max_stay_days ? `${verifiedReq.max_stay_days} days` : 'Check destination requirements'
   const appUrl         = verifiedReq?.application_url ?? OFFICIAL_VISA_PORTALS[destinationCountry.iso3]?.url
   const portalName     = OFFICIAL_VISA_PORTALS[destinationCountry.iso3]?.name ?? `${destinationName} Official Portal`
@@ -389,7 +391,7 @@ export default async function Template1Page({
     {
       q: `Do ${passportName} citizens need a visa to visit ${destinationName}?`,
       a: verifiedReq
-        ? `${passportName} passport holders require a ${visaLabel} to enter ${destinationName}. ${visaCategory === 'visa_free' ? 'No visa application is needed.' : `The fee is ${fee} and processing takes ${processingTime}.`}`
+        ? `${passportName} passport holders require a ${visaLabel} to enter ${destinationName}. ${visaCategory === 'visa_free' ? 'No visa application is needed.' : `${feeIsFree ? 'There is no government fee' : `The fee is ${fee}`} and processing takes ${processingTime}.`}`
         : primary?.visa_type
         ? `${passportName} citizens need: ${primary.visa_type}. ${primary.processing_time ? `Processing time: ${primary.processing_time}.` : ''}`
         : `Verify current requirements at the official ${destinationName} immigration authority.`,
@@ -455,17 +457,17 @@ export default async function Template1Page({
       { n: 4, title: 'Arrive and clear customs',  desc: `Present your passport at immigration. Your stay is typically authorized for ${maxStay}. Never overstay — fines and bans apply.` },
     ]
     if (visaCategory === 'visa_on_arrival') return [
-      { n: 1, title: 'Prepare required documents', desc: `Before flying, prepare: valid passport (6+ months), return ticket, hotel booking, bank statement, and ${fee !== 'Check official source' ? `exact fee of ${fee} in cash` : 'the visa fee in cash (local or USD)'}.` },
+      { n: 1, title: 'Prepare required documents', desc: `Before flying, prepare: valid passport (6+ months), return ticket, hotel booking, bank statement, and ${feeIsFree ? 'no fee is due' : fee !== 'Check official source' ? `exact fee of ${fee} in cash` : 'the visa fee in cash (local or USD)'}.` },
       { n: 2, title: 'Land and proceed to VOA counter', desc: `Follow signs to "Visa on Arrival" after landing in ${destinationName}. Queues can be long — allow 45–90 minutes for the process.` },
       { n: 3, title: 'Complete application form', desc: 'Fill out the form at the counter or kiosk. Write clearly and accurately. Any discrepancy with your passport causes delays.' },
-      { n: 4, title: 'Pay the visa fee',           desc: `Pay ${fee} at the counter. Bring exact change or accept that you may not receive change. Some airports accept cards.` },
+      { n: 4, title: feeIsFree ? 'No fee to pay' : 'Pay the visa fee', desc: feeIsFree ? 'There is no visa fee. Keep your passport and documents ready for the officer.' : `Pay ${fee} at the counter. Bring exact change or accept that you may not receive change. Some airports accept cards.` },
       { n: 5, title: 'Receive your visa stamp',    desc: `Your visa is stamped in your passport. Check the dates carefully before leaving the counter. You're authorized to stay ${maxStay}.` },
     ]
     if (visaCategory === 'evisa') return [
       { n: 1, title: 'Create your account',        desc: `Visit ${appUrl ?? 'the official eVisa portal'} and create an applicant account using your email. Use an email you check regularly — approvals arrive there.` },
       { n: 2, title: 'Fill in application form',   desc: `Complete the online form with your personal details, travel dates, and purpose. Match every field exactly with your passport.` },
       { n: 3, title: 'Upload documents',           desc: `Upload scanned copies of: passport data page (clear, no glare), recent passport photo (white background), and any additional required documents.` },
-      { n: 4, title: 'Pay the visa fee',           desc: `Pay ${fee} online using a credit or debit card. Keep the payment reference number.` },
+      { n: 4, title: feeIsFree ? 'No fee to pay' : 'Pay the visa fee', desc: feeIsFree ? 'There is no visa fee. You still have to submit the application online before you travel. Keep your application reference number.' : `Pay ${fee} online using a credit or debit card. Keep the payment reference number.` },
       { n: 5, title: 'Wait for approval',          desc: `Processing takes ${processingTime}. You'll receive an approval email. Check spam folders. If no response after ${processingTime}, check your application status online.` },
       { n: 6, title: 'Print and travel',           desc: `Print your approved eVisa (or save it digitally). Present it at immigration on arrival in ${destinationName}. Some airports require a printed copy.` },
     ]
@@ -474,7 +476,7 @@ export default async function Template1Page({
       { n: 2, title: 'Book an appointment',         desc: `Schedule an appointment at the ${destinationName} embassy or an authorised Visa Application Centre (VFS Global / BLS International) in ${passportName}.` },
       { n: 3, title: 'Prepare your documents',     desc: `Gather all required documents. Missing even one document is grounds for rejection. Use the checklist above.` },
       { n: 4, title: 'Attend in person',           desc: `Attend your appointment with original documents. Dress professionally — first impressions can affect officer interactions.` },
-      { n: 5, title: 'Pay the fee and submit',     desc: `Pay the visa fee (${fee}) and submit your application. Keep the receipt.` },
+      { n: 5, title: feeIsFree ? 'Submit your application' : 'Pay the fee and submit', desc: feeIsFree ? 'There is no visa fee. Submit your application and keep the confirmation.' : `Pay the visa fee (${fee}) and submit your application. Keep the receipt.` },
       { n: 6, title: 'Wait for processing',        desc: `Processing takes ${processingTime}. Track your application online or via the VAC. Do not book non-refundable travel until your visa is approved.` },
       { n: 7, title: 'Collect your passport',      desc: `Collect your passport with the visa stamped, or arrange courier delivery. Check all details — name spelling, dates, number of entries.` },
     ]
@@ -803,7 +805,7 @@ export default async function Template1Page({
               passportIso={passportCountry.iso3.toLowerCase()}
               show={showIvisa ? ['ivisa', 'insurance', 'flights'] : ['insurance', 'flights']}
               ivisaNote={showIvisa
-                ? `Applying for the ${destinationName} eVisa yourself on the official government portal${appUrl ? ` (${appUrl.replace(/^https?:\/\//, '').replace(/\/$/, '')})` : ''} costs ${fee} — you do not need a middleman. iVisa is a private company, not the government: it reviews your documents and supports you through the application, and charges its own service fee on top of the official fee. VisitPlane may earn a commission if you use it.`
+                ? `Applying for the ${destinationName} eVisa yourself on the official government portal${appUrl ? ` (${appUrl.replace(/^https?:\/\//, '').replace(/\/$/, '')})` : ''} ${feeIsFree ? 'has no government fee' : `costs ${fee}`} — you do not need a middleman. iVisa is a private company, not the government: it reviews your documents and supports you through the application, and charges its own service fee on top of any official fee. VisitPlane may earn a commission if you use it.`
                 : undefined}
               subheading={`${passportName} travelers to ${destinationName} sort these next — ${showIvisa ? 'application help is optional, ' : ''}insurance may be required for some visa types, and flights are worth comparing before you book.`}
             />
