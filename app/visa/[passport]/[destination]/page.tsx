@@ -1,4 +1,4 @@
-import { createClient } from '@supabase/supabase-js'
+import { getPublicClient } from '@/lib/supabase/public'
 import { clampTitle, clampDesc } from '@/lib/seo/clamp'
 import type { Metadata } from 'next'
 import { notFound, permanentRedirect } from 'next/navigation'
@@ -102,10 +102,9 @@ function titleName(name: string): string {
 
 // ─── Supabase ──────────────────────────────────────────────────────────────────
 function getSupabase() {
-  return createClient(
-    process.env.NEXT_PUBLIC_SUPABASE_URL!,
-    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!,
-  )
+  // Shared singleton (autoRefreshToken off) — a new client per call leaked a
+  // GoTrue refresh timer + the whole client graph on every query.
+  return getPublicClient()
 }
 
 async function fetchOtherPassports(destinationName: string, excludePassport: string): Promise<string[]> {

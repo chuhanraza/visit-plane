@@ -19,6 +19,10 @@ const withSerwist = (cfg) => cfg; // passthrough — PWA disabled, no functional
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // Cap the in-memory ISR cache at 10 MB (default 50 MB). Pages still persist to
+  // disk under .next/server/app, so this only trims RAM. (Memory-leak hunt, 5 Dec 2026.)
+  cacheMaxMemorySize: 10 * 1024 * 1024,
+
   // `eslint.ignoreDuringBuilds` was REMOVED in Next.js 16 along with `next lint`
   // (see node_modules/next/dist/docs/.../config/03-eslint.md, "next lint removal":
   // "the eslint option in your Next config file is no longer needed and can be

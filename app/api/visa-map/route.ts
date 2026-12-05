@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server'
-import { createClient } from '@supabase/supabase-js'
+import { getPublicClient } from '@/lib/supabase/public'
 
 function bucketVisa(raw: string): 'free' | 'arrival' | 'required' {
   const v = (raw || '').toLowerCase().trim()
@@ -40,10 +40,7 @@ export async function GET(req: NextRequest) {
     return NextResponse.json({ error: 'Missing passport query param' }, { status: 400 })
   }
 
-  const supabase = createClient(
-    process.env.NEXT_PUBLIC_SUPABASE_URL!,
-    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!,
-  )
+  const supabase = getPublicClient()
 
   const { data, error } = await supabase
     .from('destinations')

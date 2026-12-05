@@ -3,7 +3,7 @@
 import { useState, useEffect, useCallback } from 'react'
 import Link from 'next/link'
 import Image from 'next/image'
-import { createClient } from '@supabase/supabase-js'
+import { getPublicClient } from '@/lib/supabase/public'
 import { motion, AnimatePresence } from 'framer-motion'
 import { useUserCountry } from '@/hooks/useUserCountry'
 import CountrySelect from '@/components/CountrySelect'
@@ -11,10 +11,9 @@ import ToolBreadcrumb from '@/components/ToolBreadcrumb'
 
 // ─── Supabase ─────────────────────────────────────────────────────────────────
 function getSupabase() {
-  return createClient(
-    process.env.NEXT_PUBLIC_SUPABASE_URL!,
-    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!,
-  )
+  // Shared singleton (autoRefreshToken off) — a new client per call leaked a
+  // GoTrue refresh timer + the whole client graph on every query.
+  return getPublicClient()
 }
 
 // ─── Visa-type bucketing (matches real DB labels) ────────────────────────────

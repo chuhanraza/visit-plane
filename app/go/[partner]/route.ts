@@ -13,7 +13,7 @@
  */
 
 import { NextRequest, NextResponse } from 'next/server'
-import { createClient } from '@supabase/supabase-js'
+import { createClient, type SupabaseClient } from '@supabase/supabase-js'
 import { createHash } from 'crypto'
 import {
   buildAffiliateUrl,
@@ -23,11 +23,18 @@ import {
 } from '@/src/lib/affiliates'
 
 // ─── Supabase service client (bypasses RLS, server-only) ─────────────────────
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+let _svc: SupabaseClient<any, 'public', any> | null = null
 function getSupabase() {
-  return createClient(
-    process.env.NEXT_PUBLIC_SUPABASE_URL!,
-    process.env.SUPABASE_SERVICE_ROLE_KEY ?? process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
-  )
+  // Singleton: a new client per click leaked a GoTrue refresh timer each time.
+  if (!_svc) {
+    _svc = createClient(
+      process.env.NEXT_PUBLIC_SUPABASE_URL!,
+      process.env.SUPABASE_SERVICE_ROLE_KEY ?? process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!,
+      { auth: { autoRefreshToken: false, persistSession: false, detectSessionInUrl: false } },
+    )
+  }
+  return _svc
 }
 
 // ─── Bot/crawler detection ─────────────────────────────────────────────────

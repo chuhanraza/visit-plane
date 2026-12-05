@@ -9,6 +9,7 @@
  * admin guard use lib/supabase/admin.ts.
  */
 import { createClient, type SupabaseClient } from '@supabase/supabase-js'
+import { resilientFetch } from '@/src/lib/resilient-fetch'
 
 let cached: SupabaseClient | null = null
 
@@ -20,7 +21,8 @@ export function getPublicClient(): SupabaseClient {
     throw new Error('Supabase public env vars are not configured')
   }
   cached = createClient(url, key, {
-    auth: { autoRefreshToken: false, persistSession: false },
+    auth: { autoRefreshToken: false, persistSession: false, detectSessionInUrl: false },
+    global: { fetch: resilientFetch },
   })
   return cached
 }
