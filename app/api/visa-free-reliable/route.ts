@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server'
-import { createClient } from '@supabase/supabase-js'
+import { getPublicClient } from '@/lib/supabase/public'
 import { getVerifiedVisaFree, type VisaFreeKind } from '@/lib/data/visaFreeVerified'
 
 export const dynamic = 'force-dynamic'
@@ -103,10 +103,7 @@ export async function GET(req: NextRequest) {
   }
 
   // ── Tier 2: conservative guardrail over the live (unverified) table ────────
-  const supabase = createClient(
-    process.env.NEXT_PUBLIC_SUPABASE_URL!,
-    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!,
-  )
+  const supabase = getPublicClient()
 
   const { data, error } = await supabase
     .from('destinations')

@@ -3,7 +3,7 @@
 import { useState, useEffect } from 'react'
 import { useRouter } from 'next/navigation'
 import Link from 'next/link'
-import { createClient } from '@supabase/supabase-js'
+import { getPublicClient } from '@/lib/supabase/public'
 import { motion, useInView, AnimatePresence, type Variants } from 'framer-motion'
 import { useRef } from 'react'
 import { useUserCountry } from '@/hooks/useUserCountry'
@@ -19,10 +19,9 @@ import { getAuthor } from '@/lib/data/authors'
 
 // ─── Supabase ─────────────────────────────────────────────────────────────────
 function getSupabase() {
-  return createClient(
-    process.env.NEXT_PUBLIC_SUPABASE_URL!,
-    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!,
-  )
+  // Shared singleton (autoRefreshToken off) — a new client per call leaked a
+  // GoTrue refresh timer + the whole client graph on every query.
+  return getPublicClient()
 }
 
 function nameToSlug(name: string) { return encodeURIComponent(name) }

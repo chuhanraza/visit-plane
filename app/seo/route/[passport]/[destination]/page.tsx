@@ -12,8 +12,7 @@
  */
 import Link from 'next/link'
 import { clampTitle, clampDesc } from '@/lib/seo/clamp'
-import { createClient } from '@supabase/supabase-js'
-import { resilientFetch } from '@/src/lib/resilient-fetch'
+import { getPublicClient } from '@/lib/supabase/public'
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import VisaRequirementsBlock, { type VisaRequirement } from '@/components/visa/VisaRequirementsBlock'
@@ -68,11 +67,9 @@ function resolveCountry(slug: string): string {
 }
 
 function getSupabase() {
-  return createClient(
-    process.env.NEXT_PUBLIC_SUPABASE_URL!,
-    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!,
-    { global: { fetch: resilientFetch } },
-  )
+  // Shared singleton (autoRefreshToken off) — a new client per call leaked a
+  // GoTrue refresh timer + the whole client graph on every query.
+  return getPublicClient()
 }
 
 // Returns `ok` so the caller can tell "pair genuinely has no rows" (real 404)

@@ -52,16 +52,17 @@ export async function resilientFetch(input: RequestInfo | URL, init?: RequestIni
   for (let i = 0; i < TRIES; i++) {
     try {
       const res = await fetch(input, { ...init, signal: AbortSignal.timeout(TIMEOUT_MS) })
-      if (res.ok) {
-        const body = await res.clone().text()
-        if (body.length <= MAX_BODY_BYTES) {
-          remember(key, {
-            body, status: res.status, statusText: res.statusText,
-            headers: Array.from(res.headers.entries()), at: Date.now(),
-          })
-        }
+      // Read the body ONCE (no res.clone(): cloning tees the stream and keeps
+      // native buffers alive) and hand the caller a fresh Response.
+      const body = await res.text()
+      const headers = Array.from(res.headers.entries()).filter(
+        ([k]) => !['content-length', 'content-encoding', 'transfer-encoding'].includes(k.toLowerCase()),
+      )
+      if (res.ok && body.length <= MAX_BODY_BYTES) {
+        remember(key, { body, status: res.status, statusText: res.statusText, headers, at: Date.now() })
       }
-      return res
+      const noBody = [204, 205, 304].includes(res.status)
+      return new Response(noBody ? null : body, { status: res.status, statusText: res.statusText, headers })
     } catch (err) {
       lastErr = err
       if (i < TRIES - 1) await sleep(200)

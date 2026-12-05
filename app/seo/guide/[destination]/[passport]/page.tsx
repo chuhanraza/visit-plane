@@ -11,8 +11,7 @@
  */
 import Link from 'next/link'
 import { clampTitle, clampDesc } from '@/lib/seo/clamp'
-import { createClient } from '@supabase/supabase-js'
-import { resilientFetch } from '@/src/lib/resilient-fetch'
+import { getPublicClient } from '@/lib/supabase/public'
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { PHASE_PRODUCTION_BUILD } from 'next/constants'
@@ -127,11 +126,9 @@ function topRoutesReference() {
 
 // ── Supabase ───────────────────────────────────────────────────────────────────
 function getSupabase() {
-  return createClient(
-    process.env.NEXT_PUBLIC_SUPABASE_URL!,
-    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!,
-    { global: { fetch: resilientFetch } },
-  )
+  // Shared singleton (autoRefreshToken off) — a new client per call leaked a
+  // GoTrue refresh timer + the whole client graph on every query.
+  return getPublicClient()
 }
 
 // Resolve noun plural from passport slug (e.g. "pakistanis" → Pakistan)
