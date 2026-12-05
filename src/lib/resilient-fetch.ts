@@ -6,7 +6,7 @@
  * unavailable" (about 109k errors in 24 h on 3-4 Dec 2026).
  *
  * What it does (GET/HEAD only — reads, never writes):
- *  1. 8 s timeout per try, up to 3 tries with short back-off.
+ *  1. 5 s timeout per try, 2 tries (a hung page must fail fast, never hang for a minute).
  *  2. Remembers the last good response per URL in memory.
  *  3. If every try fails, serves that last good response (up to 7 days old)
  *     so the page still renders with the last known data.
@@ -20,8 +20,8 @@ const store = new Map<string, Saved>()
 const MAX_ENTRIES = 400
 const MAX_BODY_BYTES = 1_000_000
 const MAX_AGE_MS = 7 * 24 * 60 * 60 * 1000
-const TRIES = 3
-const TIMEOUT_MS = 8000
+const TRIES = 2
+const TIMEOUT_MS = 5000
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))
 
@@ -64,7 +64,7 @@ export async function resilientFetch(input: RequestInfo | URL, init?: RequestIni
       return res
     } catch (err) {
       lastErr = err
-      if (i < TRIES - 1) await sleep(300 * (i + 1))
+      if (i < TRIES - 1) await sleep(200)
     }
   }
 
