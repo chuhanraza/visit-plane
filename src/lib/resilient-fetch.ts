@@ -17,8 +17,8 @@
 type Saved = { body: string; status: number; statusText: string; headers: [string, string][]; at: number }
 
 const store = new Map<string, Saved>()
-const MAX_ENTRIES = 400
-const MAX_BODY_BYTES = 1_000_000
+const MAX_ENTRIES = 100
+const MAX_BODY_BYTES = 300_000
 const MAX_AGE_MS = 7 * 24 * 60 * 60 * 1000
 const TRIES = 2
 const TIMEOUT_MS = 5000
