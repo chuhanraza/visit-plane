@@ -138,7 +138,7 @@ export async function generateMetadata({
   const destinationName = resolveCountry(destinationSlug)
 
   const title       = clampTitle(`${passportName} to ${destinationName} Visa Requirements 2026`)
-  const description = clampDesc(`Everything a ${passportName} passport holder needs to know before visiting ${destinationName}: visa type, fee, processing time, required documents, and how to apply. Updated May 2026.`)
+  const description = clampDesc(`Everything a ${passportName} passport holder needs to know before visiting ${destinationName}: visa type, fee, processing time, required documents, and how to apply.`)
   // Lowercased: lookups are case-insensitive, so an uppercase URL variant would
   // otherwise self-canonicalise as a duplicate.
   const canonical   = `https://www.visitplane.com/${passportSlug.toLowerCase()}-to-${destinationSlug.toLowerCase()}-visa-requirements`
@@ -181,7 +181,7 @@ export default async function LongFormVisaPage({
   const feeText   = verifiedReq?.fee_is_free
     ? 'Free'
     : verifiedReq?.fee_amount && verifiedReq?.fee_currency
-      ? `${verifiedReq.fee_currency} ${verifiedReq.fee_amount} (≈ USD ${verifiedReq.fee_amount_usd ?? '?'})`
+      ? `${verifiedReq.fee_currency} ${verifiedReq.fee_amount}${verifiedReq.fee_currency !== 'USD' && verifiedReq.fee_amount_usd ? ` (≈ USD ${verifiedReq.fee_amount_usd})` : ''}`
       : primary.pricing ?? 'Pending verification'
 
   const processingText = verifiedReq?.processing_label ?? primary.processing_time ?? 'Varies'
@@ -284,12 +284,11 @@ export default async function LongFormVisaPage({
       <div className="bg-gradient-to-br from-[#0f172a] to-[#0d9488] py-16 text-white">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
           <div className="flex items-center gap-3 mb-5">
-            <span className="rounded-full bg-white/10 border border-white/20 px-3 py-1 text-xs font-semibold text-white/80">
-              Updated May 2026
-            </span>
-            <span className="rounded-full bg-white/10 border border-white/20 px-3 py-1 text-xs font-semibold text-white/80">
-              Embassy-Verified Data
-            </span>
+            {verifiedReq?.data_confidence === 'high' && (
+              <span className="rounded-full bg-white/10 border border-white/20 px-3 py-1 text-xs font-semibold text-white/80">
+                ✓ Official portal checked
+              </span>
+            )}
           </div>
           <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl leading-tight">
             {passportName} to {destinationName}

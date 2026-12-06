@@ -20,7 +20,7 @@ import type { VisaRequirement } from '@/components/visa/VisaRequirementsBlock'
 import TripEssentials from '@/components/affiliate/TripEssentials'
 import { ivisaOffersRoute } from '@/src/lib/ivisa-routes'
 
-// ── ISR ────────────────────────────────────────────────────────────────────────
+// ── ISR ──────────────────────────────────────────────────────────────────────────
 // 30-day edge cache per route (was 24h — the 197×197 param space regenerating
 // daily was a major driver of the ISR-write overage that paused the Vercel
 // project; visa rules change slowly, so a month-long window is safe).
@@ -124,7 +124,7 @@ function topRoutesReference() {
   return topRoutes
 }
 
-// ── Supabase ───────────────────────────────────────────────────────────────────
+// ── Supabase ─────────────────────────────────────────────────────────────────────
 function getSupabase() {
   // Shared singleton (autoRefreshToken off) — a new client per call leaked a
   // GoTrue refresh timer + the whole client graph on every query.
@@ -195,7 +195,7 @@ async function fetchSeoContent(passportIso: string, destinationIso: string) {
   return data
 }
 
-// ── Helpers ────────────────────────────────────────────────────────────────────
+// ── Helpers ──────────────────────────────────────────────────────────────────────
 function visaCategoryLabel(cat: string): string {
   return ({
     visa_free: 'Visa Free',
@@ -236,13 +236,13 @@ function feeDisplay(req: VisaRequirement): string {
   if (req.fee_is_free || req.visa_category === 'visa_free') return 'Free'
   if (req.fee_amount && req.fee_currency) {
     const local = `${req.fee_currency} ${req.fee_amount}`
-    const usd   = req.fee_amount_usd ? ` (≈ USD ${req.fee_amount_usd})` : ''
+    const usd   = req.fee_amount_usd && req.fee_currency !== 'USD' ? ` (≈ USD ${req.fee_amount_usd})` : ''
     return `${local}${usd}`
   }
   return 'Check official source'
 }
 
-// ── Metadata ───────────────────────────────────────────────────────────────────
+// ── Metadata ─────────────────────────────────────────────────────────────────────
 export async function generateMetadata({
   params,
 }: {
@@ -258,7 +258,7 @@ export async function generateMetadata({
   const year = new Date().getFullYear()
 
   const title = clampTitle(`${passportName} to ${destinationName} Visa Requirements (${year})`)
-  const description = clampDesc(`Complete ${year} visa guide for ${passportName} passport holders visiting ${destinationName}. Exact fees, processing times, required documents, application steps, and official sources. Updated ${new Date().toLocaleString('en', { month: 'long', year: 'numeric' })}.`)
+  const description = clampDesc(`Complete ${year} visa guide for ${passportName} passport holders visiting ${destinationName}. Fees, processing times, required documents, application steps, and links to official sources. Updated ${new Date().toLocaleString('en', { month: 'long', year: 'numeric' })}.`)
   // Canonicalise to the RESOLVED forms (nationality + destination slug — the
   // exact forms the sitemap emits), not the raw slug echo: the lookups accept
   // several slug variants (country-name slugs, case variants), and echoing them
@@ -282,7 +282,7 @@ export async function generateMetadata({
   }
 }
 
-// ── Page ───────────────────────────────────────────────────────────────────────
+// ── Page ─────────────────────────────────────────────────────────────────────────
 export default async function Template1Page({
   params,
 }: {
@@ -346,6 +346,17 @@ export default async function Template1Page({
   const feeKnown       = fee !== 'Check official source'
   const feeText        = feeKnown ? fee : 'the fee shown on the official portal'
   const maxStay        = verifiedReq?.max_stay_days ? `${verifiedReq.max_stay_days} days` : 'Check destination requirements'
+  // Honest data-trust label (never claim "verified" unless the row is high confidence).
+  const confidence = verifiedReq?.data_confidence ?? 'unverified'
+  const verifiedOn = verifiedReq?.verified_at
+    ? new Date(verifiedReq.verified_at).toLocaleDateString('en', { day: 'numeric', month: 'short', year: 'numeric' })
+    : null
+  const trust =
+    confidence === 'high'
+      ? { dot: 'bg-emerald-400', text: `Checked on the official portal${verifiedOn ? ` on ${verifiedOn}` : ''}` }
+      : confidence === 'medium'
+      ? { dot: 'bg-amber-300', text: 'Based on sources that cite the official portal — confirm the fee there before you pay' }
+      : { dot: 'bg-red-400', text: 'Not yet verified — confirm every detail on the official portal before you apply' }
   const appUrl         = verifiedReq?.application_url ?? OFFICIAL_VISA_PORTALS[destinationCountry.iso3]?.url
   const portalName     = OFFICIAL_VISA_PORTALS[destinationCountry.iso3]?.name ?? `${destinationName} Official Portal`
   // iVisa offer: ONLY where an online eVisa really exists AND our requirement
@@ -370,7 +381,7 @@ export default async function Template1Page({
     }
   })()
 
-  // ── JSON-LD schemas ──────────────────────────────────────────────────────────
+  // ── JSON-LD schemas ────────────────────────────────────────────────────────────────
   const breadcrumbSchema = {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
@@ -450,7 +461,7 @@ export default async function Template1Page({
     })),
   }
 
-  // ── Application steps ───────────────────────────────────────────────────────
+  // ── Application steps ───────────────────────────────────────────────────────────────
   const applicationSteps = (() => {
     if (visaCategory === 'visa_free') return [
       { n: 1, title: 'Check passport validity',   desc: `Ensure your ${passportName} passport is valid for at least 6 months beyond your planned stay in ${destinationName}.` },
@@ -484,7 +495,7 @@ export default async function Template1Page({
     ]
   })()
 
-  // ── Document checklist ──────────────────────────────────────────────────────
+  // ── Document checklist ──────────────────────────────────────────────────────────────
   const defaultDocuments = [
     { name: 'Valid Passport', detail: `Must have at least 6 months validity beyond your stay in ${destinationName}, plus at least 2 blank pages for stamps.`, mandatory: true },
     { name: 'Completed Visa Application Form', detail: `Download from the official ${destinationName} embassy website. Fill in block capitals with a black pen.`, mandatory: true },
@@ -531,9 +542,11 @@ export default async function Template1Page({
               <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse" />
               Updated {updatedMonth}
             </span>
-            <span className="rounded-full bg-white/10 border border-white/20 px-3 py-1 text-xs font-semibold text-white/80">
-              {verifiedReq ? '✓ Embassy-Verified Data' : 'Community Verified'}
-            </span>
+            {confidence === 'high' && (
+              <span className="rounded-full bg-white/10 border border-white/20 px-3 py-1 text-xs font-semibold text-white/80">
+                ✓ Official portal checked
+              </span>
+            )}
           </div>
 
           {/* Flags + route */}
@@ -556,8 +569,14 @@ export default async function Template1Page({
             <span className="block text-[#34d399]">Traveling to {destinationName}</span>
           </h1>
           <p className="mt-4 text-base sm:text-lg text-white/75 max-w-2xl leading-relaxed">
-            The complete {year} guide — exact fees, processing times, documents checklist, and step-by-step application instructions for {passportName} passport holders.
+            {confidence === 'high'
+              ? `The complete ${year} guide — fees, processing times, documents checklist, and step-by-step application instructions for ${passportName} passport holders.`
+              : `${year} guide for ${passportName} passport holders — visa type, fees, processing time and how to apply, with a link to the official portal.`}
           </p>
+          <div className="mt-4 inline-flex items-center gap-2 rounded-full bg-white/10 border border-white/15 px-3 py-1.5 text-xs text-white/85">
+            <span className={`h-2 w-2 rounded-full ${trust.dot}`} aria-hidden="true" />
+            {trust.text}
+          </div>
 
           {/* Quick facts */}
           <div className="mt-8 grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-2xl">
