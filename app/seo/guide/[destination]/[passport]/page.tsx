@@ -211,7 +211,7 @@ function feeStr(req: VisaRequirement | null, primary: Record<string, unknown> | 
   if (!req && !primary) return 'Check official source'
   if (req?.fee_is_free || req?.visa_category === 'visa_free') return 'Free'
   if (req?.fee_amount && req?.fee_currency) {
-    return `${req.fee_currency} ${req.fee_amount}${req.fee_amount_usd ? ` (≈ USD ${req.fee_amount_usd})` : ''}`
+    return `${req.fee_currency} ${req.fee_amount}${req.fee_amount_usd && req.fee_currency !== 'USD' ? ` (≈ USD ${req.fee_amount_usd})` : ''}`
   }
   const p = (primary?.pricing ?? primary?.fee ?? primary?.cost ?? '') as string
   return p || 'Check official source'
@@ -481,9 +481,11 @@ export default async function Template4Page({
             <span className="inline-flex items-center gap-1.5 rounded-full bg-white/10 border border-white/20 px-3 py-1 text-xs font-semibold text-white/90">
               <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse" /> Updated {updatedMonth}
             </span>
-            <span className="rounded-full bg-white/10 border border-white/20 px-3 py-1 text-xs font-semibold text-white/80">
-              {req ? '✓ Embassy-Verified' : '📋 Community Verified'}
-            </span>
+            {req?.data_confidence === 'high' && (
+              <span className="rounded-full bg-white/10 border border-white/20 px-3 py-1 text-xs font-semibold text-white/80">
+                ✓ Official portal checked
+              </span>
+            )}
             <span className="rounded-full bg-white/10 border border-white/20 px-3 py-1 text-xs font-semibold text-white/80">
               📖 Complete Guide
             </span>
@@ -744,9 +746,9 @@ export default async function Template4Page({
                 <div className="h-10 w-10 rounded-full bg-teal-100 flex items-center justify-center shrink-0 text-teal-600 font-bold">VP</div>
                 <div>
                   <p className="text-sm font-semibold text-[#1F2937]">VisitPlane Editorial Team</p>
-                  <p className="text-xs text-gray-400">Updated {updatedMonth} · Verified against official embassy sources</p>
+                  <p className="text-xs text-gray-400">{req?.data_confidence === 'high' ? 'Checked against the official portal' : 'Not yet checked against the official portal'}</p>
                   <p className="text-sm text-gray-500 mt-2 leading-relaxed">
-                    This guide is compiled from official {destName} immigration sources, embassy data, and community-verified traveler reports. We update it every 7 days. If you spot an error, use the correction link below — we act on all reports within 24 hours.
+                    This guide is compiled from official {destName} immigration links and other published sources. Visa rules change often, so always confirm the fee and requirements on the official portal before you apply. If you spot an error, please report it using the link below.
                   </p>
                   <Link href="/contact" className="text-xs text-teal-600 hover:underline mt-1 inline-block">Report an error →</Link>
                 </div>
