@@ -6,7 +6,8 @@
  * 1. Validates partner
  * 2. Logs click to affiliate_clicks (Supabase)
  * 3. Builds final affiliate URL with subID
- * 4. 302 redirects to partner
+ * 4. 302 redirects to partner (same-origin clicks) or serves a JS-continue
+ *    page (bots / no Referer) so crawlers never reach partners as "clicks"
  *
  * SubID format: {partner}_{placement}_{timestamp} (URL-safe)
  * This lets Travelpayouts / partners pass back the subID on conversion.
@@ -52,8 +53,7 @@ function isBotUserAgent(ua: string): boolean {
 // campaign this was built to catch: ~1,000 IPs, ~49 rotating UAs, all
 // evading the UA regex). A same-origin Referer is much harder for a
 // script to fake consistently while still looking organic, so it's used as
-// a second, independent signal. This never blocks the redirect — only the
-// human-click classification below changes.
+// a second, independent signal.
 const ALLOWED_REFERER_ORIGINS = new Set([
   'https://visitplane.com',
   'https://www.visitplane.com',
@@ -167,24 +167,17 @@ export async function GET(
   const dntRequested = req.headers.get('dnt') === '1' || req.headers.get('sec-gpc') === '1'
 
   // ── Skip logging obvious crawlers (they fetch every /go/ link on a page
-  //    just by crawling it — that's not a human click). Redirect still happens. ─
+  //    just by crawling it — that's not a human click). ─────────────────────
   const isBot = isBotUserAgent(userAgent)
 
-  // ── Log to Supabase. AWAIT it so the row is actually persisted (a bare
-  //    fire-and-forget insert is dropped when the serverless function freezes
-  //    after responding). Guarded by a short timeout so a DB hiccup can never
-  //    delay the redirect by more than ~1s, and wrapped in try/catch so any
-  //    logging failure — including a thrown client-init error — can never
-  //    break or delay the redirect itself. ───────────────────────────────────
+  // ── Log to Supabase. AWAIT it so the row is actually persisted. Guarded by
+  //    a short timeout so a DB hiccup can never delay the response by more
+  //    than ~1s, and wrapped in try/catch so any logging failure can never
+  //    break the response itself.
   //
-  //    Classification (is_suspected_fraud + fraud_reason) never blocks the
-  //    redirect below — it only changes how the click is counted:
+  //    Classification (is_suspected_fraud + fraud_reason):
   //      - referer_mismatch:      Referer present but not our own origin
-  //      - unverified_no_referer: no Referer at all (privacy browsers, some
-  //                               in-app browsers — plausibly real, but not
-  //                               confirmed, so it's excluded from the
-  //                               "verified human" count rather than
-  //                               hard-blocked or miscounted as one)
+  //      - unverified_no_referer: no Referer at all
   //      - rate_limit_exceeded:   >5 clicks from this IP hash in 60s
   if (!dntRequested && !isBot) {
     try {
@@ -227,6 +220,32 @@ export async function GET(
     destIso: destIso.toLowerCase(),
     originIso: routePassport?.toLowerCase() ?? 'pk',
   })
+
+  // ── Bots and referrer-less hits never get a server redirect to the partner.
+  //    Real clicks from our pages carry a same-origin Referer (our
+  //    Referrer-Policy is strict-origin-when-cross-origin). Crawlers and
+  //    prefetchers that hit /go/ links directly (95% of logged clicks, Dec
+  //    2026) were being forwarded to partners as fake clicks. They now get a
+  //    tiny page that continues via JavaScript (humans) or a plain link. ────
+  if (isBot || !req.headers.get('referer')) {
+    const safeHref = affiliateUrl
+      .replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+    const jsUrl = JSON.stringify(affiliateUrl).replace(/</g, '\\u003c')
+    const html = `<!doctype html><html lang="en"><head><meta charset="utf-8">` +
+      `<meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">` +
+      `<title>Continuing to partner…</title></head><body style="font-family:system-ui,sans-serif;padding:2rem">` +
+      `<p>Taking you to our partner site…</p>` +
+      `<p><a href="${safeHref}" rel="nofollow sponsored noopener">Continue</a></p>` +
+      `<script>location.replace(${jsUrl})</script></body></html>`
+    return new NextResponse(html, {
+      status: 200,
+      headers: {
+        'Content-Type': 'text/html; charset=utf-8',
+        'Cache-Control': 'no-store, no-cache, must-revalidate',
+        'X-Robots-Tag': 'noindex, nofollow',
+      },
+    })
+  }
 
   // ── Set session cookie if new visitor ─────────────────────────────────────
   const res = NextResponse.redirect(affiliateUrl, { status: 302 })
