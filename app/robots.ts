@@ -5,29 +5,30 @@ import {
   BLOCKED_BOT_USER_AGENTS,
 } from '@/lib/security/botBlocklist'
 
+// /go/* are affiliate click redirects. Crawlers following them create fake
+// clicks at our partners (95% of logged clicks had no referrer, Dec 2026),
+// so every crawler is told to stay off them.
+const PRIVATE = ['/api/', '/go/', '/passport-scanner']
+
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: [
       {
         userAgent: '*',
         allow: ['/', '/api/photo', '/api/og'],
-        // Block internal/utility routes from crawl budget
-        disallow: [
-          '/api/',
-          '/passport-scanner', // App-like page, not SEO content
-        ],
+        disallow: PRIVATE,
       },
       {
         // Allow Google to crawl everything it needs for indexing
         userAgent: 'Googlebot',
         allow: ['/', '/api/photo', '/api/og'],
-        disallow: ['/api/', '/passport-scanner'],
+        disallow: PRIVATE,
       },
       {
         // Allow Bing to crawl everything it needs for indexing
         userAgent: 'Bingbot',
         allow: ['/', '/api/photo', '/api/og'],
-        disallow: ['/api/', '/passport-scanner'],
+        disallow: PRIVATE,
       },
       // AI search crawlers: welcome on the letter tool and the blog, nowhere else.
       // (Most-specific rule wins, so these Allow lines override the Disallow below.)
