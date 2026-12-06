@@ -1,9 +1,10 @@
 /**
  * /api/photo
  * ─────────────────────────────────────────────────────────────────────────────
- * Returns a REAL, famous-sightseeing destination photo by PROXYING the image
- * bytes through our own domain (reliable in <img> tags, no redirect/CDN quirks,
- * no hotlink issues). Resolution order:
+ * Returns a REAL, famous-sightseeing destination photo by REDIRECTING to the
+ * image CDN (Pexels). The server no longer downloads and re-serves the bytes:
+ * proxying every photo made each bot hit on /blog cost ~50 outbound fetches and
+ * large in-memory buffers (memory-leak hunt, 6 Dec 2026). Resolution order:
  *
  *   1. CURATED map (LANDMARKS) — verified Pexels CDN photos of each destination's
  *      most iconic landmark. NO API KEY required, so this always works.
@@ -82,24 +83,17 @@ function hash(s: string): number {
   return h
 }
 
+// Cacheable redirect to the CDN image. The server never downloads or buffers the
+// image bytes — the visitor's browser fetches the photo straight from the CDN.
+// (Kept async/nullable so the call sites below stay unchanged.)
 async function proxyImage(url: string): Promise<Response | null> {
-  try {
-    const imgRes = await fetch(url, { cache: 'no-store' })
-    if (!imgRes.ok || !imgRes.body) {
-      console.error(`[photo] image fetch HTTP ${imgRes.status} for ${url}`)
-      return null
-    }
-    const buf = await imgRes.arrayBuffer()
-    return new Response(buf, {
-      headers: {
-        'Content-Type': imgRes.headers.get('content-type') ?? 'image/jpeg',
-        'Cache-Control': 'public, max-age=86400, s-maxage=2592000, stale-while-revalidate=86400',
-      },
-    })
-  } catch (e) {
-    console.error(`[photo] proxy error for ${url}: ${String(e)}`)
-    return null
-  }
+  return new Response(null, {
+    status: 302,
+    headers: {
+      Location: url,
+      'Cache-Control': 'public, max-age=86400, s-maxage=2592000, stale-while-revalidate=86400',
+    },
+  })
 }
 
 const apiCache = new Map<string, string[]>()
@@ -143,16 +137,14 @@ export async function GET(request: Request) {
   const ids = LANDMARKS[key] ?? (destination ? DEFAULT_LANDMARKS : null)
   if (ids && ids.length > 0) {
     // Deterministic per (destination, variant) so each variant differs but is stable.
+    // IDs are verified, so we redirect to the first without a server-side check.
     const idx = (hash(key) + offset) % ids.length
-    const ordered = [ids[idx], ...ids.filter((_, i) => i !== idx)]
-    for (const id of ordered) {
-      const res = await proxyImage(pexelsCdnUrl(id, width))
-      if (res) {
-        console.log(`[photo] curated dest="${destination}" v=${v} id=${id}`)
-        return res
-      }
+    const id = ids[idx]
+    const res = await proxyImage(pexelsCdnUrl(id, width))
+    if (res) {
+      console.log(`[photo] curated dest="${destination}" v=${v} id=${id}`)
+      return res
     }
-    console.error(`[photo] all curated ids failed for "${destination}"`)
   }
 
   // ── 2. Live API search (only when not in the curated map) ──────────────────
