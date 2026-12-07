@@ -242,7 +242,7 @@ function feeDisplay(req: VisaRequirement): string {
   return 'Check official source'
 }
 
-// ── Metadata ─────────────────────────────────────────────────────────────────────
+// ── Metadata ───────────────────────────────────────────────────────────────────
 export async function generateMetadata({
   params,
 }: {
@@ -307,16 +307,23 @@ export default async function Template1Page({
   let relatedRoutes: Awaited<ReturnType<typeof fetchRelatedRoutes>> = { samePassport: [], sameDestination: [] }
   let seoContent: Awaited<ReturnType<typeof fetchSeoContent>> = null
   let fetchFailed = false
-  try {
-    ;[verifiedReq, legacyData, relatedRoutes, seoContent] = await Promise.all([
-      fetchVisaRequirement(passportCountry.iso3, destinationCountry.iso3),
-      fetchLegacyVisaData(passportName, destinationName),
-      fetchRelatedRoutes(passportCountry.iso3, destinationCountry.iso3),
-      fetchSeoContent(passportCountry.iso3, destinationCountry.iso3),
-    ])
-  } catch (err) {
-    console.error('[Template1Page] data fetch error for', passportName, '→', destinationName, err)
-    fetchFailed = true
+  // allSettled: a slow legacy `destinations` query (73k rows, ILIKE) must not
+  // throw away a good visa_requirements row — each fetch fails on its own.
+  const [rq, rl, rr, rs] = await Promise.allSettled([
+    fetchVisaRequirement(passportCountry.iso3, destinationCountry.iso3),
+    fetchLegacyVisaData(passportName, destinationName),
+    fetchRelatedRoutes(passportCountry.iso3, destinationCountry.iso3),
+    fetchSeoContent(passportCountry.iso3, destinationCountry.iso3),
+  ])
+  if (rq.status === 'fulfilled') verifiedReq = rq.value
+  if (rl.status === 'fulfilled') legacyData = rl.value
+  if (rr.status === 'fulfilled') relatedRoutes = rr.value
+  if (rs.status === 'fulfilled') seoContent = rs.value
+  for (const r of [rq, rl, rr, rs]) {
+    if (r.status === 'rejected') {
+      console.error('[Template1Page] data fetch error for', passportName, '→', destinationName, r.reason)
+      fetchFailed = true
+    }
   }
 
   const primary = legacyData[0]
