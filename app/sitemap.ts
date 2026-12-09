@@ -1,4 +1,5 @@
 import { MetadataRoute } from 'next'
+import { isIndexableVisaRoute } from '@/lib/seo/indexTier'
 import { createClient } from '@supabase/supabase-js'
 import { allLetterPaths, CONTENT_REVIEWED } from '@/lib/letters/seo'
 import { COUNTRIES, TOP_50_ROUTES, BY_ISO3 } from '@/lib/seo/countries'
@@ -194,7 +195,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     if (data.length === 0) return [...staticPages]
 
     // Legacy visa pages: /visa/{passport}/{destination}
-    const visaPages: MetadataRoute.Sitemap = data.map((row) => ({
+    const visaPages: MetadataRoute.Sitemap = data.filter((row) => isIndexableVisaRoute(row.passport_country, row.country_name)).map((row) => ({
       url: `${base}/visa/${encodeURIComponent(row.passport_country)}/${encodeURIComponent(row.country_name)}`,
       lastModified: LASTMOD,
     }))

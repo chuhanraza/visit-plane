@@ -1,4 +1,5 @@
 import { getPublicClient } from '@/lib/supabase/public'
+import { isIndexableVisaRoute } from '@/lib/seo/indexTier'
 import { clampTitle, clampDesc } from '@/lib/seo/clamp'
 import type { Metadata } from 'next'
 import { notFound, permanentRedirect } from 'next/navigation'
@@ -252,6 +253,7 @@ export async function generateMetadata({
     title,
     description,
     alternates: { canonical },
+    ...(isIndexableVisaRoute(passportName, destinationName) ? {} : { robots: { index: false, follow: true } }),
     openGraph: {
       images: [{ url: '/og-default.png', width: 1200, height: 630, alt: 'VisitPlane - free visa requirements' }],
       title,
