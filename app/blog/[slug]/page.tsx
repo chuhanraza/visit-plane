@@ -696,9 +696,9 @@ export default async function BlogPostPage({
                   <p className="text-base font-bold" style={{ color: 'var(--vp-ink)' }}>About VisitPlane</p>
                   <p className="mt-1.5 text-sm leading-relaxed" style={{ color: 'var(--vp-body)' }}>
                     <strong style={{ color: 'var(--vp-ink)' }}>VisitPlane</strong> is a free visa-requirements
-                    platform covering 197 countries. The VisitPlane Editorial team verifies every
-                    route against official embassy and government sources, so you get accurate,
-                    up-to-date guidance — no signup required. Explore more VisitPlane tools below.
+                    platform covering 197 countries. We link every guide to the official government
+                    portal, and visa rules change often — so always confirm the details there
+                    before you apply. No signup required. Explore more VisitPlane tools below.
                   </p>
                   <div className="mt-3 flex flex-wrap gap-2">
                     <Link href={post.visaLink} className="rounded-full px-3.5 py-1.5 text-xs font-semibold text-white transition hover:opacity-90" style={{ background: 'var(--vp-green)' }}>

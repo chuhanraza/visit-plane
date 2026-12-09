@@ -37,7 +37,7 @@ export const AUTHORS: Record<string, Author> = {
     slug: 'muhammad-hamad-ashraf',
     name: 'Muhammad Hamad Ashraf',
     role: 'Founder & Editor',
-    bio: 'Founder and editor of VisitPlane. Built VisitPlane as a free visa-information platform covering 197 countries, focused on accurate, official-source-verified guidance for travelers from emerging-market passports.',
+    bio: 'Founder and editor of VisitPlane. Built VisitPlane as a free visa-information platform covering 197 countries, focused on accurate, guidance linked to official sources for travelers from emerging-market passports.',
     longBio: [
       'Muhammad Hamad Ashraf is the founder and editor of VisitPlane. He built and operates the platform single-handedly — a free, no-signup visa-information service covering 197 countries.',
       'His focus is accuracy for travelers who get the least reliable visa information online: holders of emerging-market passports, who often face the most complex requirements and the highest stakes when a document is wrong. Every visa route on VisitPlane is checked against official government immigration sites, embassy pages, and the IATA Travel Centre before it is published.',
