@@ -16,10 +16,10 @@
  * Deliberately excluded:
  * - free government arrival forms iVisa resells (Malaysia/Thailand/Singapore/
  *   Indonesia arrival cards, Philippines eTravel, Maldives IMUGA, Mauritius
- *   form, Uganda health declaration);
+ *   form, Uganda health declaration, Barbados ED card);
  * - visas needing a third-country visa/residence permit (Japan, Morocco, NZ;
  *   Turkey e-visa for Indians);
- * - PAK>NPL: Pakistan is SAARC — first visit up to 30 days is free;
+ * - PAK>NPL / BGD>NPL: SAARC — first visit up to 30 days is free;
  * - PAK>SYC: Seychelles warns third-party travel-authorisation applications
  *   may not be accepted (official fee EUR 10 on seychelles.govtas.com);
  * - IND>LKA: Sri Lanka tourist ETA is free for Indians (since 25 May 2026).
@@ -38,6 +38,10 @@ export const IVISA_OFFERED_ROUTES: ReadonlySet<string> = new Set([
   'IND>KEN', // Kenya ETA
   'IND>AZE', // Azerbaijan eVisa
   'IND>KHM', // Cambodia eVisa
+  // Bangladesh passport (verified on ivisa.com 9 Dec 2026)
+  'BGD>BHR', // Bahrain Tourist eVisa
+  'BGD>KGZ', // Kyrgyzstan Tourist eVisa
+  'BGD>TJK', // Tajikistan eVisa (+ GBAO permit option)
 ])
 
 export function ivisaOffersRoute(passportIso3?: string | null, destIso3?: string | null): boolean {
