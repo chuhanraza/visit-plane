@@ -5,6 +5,30 @@ import type { Metadata } from 'next'
 import { notFound, permanentRedirect } from 'next/navigation'
 import { hasConflictingStatus } from '@/lib/visa/detectConflict'
 import VisaPageClient, { type VisaRecord } from './VisaPageClient'
+import IvisaChoiceBox from '@/components/affiliate/IvisaChoiceBox'
+import { ivisaOffersRoute } from '@/src/lib/ivisa-routes'
+import { BY_NAME, OFFICIAL_VISA_PORTALS } from '@/lib/seo/countries'
+
+// Sourced row for the iVisa choice box (allowlisted routes only).
+async function fetchIvisaChoice(passportName: string, destinationName: string) {
+  const p = BY_NAME[passportName.toLowerCase()]
+  const d = BY_NAME[destinationName.toLowerCase()]
+  if (!p || !d || !ivisaOffersRoute(p.iso3, d.iso3)) return null
+  try {
+    const { data } = await getPublicClient()
+      .from('visa_requirements')
+      .select('fee_is_free, fee_amount, fee_currency, application_url, official_sources')
+      .eq('passport_iso', p.iso3).eq('destination_iso', d.iso3).eq('purpose', 'tourist')
+      .maybeSingle()
+    if (!data || !(data.official_sources?.length > 0)) return null
+    const portalUrl = data.application_url ?? OFFICIAL_VISA_PORTALS[d.iso3]?.url
+    if (!portalUrl) return null
+    const fee = data.fee_is_free ? 'Free'
+      : data.fee_amount && data.fee_currency ? `${data.fee_currency} ${data.fee_amount}`
+      : 'the fee shown on the official portal'
+    return { passportIso: p.iso3, destIso: d.iso3, portalUrl, fee }
+  } catch { return null }
+}
 
 // ISR: cache each rendered pair for 30 days at the edge (was 24h — the large
 // param space regenerating daily was a major driver of the ISR-write overage
@@ -279,6 +303,7 @@ export default async function VisaResultPage({
 
   const passportName    = decodeURIComponent(passportSlug)
   const destinationName = decodeURIComponent(destinationSlug)
+  const ivisaChoice = await fetchIvisaChoice(passportName, destinationName)
 
   // ── Soft-404 guard ───────────────────────────────────────────────────────────
   // Validate the pair against the canonical source of truth (the `destinations`
@@ -467,6 +492,10 @@ export default async function VisaResultPage({
           </ol>
         </div>
       </nav>
+
+      {ivisaChoice && (
+        <IvisaChoiceBox passportName={passportName} destinationName={destinationName} {...ivisaChoice} />
+      )}
 
       {/* Client component — all 6 sections */}
       <VisaPageClient
