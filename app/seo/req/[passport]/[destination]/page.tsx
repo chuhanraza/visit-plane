@@ -242,6 +242,9 @@ function feeDisplay(req: VisaRequirement): string {
   return 'Check official source'
 }
 
+// /visa/ route uses DB names; only Czechia differs from COUNTRIES.
+const visaPathName = (n: string) => (n === 'Czechia' ? 'Czech Republic' : n)
+
 // ── Metadata ───────────────────────────────────────────────────────────────────
 export async function generateMetadata({
   params,
@@ -264,7 +267,9 @@ export async function generateMetadata({
   // several slug variants (country-name slugs, case variants), and echoing them
   // self-canonicalised each variant as a separate page.
   const canonical = passportCountry && destinationCountry
-    ? `https://www.visitplane.com/visa-requirements-for-${passportCountry.nationality}-citizens-to-${destinationCountry.slug}`
+    // Dedupe (9 Dec 2026): the same pair also lives at /visa/<Passport>/<Dest>,
+    // which the sitemap lists and which held the clicks. Point Google there.
+    ? `https://www.visitplane.com/visa/${encodeURIComponent(visaPathName(passportCountry.name))}/${encodeURIComponent(visaPathName(destinationCountry.name))}`
     : `https://www.visitplane.com/visa-requirements-for-${passportSlug.toLowerCase()}-citizens-to-${destinationSlug.toLowerCase()}`
 
   return {
