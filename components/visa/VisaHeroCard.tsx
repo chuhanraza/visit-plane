@@ -103,11 +103,11 @@ function resolveSmartProcessing(record: VisaRecord, visaType: string): string {
   if (/free|no visa/i.test(visaType)) return 'None needed'
   if (/arrival/i.test(visaType))      return 'On arrival'
   const raw = (record.processing_time ?? record.duration ?? '').toString().trim()
-  if (!raw) return 'Varies'
+  if (!raw) return 'See official portal'
   return raw
 }
 function resolveValidity(record: VisaRecord): string {
-  return (record.validity ?? record.stay_duration ?? '').toString().trim() || 'Varies'
+  return (record.validity ?? record.stay_duration ?? '').toString().trim() || 'See official portal'
 }
 // The `destinations` table is 100% `data_confidence = 'unverified'` with
 // `official_source_url` empty on 99.99% of rows (see visa-data-review.md §3) —

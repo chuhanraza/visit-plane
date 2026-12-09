@@ -42,6 +42,8 @@ export function resolveDocumentGroups(record: VisaRecord, destinationName: strin
   const isArrival   = /arrival/i.test(visaType)
   const isWork      = /work|employment/i.test(visaType)
   const isStudent   = /student/i.test(visaType)
+  // Simple online eVisa / ETA: no invitation or employment letters.
+  const isEvisa     = /e-?visa|\beta\b|electronic|online/i.test(visaType)
 
   const rawDocs = record.required_documents ?? (record as Record<string, unknown>).required_docs
   let dbDocs: string[] = []
@@ -127,7 +129,7 @@ export function resolveDocumentGroups(record: VisaRecord, destinationName: strin
         { name: 'Confirmed return ticket', description: 'Round-trip or onward flight booking', why: 'Immigration officers commonly verify you have a plan to depart' },
       ]
 
-  const conditionalItems: DocumentItem[] = [
+  const conditionalItems: DocumentItem[] = isEvisa ? [] : [
     { name: 'Invitation / sponsor letter', description: 'On company or host letterhead', why: 'Required if your visit purpose includes business or visiting a host', conditional: 'If travelling for business or visiting someone' },
     { name: 'Bank statements (last 3 months)', description: 'Showing sufficient funds for your stay', why: 'Demonstrates financial capability to cover expenses', conditional: 'If self-employed or freelance' },
     { name: 'Employment letter', description: 'From your employer confirming your job and salary', why: 'Strengthens your application', conditional: 'If employed' },
@@ -143,7 +145,7 @@ export function resolveDocumentGroups(record: VisaRecord, destinationName: strin
     { tier: 'mandatory', label: 'Mandatory — everyone needs', ...M, items: mandatoryItems },
     { tier: 'conditional', label: 'Conditional — if applicable', ...C, items: conditionalItems },
     { tier: 'recommended', label: 'Recommended — improves your chances', ...R, items: recommendedItems },
-  ]
+  ].filter(g => g.items.length > 0) as DocumentGroup[]
 }
 
 // ─── Tier presentation ──────────────────────────────────────────────────────
@@ -295,7 +297,7 @@ export default function DocumentChecklist({
                   <span className={`h-2.5 w-2.5 rounded-full ${t.dot}`} />
                   <span className={`text-sm font-extrabold ${t.text}`}>{group.label}</span>
                   {group.sub && <span className="text-sm font-medium text-gray-400">· {group.sub}</span>}
-                  <span className="ml-auto text-xs font-semibold text-gray-400">{group.items.length}</span>
+                  <span className="ml-auto text-xs font-semibold text-gray-400">{group.items.length} {group.items.length === 1 ? 'item' : 'items'}</span>
                 </div>
 
                 {/* Items */}

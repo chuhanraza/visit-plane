@@ -207,7 +207,7 @@ export default function SiteFooter() {
             © {new Date().getFullYear()} VisitPlane · All rights reserved.
           </p>
           <p className="text-xs text-white/55 text-center sm:text-right">
-            Visa data is sourced from official embassies. Always verify before traveling.
+            Visa rules change often. Always confirm on the official government portal before you travel.
           </p>
         </div>
       </div>
