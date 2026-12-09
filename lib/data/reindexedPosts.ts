@@ -1,0 +1,7 @@
+// Blog posts rewritten with sourced official facts. Listing a slug here
+// removes it from the noindex list in noindexedPosts.ts.
+export const reindexedPosts: string[] = [
+  'india-to-vietnam-visa-requirements-how-to-apply-2026',
+  'india-to-egypt-visa-requirements-how-to-apply-2026',
+  'india-to-kenya-visa-requirements-how-to-apply-2026',
+]
