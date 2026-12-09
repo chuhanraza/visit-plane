@@ -1,3 +1,5 @@
+import { BY_ISO3 } from '@/lib/seo/countries'
+import { ivisaOffersRoute } from '@/src/lib/ivisa-routes'
 /**
  * Affiliate partner configuration for VisitPlane
  * ─────────────────────────────────────────────────────────────────────────────
@@ -208,7 +210,6 @@ export function buildAffiliateUrl(
   // builds a route deep link; Airalo is declined so its &destination= param
   // went with the aff= link) but stay in the signature — /go/[partner] passes
   // them, and re-enabled partners may use them again later.
-  void opts
 
   switch (partner) {
     case 'safetywing':
@@ -269,6 +270,14 @@ export function buildAffiliateUrl(
     }
 
     case 'ivisa': {
+      // Per-route deep link (format confirmed by iVisa, 9 Dec 2026):
+      // https://www.ivisa.com/partner/visitplane/visas/<destination>/<passport>
+      // Only for allowlisted routes; otherwise fall back to the partner home link.
+      const dest = BY_ISO3[(opts.destIso ?? '').toUpperCase()]
+      const pass = BY_ISO3[(opts.originIso ?? '').toUpperCase()]
+      if (dest && pass && ivisaOffersRoute(pass.iso3, dest.iso3)) {
+        return `https://www.ivisa.com/partner/visitplane/visas/${dest.slug}/${pass.slug}`
+      }
       const tracking = AFFILIATE_IDS.IVISA_TRACKING_URL.trim()
       if (tracking) {
         return tracking.includes('{subId}')
