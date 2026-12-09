@@ -377,7 +377,7 @@ export default async function VisaResultPage({
       : undefined,
     step: [
       { '@type': 'HowToStep', name: 'Check eligibility', text: `Confirm you hold a ${passportName} passport and meet the entry requirements for ${destinationName}.` },
-      { '@type': 'HowToStep', name: 'Gather documents',  text: 'Collect all required documents including valid passport, photos, application form, bank statements, and supporting documents.' },
+      { '@type': 'HowToStep', name: 'Gather documents',  text: 'Collect all required documents including valid passport, photos, application form and any supporting documents the official portal asks for.' },
       { '@type': 'HowToStep', name: 'Submit application', text: `Submit your application through the official ${destinationName} immigration authority — this may be an online eVisa portal, a VFS/visa centre appointment, or an in-person embassy visit depending on the destination.` },
       { '@type': 'HowToStep', name: 'Pay visa fee',       text: `Pay the visa application fee using a credit or debit card through the official portal.` },
       { '@type': 'HowToStep', name: 'Receive approval',   text: 'Wait for your visa approval email. Processing typically takes 3–5 business days.' },
@@ -405,7 +405,7 @@ export default async function VisaResultPage({
         name: `What documents do ${passportName} citizens need for ${destinationName}?`,
         acceptedAnswer: {
           '@type': 'Answer',
-          text: `${passportName} passport holders typically need: valid passport (6+ months), completed visa application form, passport-sized photos, bank statements, return flight ticket, and hotel booking confirmation. Additional documents may be required based on your visa type.`,
+          text: `${passportName} passport holders typically need: valid passport (6+ months), completed visa application form, passport-sized photo, and often a return ticket and hotel booking. The exact list depends on the visa type — confirm it on the official portal.`,
         },
       },
       {
