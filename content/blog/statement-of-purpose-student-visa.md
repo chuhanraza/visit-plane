@@ -76,7 +76,7 @@ The SOP works alongside your **acceptance letter, academic records, test scores,
 
 At VisitPlane, we've mapped how the genuine-student assessment works across study destinations. Draft your SOP **yourself**, anchor every claim to a document (funding to your statements, background to your transcripts), and rehearse the same points aloud if your route includes an interview. Tailor it to the specific course and country rather than reusing a template.
 
-Use the [VisitPlane Visa Wizard](/wizard) to confirm what your route requires, the [VisitPlane document checklist](/checklist) to assemble a complete file, and our student-visa guides such as the [Canada study permit guide](/blog/canada-student-visa-pakistan-2026) and [Australia student visa guide](/blog/australia-student-visa-indians-2026). VisitPlane verifies every route against official government and embassy sources, so you can prepare with confidence rather than guesswork.
+Use the [VisitPlane Visa Wizard](/wizard) to confirm what your route requires, the [VisitPlane document checklist](/checklist) to assemble a complete file, and our student-visa guides such as the [Canada study permit guide](/blog/canada-student-visa-pakistan-2026) and [Australia student visa guide](/blog/australia-student-visa-indians-2026). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## SOP Opening and Closing Examples (Adapt These)
 

@@ -57,7 +57,7 @@ A **4–5 day UAE trip** for an Indian traveller often lands around **₹60,000�
 
 At VisitPlane, we've mapped both routes. For the **UAE**, arrange the e-visa through a licensed channel and check passport details carefully. For **Saudi**, apply on the official Visit Saudi portal (insurance is bundled) and match the visa to your purpose. For both, carry a return ticket and hotel booking, dress modestly at religious sites, and pre-book major attractions.
 
-Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [UAE visa cost guide](/blog/how-much-uae-visa-cost-from-india-2026) and [Saudi visa cost guide](/blog/how-much-saudi-arabia-visa-cost-from-india-2026). VisitPlane verifies every route against official sources.
+Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [UAE visa cost guide](/blog/how-much-uae-visa-cost-from-india-2026) and [Saudi visa cost guide](/blog/how-much-saudi-arabia-visa-cost-from-india-2026). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Common Mistakes to Avoid
 

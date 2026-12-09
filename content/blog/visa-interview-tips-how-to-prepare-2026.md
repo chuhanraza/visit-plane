@@ -74,7 +74,7 @@ Beneath the manner and documents, officers want the same reassurance every route
 
 ## How VisitPlane Helps
 
-At VisitPlane, we've distilled what works across dozens of routes. Use the [VisitPlane Visa Wizard](/wizard) to confirm your requirements, the [VisitPlane document checklist](/checklist) to assemble and organise your file, and our [interview prep tool](/interview-prep) to rehearse the exact questions and build calm, confident delivery. VisitPlane verifies every route against official government and embassy sources.
+At VisitPlane, we've distilled what works across dozens of routes. Use the [VisitPlane Visa Wizard](/wizard) to confirm your requirements, the [VisitPlane document checklist](/checklist) to assemble and organise your file, and our [interview prep tool](/interview-prep) to rehearse the exact questions and build calm, confident delivery. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Strong Answers vs Red-Flag Answers
 

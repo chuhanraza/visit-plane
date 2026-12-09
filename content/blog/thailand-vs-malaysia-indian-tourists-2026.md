@@ -66,7 +66,7 @@ A **5–6 day trip** to either destination commonly lands around **₹60,000–�
 
 At VisitPlane, we've mapped both routes. **Confirm the current visa rule** for Indians before booking — use the official portals, since exemptions and e-visa facilities change. Carry a **return ticket, hotel bookings, and proof of funds** for arrival in either country, and keep your passport valid 6+ months.
 
-Pre-book popular tours and island transfers, use a forex/low-fee card, and dress respectfully at temples and mosques. Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [Thailand visa guide for Indians](/blog/thailand-visa-indians) and [Malaysia visa guide](/blog/malaysia-visa-pakistanis). VisitPlane verifies every route against official sources.
+Pre-book popular tours and island transfers, use a forex/low-fee card, and dress respectfully at temples and mosques. Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [Thailand visa guide for Indians](/blog/thailand-visa-indians) and [Malaysia visa guide](/blog/malaysia-visa-pakistanis). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Common Mistakes to Avoid
 

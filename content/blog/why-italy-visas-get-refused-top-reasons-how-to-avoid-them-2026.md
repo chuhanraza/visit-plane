@@ -59,7 +59,7 @@ If a refusal has happened, don't despair or resubmit the same file. Find the **s
 
 ## How VisitPlane Helps
 
-Use the [VisitPlane Visa Wizard](/wizard) to confirm exactly what your route requires, the [VisitPlane document checklist](/checklist) to build a complete, consistent file, and — where an interview is involved — our [interview prep tool](/interview-prep) to rehearse calm, consistent answers. VisitPlane verifies every route against official government and embassy sources.
+Use the [VisitPlane Visa Wizard](/wizard) to confirm exactly what your route requires, the [VisitPlane document checklist](/checklist) to build a complete, consistent file, and — where an interview is involved — our [interview prep tool](/interview-prep) to rehearse calm, consistent answers. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Plan in the Right Order
 

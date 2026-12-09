@@ -60,7 +60,7 @@ Once approved, check the visa details — name, validity, and conditions — as 
 
 Confirm your exact requirements, build your funds early with a clean history, gather your academic and language documents, write a specific statement of purpose, and apply well ahead. Our [document checklist](/checklist) covers the full set, and our [interview prep tool](/interview-prep) helps where a credibility interview is involved.
 
-Use the [VisitPlane Visa Wizard](/wizard) to confirm requirements and the [VisitPlane document checklist](/checklist) to assemble your file. VisitPlane verifies every route against official sources.
+Use the [VisitPlane Visa Wizard](/wizard) to confirm requirements and the [VisitPlane document checklist](/checklist) to assemble your file. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Plan in the Right Order
 

@@ -66,7 +66,7 @@ For the visas that require it, the PCC is a **mandatory clearance** rather than 
 
 At VisitPlane, we've mapped which routes require police clearance and how the timing works. Confirm whether your visa needs a PCC **before** you start, identify the official issuing authority, check whether apostille/attestation or translation is needed, and apply with enough buffer that processing won't delay your visa.
 
-Use the [VisitPlane Visa Wizard](/wizard) to confirm what your route requires, the [VisitPlane document checklist](/checklist) to assemble a complete file, and our student- and work-visa guides for route-specific detail. VisitPlane verifies every route against official government and embassy sources, so you can prepare with confidence rather than guesswork.
+Use the [VisitPlane Visa Wizard](/wizard) to confirm what your route requires, the [VisitPlane document checklist](/checklist) to assemble a complete file, and our student- and work-visa guides for route-specific detail. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Step-by-Step: Getting Your PCC
 

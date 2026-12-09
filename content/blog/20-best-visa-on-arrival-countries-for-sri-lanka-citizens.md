@@ -66,7 +66,7 @@ A passport with good visa-on-arrival access rewards smart itinerary planning. Cl
 
 ## How VisitPlane Helps
 
-Use the [VisitPlane Visa Wizard](/wizard) to check the **current** entry rule for your Sri Lanka passport and any destination in seconds, and the [VisitPlane document checklist](/checklist) to prepare the documents you'll still need at the border. VisitPlane verifies every route against official government and embassy sources, so you're never relying on a list that's gone stale.
+Use the [VisitPlane Visa Wizard](/wizard) to check the **current** entry rule for your Sri Lanka passport and any destination in seconds, and the [VisitPlane document checklist](/checklist) to prepare the documents you'll still need at the border. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## The Bottom Line
 

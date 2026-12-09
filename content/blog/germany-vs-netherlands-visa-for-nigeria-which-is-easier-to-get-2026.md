@@ -69,7 +69,7 @@ A refusal on one route doesn't mean the other will say no, nor that you're out o
 
 ## How VisitPlane Helps
 
-Use the [VisitPlane Visa Wizard](/wizard) to confirm the exact, current requirement for your Nigerian passport for either destination, and the [VisitPlane document checklist](/checklist) to build a clean, complete file. Where an interview is involved, our [interview prep tool](/interview-prep) helps you rehearse. VisitPlane verifies every route against official government and embassy sources.
+Use the [VisitPlane Visa Wizard](/wizard) to confirm the exact, current requirement for your Nigerian passport for either destination, and the [VisitPlane document checklist](/checklist) to build a clean, complete file. Where an interview is involved, our [interview prep tool](/interview-prep) helps you rehearse. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Don't Forget: Approval Is About You, Not Just the Country
 

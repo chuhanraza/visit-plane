@@ -116,7 +116,7 @@ Next, ensure your **admission and qualifications line up**. Your admission lette
 
 Make sure your **health insurance** is valid in Germany from your arrival date, and **apply early** — appointment slots and processing can take time, so starting right after admission protects your intake. Be honest and complete throughout.
 
-Prepare with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). VisitPlane verifies every route against official government and embassy sources, so you can prepare with confidence.
+Prepare with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Bringing Family and After You Arrive
 

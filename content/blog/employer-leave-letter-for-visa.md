@@ -64,7 +64,7 @@ The leave letter is part of your **ties-to-home** evidence, working with your NO
 
 At VisitPlane, we've mapped how ties-to-home documents shape decisions across dozens of routes. Get your leave formally approved first, then request a letter with the exact dates, and make sure it aligns with your NOC, itinerary, and flights. Keep a verification contact on the letter.
 
-Use the [VisitPlane Visa Wizard](/wizard) to confirm what your route requires, the [VisitPlane document checklist](/checklist) to assemble a complete file, and our [employment NOC guide](/blog/employment-noc-letter-for-visa) for the companion document. VisitPlane verifies every route against official government and embassy sources, so you can prepare with confidence rather than guesswork.
+Use the [VisitPlane Visa Wizard](/wizard) to confirm what your route requires, the [VisitPlane document checklist](/checklist) to assemble a complete file, and our [employment NOC guide](/blog/employment-noc-letter-for-visa) for the companion document. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Sample Leave Letter (Adapt This)
 

@@ -90,7 +90,7 @@ Start with your **finances**, the single most scrutinised part of the applicatio
 
 Next, build your **ties to Pakistan**: stable employment with a leave letter, a business, property, and family responsibilities all reassure the caseworker you'll return. Then ensure **consistency** — cover letter, itinerary, bookings, and statements must align.
 
-Finally, be **scrupulously honest** — never submit anything misleading, complete the **TB test** early, and declare any previous refusal truthfully. Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [UK visa cost guide for Pakistan](/blog/how-much-uk-visa-cost-from-pakistan-2026). VisitPlane verifies every route against official government sources, so you can prepare with confidence.
+Finally, be **scrupulously honest** — never submit anything misleading, complete the **TB test** early, and declare any previous refusal truthfully. Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [UK visa cost guide for Pakistan](/blog/how-much-uk-visa-cost-from-pakistan-2026). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Reapplying After a Refusal: A Step-by-Step Plan
 

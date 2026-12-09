@@ -99,7 +99,7 @@ Start with your **finances**, the single most scrutinised part of almost any app
 
 Next, ensure **consistency across your documents**. Flight plans, accommodation, cover letter, and statements should tell one coherent story. Mismatches invite questions and delay. Because the visit visa assesses intent, **ties to Pakistan** matter enormously — stable employment, a business, property, or dependents reassure the officer you'll return.
 
-Finally, be **honest and complete**, complete your **TB test** early, and declare any previous refusal truthfully — non-disclosure is treated far more seriously than an old rejection. Prepare with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). VisitPlane verifies every route against official government and embassy sources, so you can prepare with confidence.
+Finally, be **honest and complete**, complete your **TB test** early, and declare any previous refusal truthfully — non-disclosure is treated far more seriously than an old rejection. Prepare with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Hidden Costs People Forget
 

@@ -80,7 +80,7 @@ For a straightforward United Kingdom application, you can usually apply yourself
 
 ## How VisitPlane Helps
 
-Use the [VisitPlane Visa Wizard](/wizard) to confirm exactly what your route requires (so you don't pay for things you don't need), and the [VisitPlane document checklist](/checklist) to get your file right the first time. VisitPlane verifies every route against official government and embassy sources.
+Use the [VisitPlane Visa Wizard](/wizard) to confirm exactly what your route requires (so you don't pay for things you don't need), and the [VisitPlane document checklist](/checklist) to get your file right the first time. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Why Building the Full Estimate Matters
 

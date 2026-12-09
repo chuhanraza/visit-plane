@@ -63,7 +63,7 @@ Once you submit a stronger F-1 or B1/B2 visa application, the wait can feel long
 
 ## How VisitPlane Helps
 
-Use the [VisitPlane Visa Wizard](/wizard) to re-confirm exactly what your route requires, the [VisitPlane document checklist](/checklist) to rebuild a clean, complete file, and — where an interview is involved — our [interview prep tool](/interview-prep) to rehearse consistent, confident answers. VisitPlane verifies every route against official government and embassy sources.
+Use the [VisitPlane Visa Wizard](/wizard) to re-confirm exactly what your route requires, the [VisitPlane document checklist](/checklist) to rebuild a clean, complete file, and — where an interview is involved — our [interview prep tool](/interview-prep) to rehearse consistent, confident answers. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## The Week Before You Reapply
 

@@ -94,7 +94,7 @@ The whole interview feeds the **Genuine Student** judgement: are your choices, f
 
 Re-read your course details and your Genuine Student statement, know your funding figures and OSHC, and practise explaining your choices naturally. Our [interview prep tool](/interview-prep) helps you rehearse, and our [Australia student visa guide](/blog/australia-student-visa-indians-2026) covers the full process.
 
-Use the [VisitPlane Visa Wizard](/wizard) to confirm requirements and the [VisitPlane document checklist](/checklist) to assemble your file. VisitPlane verifies every route against official sources.
+Use the [VisitPlane Visa Wizard](/wizard) to confirm requirements and the [VisitPlane document checklist](/checklist) to assemble your file. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Strong Answers vs Red-Flag Answers
 

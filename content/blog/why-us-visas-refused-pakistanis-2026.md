@@ -107,7 +107,7 @@ Start with your **ties to Pakistan**, because that's what 214(b) tests. Build th
 
 Next, make your **finances genuine and stable**. A balance seasoned over months, with an explainable source, beats a large sum that appeared just before you applied. If a US relative is hosting you, document the relationship clearly.
 
-Then prepare for the **interview** — the decisive moment. Know your trip, funding, and reasons cold, and deliver them concisely and honestly, consistent with your DS-160. Rehearsing with our [interview prep tool](/interview-prep) builds the calm clarity officers respond to. Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [US visa cost guide for Pakistan](/blog/how-much-us-visa-cost-from-pakistan-2026). VisitPlane verifies every route against official government sources.
+Then prepare for the **interview** — the decisive moment. Know your trip, funding, and reasons cold, and deliver them concisely and honestly, consistent with your DS-160. Rehearsing with our [interview prep tool](/interview-prep) builds the calm clarity officers respond to. Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [US visa cost guide for Pakistan](/blog/how-much-us-visa-cost-from-pakistan-2026). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Reapplying After a Refusal: A Step-by-Step Plan
 

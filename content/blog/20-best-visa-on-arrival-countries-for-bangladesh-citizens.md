@@ -59,7 +59,7 @@ One habit protects your visa-on-arrival access more than any other: never overst
 
 ## How VisitPlane Helps
 
-Use the [VisitPlane Visa Wizard](/wizard) to check the **current** entry rule for your Bangladesh passport and any destination in seconds, and the [VisitPlane document checklist](/checklist) to prepare the documents you'll still need at the border. VisitPlane verifies every route against official government and embassy sources.
+Use the [VisitPlane Visa Wizard](/wizard) to check the **current** entry rule for your Bangladesh passport and any destination in seconds, and the [VisitPlane document checklist](/checklist) to prepare the documents you'll still need at the border. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## A Word on Passport Strength
 

@@ -78,7 +78,7 @@ A strong bank statement works best alongside a **consistent itinerary, proof of 
 
 At VisitPlane, we've mapped the financial-evidence patterns across dozens of visa routes, and the same principles recur everywhere. Start preparing your statement **months ahead**: keep the balance stable, route income through the account, and document the source of any large credit. If a sponsor is involved, gather their evidence early. Then align the statement with your itinerary and cover letter so every figure lines up.
 
-Use the [VisitPlane Visa Wizard](/wizard) to confirm what your route requires, the [VisitPlane document checklist](/checklist) to assemble a complete file, and our [proof of funds guide](/blog/proof-of-funds-visa-applications) for more detail. VisitPlane verifies every route against official government and embassy sources, so you can prepare with confidence rather than guesswork.
+Use the [VisitPlane Visa Wizard](/wizard) to confirm what your route requires, the [VisitPlane document checklist](/checklist) to assemble a complete file, and our [proof of funds guide](/blog/proof-of-funds-visa-applications) for more detail. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## A Quick Self-Check Before You Submit
 

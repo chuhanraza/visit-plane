@@ -98,7 +98,7 @@ Because the visit visa assesses intent, **ties to India** matter enormously. Evi
 
 Finally, be **honest and complete**. Declaring a previous refusal — for any country — is almost always better than hiding it, because non-disclosure is treated far more seriously than an old rejection. Submit every requested document and apply with enough time to absorb processing and any follow-up requests.
 
-A practical way to pull this together is to use the [VisitPlane Visa Wizard](/wizard), work through the [VisitPlane document checklist](/checklist), and browse our [destination guides](/destinations). VisitPlane verifies every route against official government and embassy sources, so you can prepare with confidence rather than guesswork.
+A practical way to pull this together is to use the [VisitPlane Visa Wizard](/wizard), work through the [VisitPlane document checklist](/checklist), and browse our [destination guides](/destinations). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Common Mistakes to Avoid
 

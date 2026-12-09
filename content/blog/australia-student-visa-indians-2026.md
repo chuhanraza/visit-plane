@@ -119,7 +119,7 @@ The decisive elements are your **finances** and your **Genuine Student** case. F
 
 Next, ensure **consistency** between your CoE, academic records, and the rest of your file. Mismatched details are an avoidable cause of delay. Make sure your **OSHC covers the full visa period** and is in place before you apply.
 
-Finally, be **honest and complete** — declare any prior refusals truthfully and complete biometrics and any health exam promptly. Prepare with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). VisitPlane verifies every route against official government sources, so you can prepare with confidence rather than guesswork.
+Finally, be **honest and complete** — declare any prior refusals truthfully and complete biometrics and any health exam promptly. Prepare with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Bringing Family and After You Arrive
 

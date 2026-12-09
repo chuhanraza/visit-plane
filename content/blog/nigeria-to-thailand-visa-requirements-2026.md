@@ -137,7 +137,7 @@ Start with your **finances**. Officers and the e-Visa system want to see that yo
 
 Next, line up your **supporting documents** — a confirmed return ticket and hotel bookings that align with your stated dates. Mismatches between your itinerary and your bookings invite questions. Because tourist visas assess intent, it helps to show **ties to Nigeria** — employment, business, or family — so the picture is of a genuine visitor who will return.
 
-Finally, apply through the **official portal**, submit clear scans, and give yourself time before travel. Be honest and complete, and declare any prior refusals truthfully. Prepare with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). VisitPlane verifies every route against official government sources, so you can prepare with confidence.
+Finally, apply through the **official portal**, submit clear scans, and give yourself time before travel. Be honest and complete, and declare any prior refusals truthfully. Prepare with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Frequently Asked Questions
 

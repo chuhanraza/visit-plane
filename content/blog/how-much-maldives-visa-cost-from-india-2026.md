@@ -92,7 +92,7 @@ First, **complete the IMUGA Traveller Declaration** within the required window b
 
 Third, ensure your **passport has at least six months' validity** and blank pages. Finally, if you plan to stay beyond 30 days, understand the **extension process and fee** in advance rather than scrambling locally. With those in hand, the free visa is stamped in minutes and you're on your way to the beach.
 
-Prepare with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). VisitPlane verifies every route against official government sources, so you can prepare with confidence.
+Prepare with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Choosing Your Island: The Biggest Cost Decision
 

@@ -63,7 +63,7 @@ A **4–5 day Dubai trip** for an Indian traveller often lands around **₹60,00
 
 At VisitPlane, we've mapped both routes. For **Dubai**, arrange the e-visa through a licensed channel, check passport details carefully, and carry a return ticket and hotel booking for arrival. For **Singapore**, apply through an authorised channel, evidence funds and ties, and line up bookings.
 
-For both, pre-book big-ticket attractions online (often cheaper), use a forex/low-fee card, and respect local rules — especially Singapore's strict fines. Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [Dubai tourist visa guide](/blog/dubai-tourist-visa-complete-guide-indians) and [UAE visa cost guide](/blog/how-much-uae-visa-cost-from-india-2026). VisitPlane verifies every route against official sources.
+For both, pre-book big-ticket attractions online (often cheaper), use a forex/low-fee card, and respect local rules — especially Singapore's strict fines. Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [Dubai tourist visa guide](/blog/dubai-tourist-visa-complete-guide-indians) and [UAE visa cost guide](/blog/how-much-uae-visa-cost-from-india-2026). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Common Mistakes to Avoid
 

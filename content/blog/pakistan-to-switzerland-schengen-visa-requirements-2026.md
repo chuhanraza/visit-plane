@@ -137,7 +137,7 @@ Next, ensure **consistency across your documents**. Flight dates, hotels, cover 
 
 Because the Schengen visa assesses intent, **ties to Pakistan** matter enormously — stable employment, a business, property, or dependents reassure the officer you'll return. It's the overall picture that counts.
 
-Finally, be **honest and complete**. Declaring a past refusal is almost always better than hiding it. Submit every requested document, check every field, and apply early. Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). VisitPlane verifies every route against official government and embassy sources, so you can prepare with confidence.
+Finally, be **honest and complete**. Declaring a past refusal is almost always better than hiding it. Submit every requested document, check every field, and apply early. Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Frequently Asked Questions
 

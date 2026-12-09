@@ -147,7 +147,7 @@ Because subclass 600 turns on intent, **ties to Pakistan** matter enormously. Ev
 
 Finally, be **honest and complete**. Declaring a previous refusal — for any country — is almost always better than hiding it, because non-disclosure is treated far more seriously than an old rejection. Submit every requested document, double-check every field, and apply with enough time to absorb biometrics, health checks, and any follow-up.
 
-Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). VisitPlane verifies every route against official government and embassy sources, so you can prepare with confidence rather than guesswork.
+Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Frequently Asked Questions
 

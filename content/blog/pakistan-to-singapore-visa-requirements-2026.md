@@ -138,7 +138,7 @@ Next, focus on your **finances** and **ties to Pakistan**. Officers want to see 
 
 Then ensure **consistency**: your flights, hotel, and stated purpose should line up. A confirmed return ticket and accommodation booking pre-empt obvious questions. Be honest and complete — declare any prior refusals truthfully — and apply with enough time for processing.
 
-Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). VisitPlane verifies every route against official government sources, so you can prepare with confidence.
+Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Frequently Asked Questions
 

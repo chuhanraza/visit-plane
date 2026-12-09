@@ -92,7 +92,7 @@ Start with your **ties to India**, the heart of GTE. Build a clear picture of wh
 
 Make your **finances genuine and stable**: a balance held over several months, with an explainable source, is far more convincing than a sudden deposit. Then ensure **consistency** — your statement of purpose, itinerary, invitation, and accommodation should tell one coherent story.
 
-Finally, be **honest and complete** — declare any previous refusal truthfully, attend biometrics promptly, and respond to any request quickly. Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [India to Australia visa guide](/blog/india-to-australia-visa-requirements-2026). VisitPlane verifies every route against official government sources, so you can prepare with confidence.
+Finally, be **honest and complete** — declare any previous refusal truthfully, attend biometrics promptly, and respond to any request quickly. Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [India to Australia visa guide](/blog/india-to-australia-visa-requirements-2026). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Reapplying After a Refusal: A Step-by-Step Plan
 

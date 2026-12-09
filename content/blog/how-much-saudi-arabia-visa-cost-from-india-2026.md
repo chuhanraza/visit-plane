@@ -106,7 +106,7 @@ First, **use the official Visit Saudi portal** or a reputable provider — the v
 
 Third, **carry your supporting documents** for arrival — a return ticket, hotel booking, and proof you can support your stay. Although the e-visa is light on paperwork, immigration may ask. Finally, **respect the visa's terms** — it's a tourist visa, not a work or pilgrimage-season Hajj permit, so use the correct route for your purpose and don't overstay.
 
-Prepare with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). VisitPlane verifies every route against official government sources, so you can prepare with confidence.
+Prepare with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## When to Visit and How It Shapes Your Budget
 

@@ -134,7 +134,7 @@ Start with your **finances**, the single most scrutinised part of almost any app
 
 Japan places particular weight on the **itinerary**. A detailed, realistic day-by-day plan — matched to your flight and hotel bookings — signals a genuine tourist and smooths the decision. Vague or contradictory plans are a common reason for delay.
 
-Because the tourist visa assesses intent, **ties to Pakistan** matter — stable employment, a business, property, or family reassure the officer you'll return. Be honest and complete, fill the form precisely, and apply with time to spare. Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). VisitPlane verifies every route against official government and embassy sources, so you can prepare with confidence.
+Because the tourist visa assesses intent, **ties to Pakistan** matter — stable employment, a business, property, or family reassure the officer you'll return. Be honest and complete, fill the form precisely, and apply with time to spare. Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Frequently Asked Questions
 

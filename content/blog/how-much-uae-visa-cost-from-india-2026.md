@@ -96,7 +96,7 @@ Third, keep your **funds and intent clear**. While the tourist e-visa itself is 
 
 Finally, **mind your dates**. Track the difference between the visa's validity (when you must enter) and the permitted stay, and never overstay — UAE overstay fines accumulate daily.
 
-A practical way to prepare is the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). VisitPlane verifies every route against official government sources, so you can prepare with confidence.
+A practical way to prepare is the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Cheaper and Pricier Ways to Get the Same Visa
 

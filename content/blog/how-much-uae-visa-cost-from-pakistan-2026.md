@@ -92,7 +92,7 @@ Second, ensure your **passport and details are accurate**. The most common cause
 
 Third, keep your **funds and intent clear**. While the tourist e-visa itself is light on documentation, immigration on arrival may ask for a return ticket, hotel booking, and proof you can support your stay. Carry these to avoid trouble at the airport. Finally, **mind your dates** — never overstay, as UAE fines accumulate daily.
 
-Prepare with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). VisitPlane verifies every route against official government sources, so you can prepare with confidence.
+Prepare with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Hidden Costs People Forget
 

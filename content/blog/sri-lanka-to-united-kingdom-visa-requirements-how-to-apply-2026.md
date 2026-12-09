@@ -72,7 +72,7 @@ Budget beyond the visa fee itself. Plan for the **application fee**, any **biome
 
 Confirm your eligibility route and requirements, build a clean multi-month funds history, gather your ties evidence, prepare a short cover letter and any invitation, and apply early through the official channel. Our [document checklist](/checklist) walks through the full set, and our [interview prep tool](/interview-prep) helps where an interview is involved.
 
-Use the [VisitPlane Visa Wizard](/wizard) to confirm requirements and the [VisitPlane document checklist](/checklist) to assemble your file. VisitPlane verifies every route against official sources.
+Use the [VisitPlane Visa Wizard](/wizard) to confirm requirements and the [VisitPlane document checklist](/checklist) to assemble your file. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## After You Apply: What to Expect
 

@@ -146,7 +146,7 @@ Then focus on your **finances**, the single most scrutinised part of almost any 
 
 Next, ensure **consistency** across flights, hotels, cover letter, and statements. Because tourist visas assess intent, **ties to Bangladesh** matter enormously — stable employment, a business, property, or dependents reassure the officer you'll return. Be honest and complete, and declare any prior refusals truthfully.
 
-Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). VisitPlane verifies every route against official government and embassy sources, so you can prepare with confidence.
+Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Frequently Asked Questions
 

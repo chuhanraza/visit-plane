@@ -99,7 +99,7 @@ Every question, however casual, feeds the 214(b) judgement: are your ties to Ind
 
 Rehearse the common questions until your answers are natural and brief, ensure everything matches your DS-160, and be ready to state your ties to India confidently. Our [interview prep tool](/interview-prep) lets you practise the exact questions and build calm delivery.
 
-Use the [VisitPlane Visa Wizard](/wizard) to confirm requirements, the [VisitPlane document checklist](/checklist) to assemble your file, and our [US visa cost guide](/blog/how-much-us-visa-cost-from-india-2026) for the full process. VisitPlane verifies every route against official sources.
+Use the [VisitPlane Visa Wizard](/wizard) to confirm requirements, the [VisitPlane document checklist](/checklist) to assemble your file, and our [US visa cost guide](/blog/how-much-us-visa-cost-from-india-2026) for the full process. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Strong Answers vs Red-Flag Answers
 

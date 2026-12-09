@@ -68,7 +68,7 @@ The NOC is a cornerstone of your **ties-to-home** evidence, working alongside pr
 
 At VisitPlane, we've mapped how ties-to-home evidence shapes decisions across dozens of routes. Request your NOC **after your leave is formally approved** so the dates are exact, make sure the salary and tenure line up with your bank statements, and keep a contact on the letter for verification. Pair it with your funds evidence and itinerary for a coherent file.
 
-Use the [VisitPlane Visa Wizard](/wizard) to confirm what your route requires, the [VisitPlane document checklist](/checklist) to assemble a complete file, and our [bank statement guide](/blog/bank-statement-for-visa-application) to strengthen the financial side. VisitPlane verifies every route against official government and embassy sources, so you can prepare with confidence rather than guesswork.
+Use the [VisitPlane Visa Wizard](/wizard) to confirm what your route requires, the [VisitPlane document checklist](/checklist) to assemble a complete file, and our [bank statement guide](/blog/bank-statement-for-visa-application) to strengthen the financial side. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Sample NOC Wording (Adapt This)
 

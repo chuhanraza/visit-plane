@@ -63,7 +63,7 @@ At VisitPlane, we've mapped these patterns across dozens of routes, and the advi
 
 For **both** visas, the fundamentals are the same: **genuine, stable funds** seasoned over 3–6 months, **clear ties to India** (job, business, property, family) to show you'll return, and a **consistent itinerary** matching your bookings. For **Schengen**, add €30,000 insurance and apply to the correct consulate; for the **UK**, focus on a credible genuine-visitor profile.
 
-Apply early, keep travel bookings refundable until approval, and declare any past refusal honestly. Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [Schengen cost guide](/blog/how-much-portugal-visa-cost-from-india-2026) and [UK cost guide](/blog/how-much-uk-visa-cost-from-india-2026). VisitPlane verifies every route against official government sources.
+Apply early, keep travel bookings refundable until approval, and declare any past refusal honestly. Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [Schengen cost guide](/blog/how-much-portugal-visa-cost-from-india-2026) and [UK cost guide](/blog/how-much-uk-visa-cost-from-india-2026). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Common Mistakes to Avoid
 

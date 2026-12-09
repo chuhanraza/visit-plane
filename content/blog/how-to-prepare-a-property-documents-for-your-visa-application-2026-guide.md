@@ -49,7 +49,7 @@ Start early so you're not chasing a signature or a translation at the last minut
 
 ## How VisitPlane Helps
 
-Use the [VisitPlane Visa Wizard](/wizard) to confirm exactly which documents your route requires, and the [VisitPlane document checklist](/checklist) to assemble a complete, consistent file — with your property documents in its proper place. VisitPlane verifies every route against official government and embassy sources.
+Use the [VisitPlane Visa Wizard](/wizard) to confirm exactly which documents your route requires, and the [VisitPlane document checklist](/checklist) to assemble a complete, consistent file — with your property documents in its proper place. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Plan in the Right Order
 

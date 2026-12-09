@@ -96,7 +96,7 @@ Start with a strong **purpose-of-travel letter** and a clear, realistic itinerar
 
 Make your **finances genuine and stable**: a balance held over several months, with an explainable source, beats a sudden deposit. If relatives in Canada are hosting, document them — but make sure your **ties to Pakistan** (employment, business, property, family) are at least as strong, so the officer sees a clear reason you'll return.
 
-If you've travelled before, **showcase that history**; if not, lean harder on ties and finances. Request your **GCMS notes** after any refusal to target the exact weakness. Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [Canada study permit guide for Pakistan](/blog/canada-student-visa-pakistan-2026). VisitPlane verifies every route against official government sources, so you can prepare with confidence.
+If you've travelled before, **showcase that history**; if not, lean harder on ties and finances. Request your **GCMS notes** after any refusal to target the exact weakness. Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [Canada study permit guide for Pakistan](/blog/canada-student-visa-pakistan-2026). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Reapplying After a Refusal: A Step-by-Step Plan
 

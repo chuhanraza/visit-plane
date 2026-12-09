@@ -105,7 +105,7 @@ Next, write a strong **statement of purpose**. Explain why this programme and in
 
 Make sure your **PAL and acceptance letter** are valid and match your application, and complete **biometrics** promptly. Be honest and complete throughout; declaring any prior refusals truthfully is always better than omitting them.
 
-Prepare with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). VisitPlane verifies every route against official government and embassy sources, so you can prepare with confidence rather than guesswork.
+Prepare with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Key Dates and Deadlines
 

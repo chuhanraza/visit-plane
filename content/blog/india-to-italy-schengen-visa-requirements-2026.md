@@ -145,7 +145,7 @@ Because the Schengen visa assesses intent, **ties to India** matter enormously. 
 
 Finally, be **honest and complete**. Declaring a past refusal is almost always better than hiding it, since non-disclosure is treated more seriously than an old rejection. Submit every requested document, check every field, and apply early enough to absorb delays.
 
-Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). VisitPlane verifies every route against official government and embassy sources, so you can prepare with confidence.
+Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Frequently Asked Questions
 

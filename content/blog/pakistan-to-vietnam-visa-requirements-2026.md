@@ -142,7 +142,7 @@ Second, choose your **entry and exit points and entry type carefully**. The e-Vi
 
 Third, although the e-Visa is light on paperwork, carry **proof of onward travel and accommodation** for immigration on arrival. Apply only through the **official portal**, give yourself a week or two before travel, and you'll have your visa by email well in time.
 
-Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). VisitPlane verifies every route against official government sources, so you can prepare with confidence.
+Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Frequently Asked Questions
 

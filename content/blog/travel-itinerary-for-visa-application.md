@@ -68,7 +68,7 @@ The itinerary is the connective tissue of your file — it should align with you
 
 At VisitPlane, we've mapped how itineraries influence decisions across dozens of routes. Build your plan first, then make refundable bookings that match it exactly, and write your cover letter to narrate the same itinerary. Keep everything consistent and avoid paying for non-refundable travel until you're approved.
 
-Use the [VisitPlane Visa Wizard](/wizard) to confirm what your route requires, the [VisitPlane document checklist](/checklist) to assemble a complete file, and our [cover letter guide](/blog/how-to-write-visa-cover-letter) to narrate your itinerary persuasively. VisitPlane verifies every route against official government and embassy sources, so you can prepare with confidence rather than guesswork.
+Use the [VisitPlane Visa Wizard](/wizard) to confirm what your route requires, the [VisitPlane document checklist](/checklist) to assemble a complete file, and our [cover letter guide](/blog/how-to-write-visa-cover-letter) to narrate your itinerary persuasively. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Sample Day-by-Day Itinerary (Adapt This)
 

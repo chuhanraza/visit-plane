@@ -109,7 +109,7 @@ Start with your **finances**, the single most scrutinised part of the applicatio
 
 Next, ensure **consistency across your documents** — flights, hotels, cover letter, and statements should tell one story. Mismatches are the single biggest avoidable cause of refusal. Because the visa assesses intent, **ties to Pakistan** matter enormously: stable employment, a business, property, or dependents reassure the officer you'll return.
 
-Finally, get the **basics** right — €30,000 insurance, the correct consulate, a signed form, a compliant photo — and be honest about any past refusal. Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [Schengen visa from Pakistan guide](/blog/schengen-visa-from-pakistan-2026). VisitPlane verifies every route against official government and embassy sources.
+Finally, get the **basics** right — €30,000 insurance, the correct consulate, a signed form, a compliant photo — and be honest about any past refusal. Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [Schengen visa from Pakistan guide](/blog/schengen-visa-from-pakistan-2026). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Reapplying After a Refusal: A Step-by-Step Plan
 

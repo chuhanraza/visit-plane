@@ -81,7 +81,7 @@ Start with your **finances**. Officers check that your funds are *genuine and st
 
 Next, ensure **consistency across your story**. Your stated purpose, itinerary, and documents should align, and in the interview you should answer concisely and truthfully — contradictions invite doubt. Because the visitor visa turns on intent, **ties to Pakistan** matter enormously: stable employment, a business, property, or dependents reassure the officer you'll return.
 
-Finally, be **honest and complete** — declare any previous refusal truthfully, and never use unofficial agents promising guaranteed approvals. Prepare with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). VisitPlane verifies every route against official government and embassy sources, so you can prepare with confidence.
+Finally, be **honest and complete** — declare any previous refusal truthfully, and never use unofficial agents promising guaranteed approvals. Prepare with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Hidden Costs People Forget
 

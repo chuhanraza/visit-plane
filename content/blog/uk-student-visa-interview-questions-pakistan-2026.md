@@ -94,7 +94,7 @@ The single question behind it all is: *are you a genuine student?* Detailed cour
 
 Re-read your course page and learn the modules and why you chose it, know your funding figures and English score, complete your TB test, and practise speaking about your choices naturally. Our [interview prep tool](/interview-prep) helps you rehearse, and our [UK student visa guide](/blog/uk-student-visa-pakistan-2026) covers the full process.
 
-Use the [VisitPlane Visa Wizard](/wizard) to confirm requirements and the [VisitPlane document checklist](/checklist) to assemble your file. VisitPlane verifies every route against official sources.
+Use the [VisitPlane Visa Wizard](/wizard) to confirm requirements and the [VisitPlane document checklist](/checklist) to assemble your file. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Strong Answers vs Red-Flag Answers
 

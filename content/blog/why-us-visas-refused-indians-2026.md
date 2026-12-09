@@ -113,7 +113,7 @@ Next, make your **finances genuine and stable**. A balance that has sat comforta
 
 Then prepare for the **interview** itself — the decisive moment. Know your trip, your funding, and your reasons cold, and deliver them concisely and honestly. Consistency with your DS-160 is essential. Rehearsing with our [interview prep tool](/interview-prep) builds the calm clarity officers respond to.
 
-Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [US visa cost guide](/blog/how-much-us-visa-cost-from-india-2026). VisitPlane verifies every route against official government sources, so you can prepare with confidence rather than guesswork.
+Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [US visa cost guide](/blog/how-much-us-visa-cost-from-india-2026). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Reapplying After a Refusal: A Step-by-Step Plan
 

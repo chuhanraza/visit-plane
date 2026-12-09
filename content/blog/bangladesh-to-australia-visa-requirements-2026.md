@@ -136,7 +136,7 @@ Start with your **finances**, the single most scrutinised part of almost any app
 
 Next, ensure **consistency** — your itinerary, invitation, accommodation, and statements should tell one coherent story. Mismatches invite questions and slow the decision. Because subclass 600 turns on intent, **ties to Bangladesh** matter enormously: stable employment, a business, property, or dependents reassure the officer you'll return.
 
-Finally, be **honest and complete** — declare any previous refusal truthfully, and respond to any request promptly. Prepare with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). VisitPlane verifies every route against official government and embassy sources, so you can prepare with confidence rather than guesswork.
+Finally, be **honest and complete** — declare any previous refusal truthfully, and respond to any request promptly. Prepare with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Frequently Asked Questions
 

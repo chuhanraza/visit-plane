@@ -67,7 +67,7 @@ The decisive factor is **financial evidence**. For Canada, evidence tuition plus
 
 Next, present a **coherent study plan**: why this course, this country, and how it fits your career. Make sure your **academic records and English scores** match the offer, arrange **OSHC** (Australia) for the full period, and apply early to respect intake deadlines.
 
-Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [Australia student visa guide](/blog/australia-student-visa-indians-2026) and [Canada study permit guide](/blog/canada-student-visa-pakistan-2026). VisitPlane verifies every route against official government sources, so you can prepare with confidence rather than guesswork.
+Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [Australia student visa guide](/blog/australia-student-visa-indians-2026) and [Canada study permit guide](/blog/canada-student-visa-pakistan-2026). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Common Mistakes to Avoid
 

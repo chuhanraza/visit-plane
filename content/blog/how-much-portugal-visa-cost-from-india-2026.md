@@ -104,7 +104,7 @@ Start with your **finances**, the single most scrutinised part of almost any app
 
 Next, ensure **consistency across your documents**. Flights, hotels, cover letter, and statements should tell one story. Mismatches invite questions. Because the Schengen visa assesses intent, **ties to India** matter enormously — stable employment, a business, property, or dependents reassure the officer you'll return.
 
-Finally, apply to the **correct consulate** (Portugal only if it's your main destination), be honest and complete, and declare any prior refusal truthfully. Prepare with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). VisitPlane verifies every route against official government and embassy sources, so you can prepare with confidence.
+Finally, apply to the **correct consulate** (Portugal only if it's your main destination), be honest and complete, and declare any prior refusal truthfully. Prepare with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Processing Time and How It Affects Planning
 

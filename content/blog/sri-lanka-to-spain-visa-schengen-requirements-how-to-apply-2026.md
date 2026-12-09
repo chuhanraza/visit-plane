@@ -88,7 +88,7 @@ If this is your first international trip, give yourself extra runway. Build your
 
 Confirm your route and requirements, build a clean multi-month funds history, gather your ties evidence, prepare a short cover letter and any invitation, and apply early. Our [document checklist](/checklist) walks through the full set.
 
-Use the [VisitPlane Visa Wizard](/wizard) to confirm requirements and the [VisitPlane document checklist](/checklist) to assemble your file. VisitPlane verifies every route against official sources.
+Use the [VisitPlane Visa Wizard](/wizard) to confirm requirements and the [VisitPlane document checklist](/checklist) to assemble your file. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## A Quick Note on Onward Travel
 

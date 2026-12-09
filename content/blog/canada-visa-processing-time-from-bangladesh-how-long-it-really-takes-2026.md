@@ -61,7 +61,7 @@ Most avoidable delays share one root cause: applying before the file is truly re
 
 ## How VisitPlane Helps
 
-Use the [VisitPlane Visa Wizard](/wizard) to confirm exactly what your route requires, and the [VisitPlane document checklist](/checklist) to assemble a complete, consistent file that won't get held up. VisitPlane verifies every route against official government and embassy sources.
+Use the [VisitPlane Visa Wizard](/wizard) to confirm exactly what your route requires, and the [VisitPlane document checklist](/checklist) to assemble a complete, consistent file that won't get held up. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Keep a Simple Timeline of Your Own
 

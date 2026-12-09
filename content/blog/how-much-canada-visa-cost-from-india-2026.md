@@ -95,7 +95,7 @@ Start with your **finances**, the single most scrutinised part of almost any app
 
 Next, ensure **consistency across your documents**. Your itinerary, invitation, accommodation, and statements should tell one coherent story. Mismatches invite questions and slow the decision. Because the visitor visa assesses intent, **ties to India** matter enormously — stable employment, a business, property, or dependents reassure the officer you'll return.
 
-Finally, be **honest and complete** — a clear, well-written purpose-of-travel letter helps a lot, and declaring any previous refusal truthfully is always better than hiding it. Prepare with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). VisitPlane verifies every route against official government and embassy sources, so you can prepare with confidence.
+Finally, be **honest and complete** — a clear, well-written purpose-of-travel letter helps a lot, and declaring any previous refusal truthfully is always better than hiding it. Prepare with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Processing Time and How It Affects Planning
 

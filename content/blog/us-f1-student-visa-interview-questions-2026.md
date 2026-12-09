@@ -93,7 +93,7 @@ Behind every question are the same three checks: **genuine student** (do your ch
 
 Rehearse the common questions aloud until your answers are natural and brief. Make sure everything you'll say matches your **DS-160 and I-20**. Know your finances cold. Keep your documents organised, but expect the **conversation** to decide it. Our [interview prep tool](/interview-prep) lets you practise the exact questions and build the calm delivery officers respond to.
 
-Use the [VisitPlane Visa Wizard](/wizard) to confirm requirements, the [VisitPlane document checklist](/checklist) to assemble your file, and our [US F-1 student visa guide](/blog/us-student-visa-f1-pakistan-2026) for the full process. VisitPlane verifies every route against official sources.
+Use the [VisitPlane Visa Wizard](/wizard) to confirm requirements, the [VisitPlane document checklist](/checklist) to assemble your file, and our [US F-1 student visa guide](/blog/us-student-visa-f1-pakistan-2026) for the full process. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## A Sample Two-Minute Interview (Mock Transcript)
 

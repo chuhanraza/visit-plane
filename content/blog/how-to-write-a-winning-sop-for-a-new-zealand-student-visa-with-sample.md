@@ -66,7 +66,7 @@ If you've applied to several institutions, don't send one identical SOP to all. 
 
 Re-read your course page and note the exact modules and reasons that fit you, confirm your funding figures match your documents, draft the SOP in your own words, then cut every sentence that doesn't answer one of the four questions. For New Zealand, align it with your student-visa application. Our [document checklist](/checklist) covers the rest of the file.
 
-Use the [VisitPlane Visa Wizard](/wizard) to confirm your requirements and the [VisitPlane document checklist](/checklist) to assemble your file. VisitPlane verifies every route against official sources.
+Use the [VisitPlane Visa Wizard](/wizard) to confirm your requirements and the [VisitPlane document checklist](/checklist) to assemble your file. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## A Quick Self-Check Before You Submit
 

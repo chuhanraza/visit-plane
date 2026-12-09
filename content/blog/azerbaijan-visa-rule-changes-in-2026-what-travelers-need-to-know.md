@@ -49,7 +49,7 @@ If you're mid-process or recently applied, don't assume the worst. Transitional 
 
 ## How VisitPlane Helps
 
-Use the [VisitPlane Visa Wizard](/wizard) to confirm the **current** requirement for your nationality and route to Azerbaijan, and the [VisitPlane document checklist](/checklist) to prepare exactly what the latest rules ask for. VisitPlane verifies every route against official government and embassy sources, so you're working from current information rather than a stale list.
+Use the [VisitPlane Visa Wizard](/wizard) to confirm the **current** requirement for your nationality and route to Azerbaijan, and the [VisitPlane document checklist](/checklist) to prepare exactly what the latest rules ask for. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Plan in the Right Order
 

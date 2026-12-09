@@ -103,7 +103,7 @@ Next, prepare for the **genuine-student and intent assessment**. F-1 is a non-im
 
 Finally, be **organised and honest**. Have your I-20, SEVIS receipt, DS-160 confirmation, academic records, and financial proof ready and matching. Declare any prior visa refusals truthfully. Rehearsing with our [interview prep tool](/interview-prep) builds the calm, clear delivery that officers respond to.
 
-Prepare with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). VisitPlane verifies every route against official government and embassy sources, so you can prepare with confidence rather than guesswork.
+Prepare with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Key Dates and Deadlines
 

@@ -65,7 +65,7 @@ At VisitPlane, we've mapped these patterns across dozens of routes, and the advi
 
 The cornerstone is **financial evidence**. For the UK, hold funds for the full 28-day window and complete the **TB test** early. For Australia, show genuine, stable funds, arrange **OSHC** for the full period, and write a credible **Genuine Student** statement. Money seasoned over time beats a sudden deposit; a documented education loan is widely accepted.
 
-Present a **coherent study plan** (why this course, this country, your career goals), ensure your **academic records and English scores** match the offer, and apply early. Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [UK student visa guide](/blog/uk-student-visa-pakistan-2026) and [Australia student visa guide](/blog/australia-student-visa-indians-2026). VisitPlane verifies every route against official government sources.
+Present a **coherent study plan** (why this course, this country, your career goals), ensure your **academic records and English scores** match the offer, and apply early. Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [UK student visa guide](/blog/uk-student-visa-pakistan-2026) and [Australia student visa guide](/blog/australia-student-visa-indians-2026). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Common Mistakes to Avoid
 

@@ -88,7 +88,7 @@ Next, ensure **consistency across your documents**. Flights, hotels, cover lette
 
 Because the Schengen visa assesses intent, **ties to India** matter enormously — stable employment, a business, property, or dependents reassure the officer you'll return. And applying to the **correct consulate** (France only if it's your main destination) avoids rejection and rework. Be honest and complete, and respond to any request immediately.
 
-Prepare with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). VisitPlane verifies every route against official government and embassy sources, so you can plan with confidence.
+Prepare with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## What Happens If You're Refused
 

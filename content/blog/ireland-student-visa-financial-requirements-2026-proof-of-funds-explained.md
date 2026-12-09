@@ -74,7 +74,7 @@ The biggest, cheapest improvement you can make is **starting early**. Aim to hav
 
 Confirm the exact figure for your course and city, build your funds early so you have a clean multi-month history, gather your source documents, and keep tuition evidence separate from living-cost evidence so an officer can see each layer clearly. Our [document checklist](/checklist) walks through the full set.
 
-Use the [VisitPlane Visa Wizard](/wizard) to confirm your requirements and the [VisitPlane document checklist](/checklist) to assemble your file. VisitPlane verifies every route against official sources.
+Use the [VisitPlane Visa Wizard](/wizard) to confirm your requirements and the [VisitPlane document checklist](/checklist) to assemble your file. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Self-Funded or Sponsored: Getting the Paperwork Right
 

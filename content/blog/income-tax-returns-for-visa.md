@@ -61,7 +61,7 @@ ITRs are part of your **financial and ties evidence**, working alongside bank st
 
 At VisitPlane, we've mapped how income evidence is assessed across dozens of routes. Gather your **last 2–3 years** of filed returns, check that every figure aligns with your bank statements and payslips, and pair them with your employer letter (salaried) or business documents (self-employed) for a consistent, verifiable picture.
 
-Use the [VisitPlane Visa Wizard](/wizard) to confirm what your route requires, the [VisitPlane document checklist](/checklist) to assemble a complete file, and our [bank statement guide](/blog/bank-statement-for-visa-application) to strengthen the financial side. VisitPlane verifies every route against official government and embassy sources, so you can prepare with confidence rather than guesswork.
+Use the [VisitPlane Visa Wizard](/wizard) to confirm what your route requires, the [VisitPlane document checklist](/checklist) to assemble a complete file, and our [bank statement guide](/blog/bank-statement-for-visa-application) to strengthen the financial side. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## How to Read Your ITR Like an Officer
 

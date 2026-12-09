@@ -57,7 +57,7 @@ If you're approved, check the visa details — **name, validity, and entry type*
 
 ## How VisitPlane Helps
 
-Use the [VisitPlane Visa Wizard](/wizard) to confirm exactly what your route requires, and the [VisitPlane document checklist](/checklist) to assemble a complete, consistent file that won't get held up for missing paperwork. VisitPlane verifies every route against official government and embassy sources.
+Use the [VisitPlane Visa Wizard](/wizard) to confirm exactly what your route requires, and the [VisitPlane document checklist](/checklist) to assemble a complete, consistent file that won't get held up for missing paperwork. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## First-Time vs Repeat Applicants
 

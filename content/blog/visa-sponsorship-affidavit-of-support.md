@@ -64,7 +64,7 @@ Sponsorship is one pillar of your financial evidence, and it works best when the
 
 At VisitPlane, we've mapped how sponsorship is assessed across dozens of routes. Have your sponsor prepare their letter and financial evidence **early**, confirm whether your destination uses an official obligation form, and make sure any transfers are documented and the relationship is clearly evidenced.
 
-Use the [VisitPlane Visa Wizard](/wizard) to confirm what your route requires, the [VisitPlane document checklist](/checklist) to assemble a complete file, and our [proof of funds guide](/blog/proof-of-funds-visa-applications) for the financial fundamentals. VisitPlane verifies every route against official government and embassy sources, so you can prepare with confidence rather than guesswork.
+Use the [VisitPlane Visa Wizard](/wizard) to confirm what your route requires, the [VisitPlane document checklist](/checklist) to assemble a complete file, and our [proof of funds guide](/blog/proof-of-funds-visa-applications) for the financial fundamentals. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Sample Sponsorship Letter (Adapt This)
 

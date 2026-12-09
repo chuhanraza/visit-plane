@@ -103,7 +103,7 @@ Next, ensure **consistency between your CAS and your documents**. The qualificat
 
 Be ready for the **genuine student** assessment: understand your course, why you chose it and the university, and how it fits your career plans. A clear, honest explanation goes a long way. Finally, complete every step — the **TB test** is mandatory for Pakistani applicants, and missing it stalls the whole application.
 
-Prepare with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). VisitPlane verifies every route against official government and embassy sources, so you can prepare with confidence rather than guesswork.
+Prepare with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Key Dates and Deadlines
 

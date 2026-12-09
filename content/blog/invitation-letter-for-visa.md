@@ -73,7 +73,7 @@ An invitation letter supports — but doesn't replace — your own evidence. You
 
 At VisitPlane, we've mapped how supporting documents influence decisions across dozens of routes. Ask your host to prepare the letter and their evidence **early**, check whether your destination requires an official sponsorship form, and make sure every date and detail matches the rest of your file.
 
-Use the [VisitPlane Visa Wizard](/wizard) to confirm what your route requires, the [VisitPlane document checklist](/checklist) to assemble a complete file, and our [visa cover letter guide](/blog/how-to-write-visa-cover-letter) for the companion document you write yourself. VisitPlane verifies every route against official government and embassy sources, so you can prepare with confidence rather than guesswork.
+Use the [VisitPlane Visa Wizard](/wizard) to confirm what your route requires, the [VisitPlane document checklist](/checklist) to assemble a complete file, and our [visa cover letter guide](/blog/how-to-write-visa-cover-letter) for the companion document you write yourself. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Sample Invitation Letter (Adapt This)
 

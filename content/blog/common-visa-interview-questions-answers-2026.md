@@ -98,7 +98,7 @@ Whatever the wording, four questions sit underneath: is the **purpose genuine**,
 
 Rehearse these 20 questions aloud until your answers are natural and brief, make sure everything matches your application, and know your key figures. Our [interview prep tool](/interview-prep) lets you practise route-specific questions and build calm delivery.
 
-Use the [VisitPlane Visa Wizard](/wizard) to confirm requirements and the [VisitPlane document checklist](/checklist) to assemble your file. VisitPlane verifies every route against official sources.
+Use the [VisitPlane Visa Wizard](/wizard) to confirm requirements and the [VisitPlane document checklist](/checklist) to assemble your file. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Strong Answers vs Red-Flag Answers
 

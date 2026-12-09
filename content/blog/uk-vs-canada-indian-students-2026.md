@@ -71,7 +71,7 @@ The cornerstone is **financial evidence**. For the UK, hold the required funds f
 
 Next, present a **coherent study plan**: why this course, this country, and how it fits your career. A focused statement of purpose (Canada) or a credible genuine-student profile (UK) does a lot of work. Make sure your **academic documents and language scores** match the offer, complete the **UK TB test** if applying there, and apply early to respect intake deadlines.
 
-Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our detailed [UK student visa guide](/blog/uk-student-visa-pakistan-2026) and [Canada study permit guide](/blog/canada-student-visa-pakistan-2026). VisitPlane verifies every route against official government sources, so you can prepare with confidence rather than guesswork.
+Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our detailed [UK student visa guide](/blog/uk-student-visa-pakistan-2026) and [Canada study permit guide](/blog/canada-student-visa-pakistan-2026). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Common Mistakes to Avoid
 

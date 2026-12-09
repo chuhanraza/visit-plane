@@ -144,7 +144,7 @@ Next, line up your **supporting documents** — a confirmed return ticket, hotel
 
 Because tourist visas assess intent, it helps to show **ties to Pakistan** — stable employment, a business, or family — if any questions arise. And always apply through the **official portal or an authorised agent**, not a random website. Be honest and complete, and apply with enough time to absorb processing.
 
-Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). VisitPlane verifies every route against official government sources, so you can prepare with confidence.
+Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Frequently Asked Questions
 

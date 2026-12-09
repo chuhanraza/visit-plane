@@ -115,7 +115,7 @@ Next, get your **finances** right: show the required monthly amount through stab
 
 Finally, **apply early** to respect the Études en France calendar, complete biometrics promptly, and remember to **validate your VLS-TS with OFII within three months** of arrival — skipping this step jeopardises your legal stay. Be honest and complete throughout.
 
-Prepare with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). VisitPlane verifies every route against official government and embassy sources, so you can prepare with confidence.
+Prepare with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Bringing Family and After You Arrive
 

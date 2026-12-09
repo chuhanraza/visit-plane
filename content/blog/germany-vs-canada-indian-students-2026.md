@@ -73,7 +73,7 @@ At VisitPlane, we've mapped these patterns across dozens of routes, and the advi
 
 For **Germany**, set up the **blocked account** correctly with the full amount, arrange valid German health insurance, confirm your degree is recognised, and apply early — appointment slots are scarce. For **Canada**, evidence funds convincingly (a GIC is cleanest), secure your **PAL**, and write a focused statement of purpose.
 
-In both, ensure your **academic records and language scores** match the offer, and apply well ahead of intake. Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [Germany student visa guide](/blog/germany-student-visa-indians-2026) and [Canada study permit guide](/blog/canada-student-visa-pakistan-2026). VisitPlane verifies every route against official government sources.
+In both, ensure your **academic records and language scores** match the offer, and apply well ahead of intake. Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [Germany student visa guide](/blog/germany-student-visa-indians-2026) and [Canada study permit guide](/blog/canada-student-visa-pakistan-2026). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Common Mistakes to Avoid
 

@@ -148,7 +148,7 @@ For routes that assess intent, **ties to your home country** matter enormously. 
 
 Finally, be **honest and complete**. Declaring a previous refusal — for any country — is almost always better than hiding it, because non-disclosure is treated far more seriously than an old rejection. Submit every requested document, double-check every field, and apply with enough time to absorb processing and any follow-up requests.
 
-A practical way to pull all of this together is to use the [VisitPlane Visa Wizard](/wizard) to confirm exactly what your trip requires, work through the [VisitPlane document checklist](/checklist) so nothing is missing, and browse our [destination guides](/destinations) to plan the rest of your journey. VisitPlane verifies every route against official government and embassy sources, so you can prepare with confidence rather than guesswork.
+A practical way to pull all of this together is to use the [VisitPlane Visa Wizard](/wizard) to confirm exactly what your trip requires, work through the [VisitPlane document checklist](/checklist) so nothing is missing, and browse our [destination guides](/destinations) to plan the rest of your journey. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Frequently Asked Questions
 

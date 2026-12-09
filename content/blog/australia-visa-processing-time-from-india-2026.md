@@ -85,7 +85,7 @@ Next, ensure **consistency across your documents**. Your itinerary, invitation, 
 
 Because subclass 600 turns on intent, **ties to India** matter enormously. Evidence of stable employment, a business, property, or dependents reassures the officer you'll return — and reduces the need for further questions. Finally, be **honest and complete**, and respond to any request immediately to keep the clock moving.
 
-Prepare with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). VisitPlane verifies every route against official government sources, so you can plan with confidence.
+Prepare with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Common Mistakes That Cost Time
 

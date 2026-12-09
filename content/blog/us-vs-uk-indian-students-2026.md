@@ -67,7 +67,7 @@ Whichever you pick, preparation wins. At VisitPlane, we've mapped these patterns
 
 For the **UK**, hold your funds for the full 28-day window, complete the TB test, and present a credible genuine-student profile. For the **US**, fund your first year convincingly, keep your story consistent with your I-20 and DS-160, and **prepare for the interview** — it's the decisive moment. Our [interview prep tool](/interview-prep) helps you rehearse.
 
-In both cases, present a **coherent study plan** (why this course, this country, your career goals), ensure your **academic records and test scores** match the offer, and apply early. Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [US F-1 student visa guide](/blog/us-student-visa-f1-pakistan-2026) and [UK student visa guide](/blog/uk-student-visa-pakistan-2026). VisitPlane verifies every route against official government sources.
+In both cases, present a **coherent study plan** (why this course, this country, your career goals), ensure your **academic records and test scores** match the offer, and apply early. Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [US F-1 student visa guide](/blog/us-student-visa-f1-pakistan-2026) and [UK student visa guide](/blog/uk-student-visa-pakistan-2026). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Common Mistakes to Avoid
 

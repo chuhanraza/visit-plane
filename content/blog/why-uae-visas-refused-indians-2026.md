@@ -103,7 +103,7 @@ First, treat **accuracy as everything**. The dominant cause of UAE rejections is
 
 Second, get the **document quality right** — a clear bio-page scan and a compliant photo. Third, ensure your **immigration record is clean**; if you've overstayed before, clear any fine or ban first. Fourth, use only a **licensed provider** and compare a couple of reputable options.
 
-Finally, carry your **return ticket and hotel booking** for arrival, even though the e-visa is light on paperwork. Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [Dubai tourist visa guide](/blog/dubai-tourist-visa-complete-guide-indians). VisitPlane verifies every route against official government sources, so you can prepare with confidence.
+Finally, carry your **return ticket and hotel booking** for arrival, even though the e-visa is light on paperwork. Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [Dubai tourist visa guide](/blog/dubai-tourist-visa-complete-guide-indians). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Common Mistakes to Avoid
 

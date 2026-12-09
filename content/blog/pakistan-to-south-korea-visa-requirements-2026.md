@@ -135,7 +135,7 @@ Start with your **finances**, the single most scrutinised part of almost any app
 
 Next, present a clear, realistic **itinerary** that matches your flight and hotel bookings. Consistency across your documents signals a genuine tourist and smooths the decision; mismatches invite questions and delay.
 
-Because the tourist visa assesses intent, **ties to Pakistan** matter — stable employment, a business, property, or family reassure the officer you'll return. Apply in person with a complete file, give yourself the full 4–6 week lead time, and be honest and complete throughout. Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). VisitPlane verifies every route against official government and embassy sources, so you can prepare with confidence.
+Because the tourist visa assesses intent, **ties to Pakistan** matter — stable employment, a business, property, or family reassure the officer you'll return. Apply in person with a complete file, give yourself the full 4–6 week lead time, and be honest and complete throughout. Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [destination guides](/destinations). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Frequently Asked Questions
 

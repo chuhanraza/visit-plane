@@ -69,7 +69,7 @@ The photo is a small but **gating** requirement — a perfect application can be
 
 At VisitPlane, we've seen how often a wrong photo derails an otherwise solid application. Check your destination's **exact size, background, and digital specs** before you start, use a professional photo service that knows visa requirements, and for e-visas confirm the file meets the pixel and size rules. Take a fresh photo if your last one is over six months old.
 
-Use the [VisitPlane Visa Wizard](/wizard) to confirm what your route requires, the [VisitPlane document checklist](/checklist) to assemble a complete file, and our [common visa mistakes guide](/blog/common-visa-application-mistakes) to avoid the other frequent pitfalls. VisitPlane verifies every route against official government and embassy sources, so you can prepare with confidence rather than guesswork.
+Use the [VisitPlane Visa Wizard](/wizard) to confirm what your route requires, the [VisitPlane document checklist](/checklist) to assemble a complete file, and our [common visa mistakes guide](/blog/common-visa-application-mistakes) to avoid the other frequent pitfalls. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Country Photo Specs at a Glance
 

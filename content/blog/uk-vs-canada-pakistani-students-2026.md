@@ -65,7 +65,7 @@ At VisitPlane, we've mapped these patterns across dozens of routes, and the advi
 
 The cornerstone is **financial evidence**. For the UK, hold funds for the full 28-day window and never dip below the threshold; complete the **TB test** early. For Canada, evidence the living-cost benchmark plus tuition convincingly (a GIC is cleanest) and secure your **PAL**. Genuine, seasoned funds beat a sudden deposit; a documented education loan is widely accepted.
 
-Present a **coherent study plan** (why this course, this country, your career goals), ensure your **academic records and language scores** match the offer, and apply early to respect intake deadlines. Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [UK student visa guide](/blog/uk-student-visa-pakistan-2026) and [Canada study permit guide](/blog/canada-student-visa-pakistan-2026). VisitPlane verifies every route against official government sources.
+Present a **coherent study plan** (why this course, this country, your career goals), ensure your **academic records and language scores** match the offer, and apply early to respect intake deadlines. Pull it together with the [VisitPlane Visa Wizard](/wizard), the [VisitPlane document checklist](/checklist), and our [UK student visa guide](/blog/uk-student-visa-pakistan-2026) and [Canada study permit guide](/blog/canada-student-visa-pakistan-2026). Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Common Mistakes to Avoid
 

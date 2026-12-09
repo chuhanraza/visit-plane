@@ -68,7 +68,7 @@ Canada commonly issues **multiple-entry visitor visas** valid for up to the pass
 
 Confirm your requirements, build a clean multi-month funds history, gather your ties evidence, prepare a short cover letter and (if relevant) an invitation letter, and apply early through your IRCC account. Our [document checklist](/checklist) walks through the full set, and our [interview prep tool](/interview-prep) helps if you're asked follow-up questions.
 
-Use the [VisitPlane Visa Wizard](/wizard) to confirm requirements and the [VisitPlane document checklist](/checklist) to assemble your file. VisitPlane verifies every route against official sources.
+Use the [VisitPlane Visa Wizard](/wizard) to confirm requirements and the [VisitPlane document checklist](/checklist) to assemble your file. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## After You Apply: What to Expect
 

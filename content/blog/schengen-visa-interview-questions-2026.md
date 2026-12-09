@@ -94,7 +94,7 @@ The questions map directly to the standard Schengen refusal grounds: is the **pu
 
 Re-read your own itinerary, bookings, and cover letter so your answers match them exactly, know your funding figures, and be ready to state your ties to India. Our [interview prep tool](/interview-prep) helps you rehearse, and our [Schengen guides](/blog/schengen-visa-from-pakistan-2026) cover the full process.
 
-Use the [VisitPlane Visa Wizard](/wizard) to confirm requirements and the [VisitPlane document checklist](/checklist) to assemble your file. VisitPlane verifies every route against official sources.
+Use the [VisitPlane Visa Wizard](/wizard) to confirm requirements and the [VisitPlane document checklist](/checklist) to assemble your file. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Strong Answers vs Red-Flag Answers
 

@@ -68,7 +68,7 @@ A **weak SOP** is generic, emotional, and interchangeable — swap the country n
 
 Re-read your course page and note the exact modules and reasons that fit you, confirm your funding figures match your documents, draft the SOP in your own words, then cut every sentence that doesn't answer one of the four questions. For Australia, align it with the Genuine Student questions in your visa application. Our [document checklist](/checklist) covers the rest of the file, and our [interview prep tool](/interview-prep) helps you speak to the same story.
 
-Use the [VisitPlane Visa Wizard](/wizard) to confirm your requirements and the [VisitPlane document checklist](/checklist) to assemble your file. VisitPlane verifies every route against official sources.
+Use the [VisitPlane Visa Wizard](/wizard) to confirm your requirements and the [VisitPlane document checklist](/checklist) to assemble your file. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 ## Keeping the SOP Consistent With Everything Else
 
