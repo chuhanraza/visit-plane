@@ -4,4 +4,6 @@ export const reindexedPosts: string[] = [
   'india-to-vietnam-visa-requirements-how-to-apply-2026',
   'india-to-egypt-visa-requirements-how-to-apply-2026',
   'india-to-kenya-visa-requirements-how-to-apply-2026',
+  'pakistan-to-bahrain-visa-requirements-how-to-apply-2026',
+  'india-to-azerbaijan-visa-requirements-how-to-apply-2026',
 ]
