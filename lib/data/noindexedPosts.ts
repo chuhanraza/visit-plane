@@ -443,4 +443,8 @@ export const noindexedPosts: string[] = [
   "why-new-zealand-visas-get-refused-top-reasons-how-to-avoid-them-2026",
 ]
 
-export const noindexedPostSet = new Set(noindexedPosts)
+// Posts rewritten with sourced facts are re-indexed by listing them in
+// lib/data/reindexedPosts.ts (small file, easy to edit) instead of editing this list.
+import { reindexedPosts } from './reindexedPosts'
+const reindexed = new Set(reindexedPosts)
+export const noindexedPostSet = new Set(noindexedPosts.filter(s => !reindexed.has(s)))
