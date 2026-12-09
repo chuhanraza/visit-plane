@@ -11,7 +11,7 @@ coverEmoji: "💸"
 
 If budget is your priority, this 2026 guide ranks fifteen of the cheapest countries to visit from Nepal — places where flights, food, and accommodation keep your overall costs low. From neighbouring Asia to the Caucasus and beyond, here's where your rupee stretches furthest.
 
-On VisitPlane, we verify every route against official sources. Visa rules differ by nationality and change often, so treat this list as inspiration and **confirm your exact requirement** for each country with our [Visa Wizard](/wizard) before you book.
+Visa rules change often, so always confirm the current requirement on the official government portal. Visa rules differ by nationality and change often, so treat this list as inspiration and **confirm your exact requirement** for each country with our [Visa Wizard](/wizard) before you book.
 
 > **Key takeaway:** These fifteen destinations offer the lowest overall travel costs from Nepal in 2026. Always verify the current visa rule for your Nepali passport before booking — our [Visa Wizard](/wizard) does it in seconds.
 

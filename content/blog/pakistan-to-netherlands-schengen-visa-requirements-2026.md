@@ -11,7 +11,7 @@ coverEmoji: "🇳🇱"
 
 The Netherlands is a compact, easy-to-love destination for Pakistani travellers — Amsterdam's canals and museums, the tulip fields of Keukenhof, windmills, cycling-friendly cities, and a famously international, English-speaking culture. To visit, Pakistani passport holders need a **Schengen short-stay visa (Type C)** issued by the Netherlands for tourism, family visits, or business.
 
-This guide explains the 2026 process for Pakistani citizens — the new fee, documents, where you apply, how long it takes, and how to maximise approval. On VisitPlane, we verify every route against official sources.
+This guide explains the 2026 process for Pakistani citizens — the new fee, documents, where you apply, how long it takes, and how to maximise approval. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Pakistanis need a **Schengen visa** for the Netherlands. Apply through the official partner (**VFS Global**) up to **6 months** ahead; the fee rose to **€90** on 11 June 2026, and the Netherlands is among the **fastest** Schengen processors, often deciding in **5–10 days**.
 

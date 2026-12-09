@@ -11,7 +11,7 @@ coverEmoji: "🎓"
 
 Students sometimes wonder if they can study on a visit visa. They can't — the two are fundamentally different. Getting the distinction right matters, because choosing the wrong category — or confusing the two — is a common, avoidable cause of delay and refusal.
 
-On VisitPlane, we verify every route against official sources, and our [Visa Wizard](/wizard) confirms exactly which type applies to your nationality and trip.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [Visa Wizard](/wizard) confirms exactly which type applies to your nationality and trip.
 
 > **Key takeaway:** The key difference is **what you're allowed to do**: studying requires a student visa; a visit visa is for short, non-study trips only. Always apply for the student visa if you'll enrol — studying on a visit visa breaches the conditions and can lead to removal and bans.
 

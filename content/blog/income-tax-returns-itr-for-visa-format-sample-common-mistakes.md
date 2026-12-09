@@ -11,7 +11,7 @@ coverEmoji: "🧾"
 
 A strong income tax returns (ITR) is one of those small things that quietly decides a visa application. Income tax returns demonstrate steady, declared income over time — strong evidence of financial stability and ties. Get it right and it strengthens your whole file; get it wrong and it can trigger questions, delays, or a refusal. This 2026 guide shows you exactly what a good one contains, the format, and the mistakes to avoid.
 
-On VisitPlane, we verify every route against official sources, and our [document checklist](/checklist) puts your income tax returns (ITR) in the context of the full file.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [document checklist](/checklist) puts your income tax returns (ITR) in the context of the full file.
 
 > **Key takeaway:** A good income tax returns (ITR) is accurate, current, and **consistent with the rest of your application**. Include two to three years of filed returns showing consistent income that supports your stated funds and employment. Keep it clear and genuine, and it does its job without drawing questions.
 

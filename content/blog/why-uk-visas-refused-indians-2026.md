@@ -11,7 +11,7 @@ coverEmoji: "🇬🇧"
 
 A UK Standard Visitor visa refusal can be frustratingly hard to read — the letter cites the Immigration Rules and a "balance of probabilities" judgement rather than a single clear fault. But for Indian applicants, refusals cluster around a handful of issues tied to one central question: are you a **genuine visitor** who will leave at the end of your stay?
 
-This guide explains why UK visas get refused for Indians in 2026, what the "genuine visitor" test means, the specific patterns that trigger refusals, and exactly how to avoid them. On VisitPlane, we verify every route against official sources.
+This guide explains why UK visas get refused for Indians in 2026, what the "genuine visitor" test means, the specific patterns that trigger refusals, and exactly how to avoid them. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Most UK visit-visa refusals for Indians come down to the **genuine-visitor assessment** — the caseworker wasn't satisfied about your finances, your ties to India, or the credibility of your trip. There's usually **no full right of appeal**, so the remedy is a stronger fresh application.
 

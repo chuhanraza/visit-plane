@@ -11,7 +11,7 @@ coverEmoji: "🇨🇦"
 
 Canada is a leading study-abroad choice for Pakistani students — globally respected universities and colleges, work rights during and after study, and clear pathways toward permanent residence. To study a programme longer than six months, Pakistani nationals need a **Canada study permit** (commonly called the student visa).
 
-This guide explains the 2026 process for Pakistani applicants — the acceptance letter and Provincial Attestation Letter, the financial requirement, fees, processing, and work rights. On VisitPlane, we verify every route against official sources.
+This guide explains the 2026 process for Pakistani applicants — the acceptance letter and Provincial Attestation Letter, the financial requirement, fees, processing, and work rights. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Pakistani students need a **study permit**. You need a **Letter of Acceptance** from a Designated Learning Institution, usually a **Provincial Attestation Letter (PAL)**, proof of **funds for tuition + living costs**, and to pay the **CAD 150 permit fee** plus **CAD 85 biometrics**.
 

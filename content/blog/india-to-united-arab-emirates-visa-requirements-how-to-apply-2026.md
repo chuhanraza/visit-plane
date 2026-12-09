@@ -11,7 +11,7 @@ coverEmoji: "🇦🇪"
 
 Travelling from India to United Arab Emirates means securing the right visa before you go. This 2026 guide walks Indian travellers through who needs a visa, what the United Arab Emirates **tourist visa** requires, what it costs, how long it takes, and how to apply — so you arrive at the application already prepared.
 
-On VisitPlane, we verify every route against official sources, and our [document checklist](/checklist) helps you assemble a clean file.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [document checklist](/checklist) helps you assemble a clean file.
 
 > **Key takeaway:** Indian travellers need a United Arab Emirates tourist visa. Apply through the official channel, show genuine **funds** and strong **ties** to India, keep every detail consistent, and apply early — clean, well-documented applications are what win approvals.
 

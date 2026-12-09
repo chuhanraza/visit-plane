@@ -11,7 +11,7 @@ coverEmoji: "🇯🇵"
 
 Tokyo is a city of dazzling contrasts — ancient temples and hyper-modern districts, Michelin dining and tiny noodle bars, neon nightlife and serene gardens — endlessly rewarding for first-timers and returnees alike. This 2026 guide covers what to see, when to go, what it costs, how to get around, and the visa basics — everything you need to plan a smooth first trip.
 
-On VisitPlane, we verify every route against official sources, and our [Visa Wizard](/wizard) confirms exactly what you need to enter Japan.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [Visa Wizard](/wizard) confirms exactly what you need to enter Japan.
 
 > **Key takeaway:** Visit Tokyo ideally in spring cherry-blossom season (late March–April) and autumn (October–November). See the headline sights, eat well for less, use public transport, and sort your visa before booking — and you'll have a brilliant, well-paced trip.
 

@@ -11,7 +11,7 @@ coverEmoji: "🇨🇦"
 
 Canada visitor-visa (TRV) refusal letters are famously terse — a set of ticked boxes with little explanation. But behind those boxes is a consistent logic, and for Indian applicants the refusal almost always maps to a few recurring issues. Understanding them, and the **GCMS notes** that reveal the officer's full reasoning, is the key to a stronger reapplication.
 
-This guide explains why Canada visas get refused for Indians in 2026, decodes the standard refusal grounds, and shows exactly how to avoid each one. On VisitPlane, we verify every route against official sources.
+This guide explains why Canada visas get refused for Indians in 2026, decodes the standard refusal grounds, and shows exactly how to avoid each one. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Most Canada TRV refusals for Indians cite **travel history, the purpose of the visit, personal/financial assets, or ties to home** — the officer wasn't satisfied you'd leave at the end of an authorised stay. There's **no appeal** for a TRV refusal, so the remedy is a stronger fresh application.
 

@@ -11,7 +11,7 @@ coverEmoji: "🌍"
 
 Travelling on a budget from Egypt doesn't mean staying close to home. From the bazaars of Turkey to the beaches of Southeast Asia, plenty of destinations offer rich experiences without draining your savings. This 2026 guide rounds up ten of the best-value options for Egyptian travellers.
 
-On VisitPlane, we verify every route against official sources. Visa rules differ by nationality and change often, so treat this list as inspiration and **confirm your exact requirement** for each country with our [Visa Wizard](/wizard) before you book.
+Visa rules change often, so always confirm the current requirement on the official government portal. Visa rules differ by nationality and change often, so treat this list as inspiration and **confirm your exact requirement** for each country with our [Visa Wizard](/wizard) before you book.
 
 > **Key takeaway:** These ten destinations offer the most travel for your money from Egypt, spanning the Caucasus, the Middle East, Africa, and Asia. Always verify the current visa rule for your Egyptian passport before booking — our [Visa Wizard](/wizard) does it in seconds.
 

@@ -11,7 +11,7 @@ coverEmoji: "🇨🇦"
 
 Most Canada visa refusals aren't mysterious — they come down to a **short, predictable list** of problems, and almost all of them are avoidable. This 2026 guide breaks down why Canada visitor, study, and work visas get refused, what the officer is really worried about in each case, and the concrete steps that keep your application out of the refusal pile.
 
-On VisitPlane, we verify every route against official sources, and our [document checklist](/checklist) and [interview prep tool](/interview-prep) help you build an application that pre-empts these issues.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [document checklist](/checklist) and [interview prep tool](/interview-prep) help you build an application that pre-empts these issues.
 
 > **Key takeaway:** Canada refusals cluster around weak or poorly documented **funds**, insufficient **ties** to your home country, an unconvincing **purpose** or study plan, **inconsistencies** between forms and documents, and incomplete applications. Fix these *before* you apply — genuine funds with a clear history, strong ties, a credible purpose, and consistent documents — and you remove almost every common reason for a refusal.
 

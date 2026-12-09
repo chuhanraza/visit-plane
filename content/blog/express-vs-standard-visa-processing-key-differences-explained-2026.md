@@ -11,7 +11,7 @@ coverEmoji: "⏱️"
 
 Many visa centres offer a faster, paid 'express' or 'priority' option alongside the normal queue. Here's how they differ and when each is the smart choice. Getting the distinction right matters, because choosing the wrong category — or confusing the two — is a common, avoidable cause of delay and refusal.
 
-On VisitPlane, we verify every route against official sources, and our [Visa Wizard](/wizard) confirms exactly which type applies to your nationality and trip.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [Visa Wizard](/wizard) confirms exactly which type applies to your nationality and trip.
 
 > **Key takeaway:** The core difference is **speed versus cost**: express buys you days (sometimes hours) for a premium, while standard costs nothing extra but requires you to apply early. If you've planned ahead, standard is usually fine. Pay for express only when you genuinely can't wait — and remember neither option changes the *decision*, only the timing.
 

@@ -11,7 +11,7 @@ coverEmoji: "✈️"
 
 If you're just changing planes, you may need a transit visa rather than a full tourist visa. Here's the distinction. Getting the distinction right matters, because choosing the wrong category — or confusing the two — is a common, avoidable cause of delay and refusal.
 
-On VisitPlane, we verify every route against official sources, and our [Visa Wizard](/wizard) confirms exactly which type applies to your nationality and trip.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [Visa Wizard](/wizard) confirms exactly which type applies to your nationality and trip.
 
 > **Key takeaway:** The key difference is **whether you're stopping or passing through**: transit is for brief layovers and onward travel; tourist is for an actual visit. Use a transit visa if you're only connecting; if you want to leave the airport and explore, you'll usually need the tourist visa instead.
 

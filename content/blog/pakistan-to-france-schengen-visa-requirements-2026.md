@@ -11,7 +11,7 @@ coverEmoji: "🇫🇷"
 
 France is the world's most-visited country and a top European pick for Pakistani travellers — the Eiffel Tower and Louvre in Paris, the Riviera glamour of Nice and Cannes, the lavender fields of Provence, and châteaux along the Loire. To visit, Pakistani passport holders need a **Schengen short-stay visa (Type C)** issued by France for tourism, family visits, or business.
 
-This guide explains the 2026 process for Pakistani citizens — the new fee, the documents, where you apply, how long it takes (France can be slow in summer), and how to maximise approval. On VisitPlane, we verify every route against official sources.
+This guide explains the 2026 process for Pakistani citizens — the new fee, the documents, where you apply, how long it takes (France can be slow in summer), and how to maximise approval. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Pakistanis need a **Schengen visa** for France. Apply through France's official partner (**TLScontact**) up to **6 months** ahead; the fee rose to **€90** on 11 June 2026, and while the legal standard is **15 days**, French consulates can take **4–6 weeks in summer** — so apply early.
 

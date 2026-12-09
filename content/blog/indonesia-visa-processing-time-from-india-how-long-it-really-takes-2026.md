@@ -11,7 +11,7 @@ coverEmoji: "🇮🇩"
 
 "How long will it take?" is the first question every Indian traveller asks about a Indonesia visa — and the honest answer is *it depends on the route and the season*, not a single fixed number. This 2026 guide gives realistic timelines for applying to Indonesia from India, explains what drives delays, and shows how to get your visa as fast as possible.
 
-On VisitPlane, we verify every route against official sources, and our [document checklist](/checklist) helps you submit a clean application that won't get held up.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [document checklist](/checklist) helps you submit a clean application that won't get held up.
 
 > **Key takeaway:** From India, a Indonesia visa is typically a time that quick — the e-VOA is issued online within a short time. Apply early, submit a complete and accurate file, and you avoid the delays that catch unprepared applicants.
 

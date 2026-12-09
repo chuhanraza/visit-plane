@@ -11,7 +11,7 @@ coverEmoji: "🇦🇪"
 
 Dubai and the UAE are top destinations for Nigerian travellers — tourism, shopping, business, and visiting family. Nigerian passport holders need a **UAE visit (tourist) visa**, but there's no embassy queue: the process is **online**, arranged through an **airline, hotel, or authorised agent** that sponsors the application.
 
-This guide explains the 2026 process for Nigerian citizens — the 30 vs 60-day options, documents, fees, security considerations, and entry tips. On VisitPlane, we verify every route against official sources.
+This guide explains the 2026 process for Nigerian citizens — the 30 vs 60-day options, documents, fees, security considerations, and entry tips. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Nigerian citizens need a **UAE visit visa** (no visa on arrival), applied for **online** via an airline (Emirates, flydubai, Air Arabia), a hotel, or an authorised agent — in **30-day** or **60-day** options.
 

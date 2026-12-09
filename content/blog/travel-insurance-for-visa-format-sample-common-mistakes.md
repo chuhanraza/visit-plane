@@ -11,7 +11,7 @@ coverEmoji: "🛡️"
 
 A strong travel insurance is one of those small things that quietly decides a visa application. Travel insurance is mandatory for some visas (all Schengen) and sensible everywhere — it must meet the required cover and dates. Get it right and it strengthens your whole file; get it wrong and it can trigger questions, delays, or a refusal. This 2026 guide shows you exactly what a good one contains, the format, and the mistakes to avoid.
 
-On VisitPlane, we verify every route against official sources, and our [document checklist](/checklist) puts your travel insurance in the context of the full file.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [document checklist](/checklist) puts your travel insurance in the context of the full file.
 
 > **Key takeaway:** A good travel insurance is accurate, current, and **consistent with the rest of your application**. Include a policy covering the required medical amount (for Schengen, at least €30,000) and your full travel dates, in your name. Keep it clear and genuine, and it does its job without drawing questions.
 

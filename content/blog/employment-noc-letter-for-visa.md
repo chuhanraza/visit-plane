@@ -11,7 +11,7 @@ coverEmoji: "📋"
 
 When a visa officer asks "will this person return home?", few documents answer as powerfully as an **employer's No Objection Certificate (NOC)** — a letter confirming you're employed, that your leave is approved, and that you're expected back at work. For salaried applicants, it's one of the strongest pieces of "ties to home" evidence you can provide, and a missing or weak one is a common gap.
 
-This guide explains how to obtain an NOC that genuinely helps your visa application in 2026, what it should contain, who issues it, and the mistakes to avoid. On VisitPlane, we verify every route against official sources.
+This guide explains how to obtain an NOC that genuinely helps your visa application in 2026, what it should contain, who issues it, and the mistakes to avoid. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** A strong NOC, on **company letterhead**, confirms your **position, salary, tenure, approved leave dates, and that your job is held for your return** — signed by an authorised person with their contact details. It directly answers the officer's biggest question: will you come back?
 

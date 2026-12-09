@@ -11,7 +11,7 @@ coverEmoji: "🇨🇦"
 
 For Pakistani students, the UK and Canada are two of the most popular study-abroad destinations — both English-speaking, both with respected universities and post-study work. The decision usually comes down to course length, total cost, the size of the financial requirement, and which country offers the clearer long-term path.
 
-This guide compares the UK and Canada head-to-head for Pakistani students in 2026 so you can match the choice to your goals and budget. On VisitPlane, we verify every route against official sources.
+This guide compares the UK and Canada head-to-head for Pakistani students in 2026 so you can match the choice to your goals and budget. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Choose the **UK** for a **fast, one-year master's** and a quicker foreign qualification. Choose **Canada** for **lower tuition over a longer stay and a clearer permanent-residence pathway**. Both are excellent; the right answer depends on whether you prioritise speed or settlement.
 

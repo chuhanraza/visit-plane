@@ -11,7 +11,7 @@ coverEmoji: "🛬"
 
 Two convenient routes that skip the embassy — but they work differently and suit different travellers. Getting the distinction right matters, because choosing the wrong category — or confusing the two — is a common, avoidable cause of delay and refusal.
 
-On VisitPlane, we verify every route against official sources, and our [Visa Wizard](/wizard) confirms exactly which type applies to your nationality and trip.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [Visa Wizard](/wizard) confirms exactly which type applies to your nationality and trip.
 
 > **Key takeaway:** The key difference is **when you get it**: an e-visa is sorted in advance (more certainty, no airport queue); a visa on arrival is granted on landing (convenient, but you carry the risk of a long queue or refusal at the border). Prefer an e-visa where available for peace of mind; use visa on arrival when that's the only or simplest option for your nationality.
 

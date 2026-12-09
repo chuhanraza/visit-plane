@@ -11,7 +11,7 @@ coverEmoji: "🚔"
 
 A strong police clearance certificate is one of those small things that quietly decides a visa application. A police clearance certificate confirms you have no relevant criminal record — required for many long-stay, work, and study visas. Get it right and it strengthens your whole file; get it wrong and it can trigger questions, delays, or a refusal. This 2026 guide shows you exactly what a good one contains, the format, and the mistakes to avoid.
 
-On VisitPlane, we verify every route against official sources, and our [document checklist](/checklist) puts your police clearance certificate in the context of the full file.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [document checklist](/checklist) puts your police clearance certificate in the context of the full file.
 
 > **Key takeaway:** A good police clearance certificate is accurate, current, and **consistent with the rest of your application**. Include an official certificate from the relevant authority, recent enough to be valid, with a certified translation where needed. Keep it clear and genuine, and it does its job without drawing questions.
 

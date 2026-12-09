@@ -11,7 +11,7 @@ coverEmoji: "🇺🇸"
 
 The United States and the United Kingdom are the two most prestigious study-abroad destinations for Indian students — home to world-leading universities and powerful alumni networks. But they differ in big ways: course length, total cost, the visa process, and what happens after graduation (OPT versus the Graduate Route).
 
-This guide compares the US and UK head-to-head for Indian students in 2026 so you can match the choice to your goals and budget. On VisitPlane, we verify every route against official sources.
+This guide compares the US and UK head-to-head for Indian students in 2026 so you can match the choice to your goals and budget. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Choose the **UK** for **shorter, lower-total-cost degrees** (one-year master's) and a simpler visa. Choose the **US** for **research depth, funding/assistantships, and OPT work experience** — especially the **STEM OPT extension** — if you can navigate the interview-based F-1 process and higher costs.
 

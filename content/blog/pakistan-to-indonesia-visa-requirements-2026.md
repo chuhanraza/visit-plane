@@ -11,7 +11,7 @@ coverEmoji: "🇮🇩"
 
 Indonesia — Bali's beaches and temples, the islands of Lombok and the Gili chain, and the culture of Yogyakarta — is a dream destination for Pakistani travellers. The key thing to know in 2026: **Pakistani passport holders are not eligible for the standard visa on arrival** that many other nationalities enjoy. Instead, you apply for either the **B1 e-VOA (electronic visa on arrival)** online before travel, or a **sponsored C1 tourist visa** (formerly B211A) for longer stays.
 
-This guide explains both routes for Pakistani citizens — fees, validity, the Bali tourist levy, and the step-by-step process. On VisitPlane, we verify every route against official sources.
+This guide explains both routes for Pakistani citizens — fees, validity, the Bali tourist levy, and the step-by-step process. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Pakistanis are **not** on Indonesia's visa-on-arrival list. The simplest route is the **B1 e-VOA (IDR 500,000, ~USD 35)** applied for online; for longer stays, use the sponsor-based **C1 tourist visa**.
 

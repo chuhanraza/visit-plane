@@ -11,7 +11,7 @@ coverEmoji: "🗽"
 
 For Indian travellers, the US B1/B2 visitor visa hinges on a **brief consular interview** — frequently under two minutes. Under Section 214(b), the officer presumes you intend to immigrate until you prove otherwise, so almost every question is really probing one thing: do you have **strong ties to India** and a **genuine, temporary purpose** that means you'll return? Knowing the common questions and answering with calm, honest brevity is how you satisfy that test.
 
-This guide covers the most common B1/B2 interview questions in 2026, the intent behind them, and how to answer well. On VisitPlane, we verify every route against official sources, and our [interview prep tool](/interview-prep) lets you rehearse.
+This guide covers the most common B1/B2 interview questions in 2026, the intent behind them, and how to answer well. Visa rules change often, so always confirm the current requirement on the official government portal, and our [interview prep tool](/interview-prep) lets you rehearse.
 
 > **Key takeaway:** B1/B2 officers test **non-immigrant intent** — strong ties to India and a credible, temporary trip. Answer briefly and honestly, keep everything consistent with your DS-160, and make your reason to return unmistakable.
 

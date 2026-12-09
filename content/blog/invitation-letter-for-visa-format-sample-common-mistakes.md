@@ -11,7 +11,7 @@ coverEmoji: "✉️"
 
 A strong invitation letter is one of those small things that quietly decides a visa application. An invitation letter from a host or company explains who is inviting you, why, and where you'll stay — central to family and business visits. Get it right and it strengthens your whole file; get it wrong and it can trigger questions, delays, or a refusal. This 2026 guide shows you exactly what a good one contains, the format, and the mistakes to avoid.
 
-On VisitPlane, we verify every route against official sources, and our [document checklist](/checklist) puts your invitation letter in the context of the full file.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [document checklist](/checklist) puts your invitation letter in the context of the full file.
 
 > **Key takeaway:** A good invitation letter is accurate, current, and **consistent with the rest of your application**. Include the host's details and status, your relationship, the purpose and length of the visit, where you'll stay, and who covers costs. Keep it clear and genuine, and it does its job without drawing questions.
 

@@ -11,7 +11,7 @@ coverEmoji: "🇬🇷"
 
 Greece is a dream Mediterranean escape for Pakistani travellers — the whitewashed cliffs of Santorini, the ancient Acropolis in Athens, the beaches of Mykonos, and island-hopping across the Aegean. To visit, Pakistani passport holders need a **Schengen short-stay visa (Type C)** issued by Greece for tourism, family visits, or business.
 
-This guide explains the 2026 process for Pakistani citizens — the new fee, documents, where you apply, how long it takes, and how to maximise approval. On VisitPlane, we verify every route against official sources.
+This guide explains the 2026 process for Pakistani citizens — the new fee, documents, where you apply, how long it takes, and how to maximise approval. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Pakistanis need a **Schengen visa** for Greece. Apply through Greece's official visa partner up to **6 months** ahead; the fee rose to **€90** on 11 June 2026, and a decision usually takes **about 15 days**, longer in peak summer.
 

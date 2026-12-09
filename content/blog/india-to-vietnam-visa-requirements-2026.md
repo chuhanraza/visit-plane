@@ -11,7 +11,7 @@ coverEmoji: "🇻🇳"
 
 Vietnam — Ha Long Bay, the lantern-lit streets of Hoi An, bustling Hanoi and Ho Chi Minh City, and the beaches of Da Nang and Phu Quoc — has become a favourite for Indian travellers seeking great value and stunning scenery. Entry is straightforward: Indian passport holders apply for a **Vietnam e-Visa** online and receive it by email, with **no embassy visit** required.
 
-This guide explains the 2026 e-Visa process for Indian citizens — single vs multiple entry, the fee, documents, processing times, and approval tips. On VisitPlane, we verify every route against official sources.
+This guide explains the 2026 e-Visa process for Indian citizens — single vs multiple entry, the fee, documents, processing times, and approval tips. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Indians need a Vietnam **e-Visa** (no visa-free entry). Apply at the **official portal (evisa.gov.vn)**; it allows stays of **up to 90 days**, as single (USD 25) or multiple entry (USD 50).
 

@@ -17,7 +17,7 @@ A UK Standard Visitor visa from Pakistan costs **£135** (~PKR 50,000) for the 6
 
 The United Kingdom is one of the most popular destinations for Pakistani travellers — for tourism, visiting family, and business. But the true cost of a UK visa surprises many first-time applicants, because the headline visa fee is only one part of the total. Between the visa charge, the VFS Global service fee, biometrics, the mandatory TB test, and insurance, the real number is higher than the figure you see advertised.
 
-This guide breaks down exactly what a Pakistani applicant pays for a **UK Standard Visitor visa** in 2026, including the fee rise that took effect in April 2026, so you can budget accurately. On VisitPlane, we verify every route against official sources.
+This guide breaks down exactly what a Pakistani applicant pays for a **UK Standard Visitor visa** in 2026, including the fee rise that took effect in April 2026, so you can budget accurately. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** A 6-month **UK Standard Visitor visa** costs **£135** (around **PKR 50,000**) in 2026. Add VFS service charges, the **mandatory TB test**, biometrics, and insurance, and most Pakistani applicants spend **PKR 60,000–75,000** all-in before flights and hotels.
 

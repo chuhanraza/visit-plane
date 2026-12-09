@@ -11,7 +11,7 @@ coverEmoji: "💵"
 
 A strong salary slips is one of those small things that quietly decides a visa application. Salary slips show regular income and align with your employment letter and bank statements — a consistent financial picture. Get it right and it strengthens your whole file; get it wrong and it can trigger questions, delays, or a refusal. This 2026 guide shows you exactly what a good one contains, the format, and the mistakes to avoid.
 
-On VisitPlane, we verify every route against official sources, and our [document checklist](/checklist) puts your salary slips in the context of the full file.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [document checklist](/checklist) puts your salary slips in the context of the full file.
 
 > **Key takeaway:** A good salary slips is accurate, current, and **consistent with the rest of your application**. Include three to six recent months of payslips that match the salary credits in your bank statements and your employment letter. Keep it clear and genuine, and it does its job without drawing questions.
 

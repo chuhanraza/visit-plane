@@ -11,7 +11,7 @@ coverEmoji: "🇩🇪"
 
 Germany is a popular European destination for Bangladeshi travellers — Berlin's history, Munich's beer halls and Bavarian castles, the Rhine valley, and the Black Forest — plus strong business and study links and a growing Bangladeshi community. To visit, Bangladeshi passport holders need a **Schengen short-stay visa (Type C)** issued by Germany for tourism, family visits, or business.
 
-This guide explains the 2026 process for Bangladeshi citizens — the new fee, documents, where you apply, how long it takes, and approval tips. On VisitPlane, we verify every route against official sources.
+This guide explains the 2026 process for Bangladeshi citizens — the new fee, documents, where you apply, how long it takes, and approval tips. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Bangladeshis need a **Schengen visa** for Germany. Apply through the official partner (**VFS Global**) up to **6 months** ahead; the fee rose to **€90** on 11 June 2026, and Germany is among the **faster** Schengen processors, often deciding in **about 15 days**.
 

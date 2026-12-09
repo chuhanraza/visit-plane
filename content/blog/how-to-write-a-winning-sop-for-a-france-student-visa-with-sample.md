@@ -11,7 +11,7 @@ coverEmoji: "🇫🇷"
 
 Your Statement of Purpose (SOP) is where a France student-visa application stops being a stack of documents and becomes a person with a plan. For France, your statement supports the **Campus France / Études en France** procedure and your **VLS-TS** long-stay student visa. It should connect your background to a specific French programme and a clear plan. This 2026 guide shows you exactly what to include, the structure that works, the mistakes that cause refusals, and a full sample you can adapt.
 
-On VisitPlane, we verify every route against official sources, and our [document checklist](/checklist) helps you assemble the rest of your file.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [document checklist](/checklist) helps you assemble the rest of your file.
 
 > **Key takeaway:** A winning SOP is **specific, honest, and consistent** with your documents. Focus on why this programme and institution, why France, how it builds on your studies, your funding, language readiness, and your post-study plans. Write like someone who made a deliberate choice — because you did.
 

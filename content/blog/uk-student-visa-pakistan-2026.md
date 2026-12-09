@@ -11,7 +11,7 @@ coverEmoji: "🇬🇧"
 
 The United Kingdom is a top study-abroad destination for Pakistani students — world-ranked universities, one- and two-year master's degrees, and a post-study **Graduate Route** that allows graduates to stay and work. To study a course longer than six months, Pakistani students need the **UK Student visa** (the route formerly known as Tier 4).
 
-This guide explains the 2026 process for Pakistani applicants — eligibility, the all-important CAS, the financial requirement, fees including the Immigration Health Surcharge, processing times, and work rights. On VisitPlane, we verify every route against official sources.
+This guide explains the 2026 process for Pakistani applicants — eligibility, the all-important CAS, the financial requirement, fees including the Immigration Health Surcharge, processing times, and work rights. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Pakistani students need a **UK Student visa**. You must hold a **CAS** from a licensed sponsor, prove **funds for fees + living costs**, and pay the **£558 application fee (from 8 April 2026)** plus the **Immigration Health Surcharge of £776 per year**.
 

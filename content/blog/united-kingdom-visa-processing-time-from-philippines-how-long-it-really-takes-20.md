@@ -11,7 +11,7 @@ coverEmoji: "🇬🇧"
 
 "How long will it take?" is the first question every Filipino traveller asks about a United Kingdom visa — and the honest answer is *it depends on the route and the season*, not a single fixed number. This 2026 guide gives realistic timelines for applying to the UK from the Philippines, explains what actually drives delays, and shows how to get your visa as fast as possible.
 
-On VisitPlane, we verify every route against official sources, and our [document checklist](/checklist) helps you submit a clean application that won't get held up.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [document checklist](/checklist) helps you submit a clean application that won't get held up.
 
 > **Key takeaway:** From the Philippines, a United Kingdom visa is typically usually around three weeks for a Standard Visitor visa from your biometrics appointment, though it varies by season and demand. Apply early, submit a complete and accurate file, and you avoid the delays that catch unprepared applicants.
 

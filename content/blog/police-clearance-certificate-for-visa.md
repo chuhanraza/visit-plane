@@ -11,7 +11,7 @@ coverEmoji: "🛂"
 
 A **police clearance certificate (PCC)** — also called a police character certificate or criminal record check — is an official document confirming you have no criminal record (or detailing any). It's rarely needed for short tourist trips, but it's a **standard requirement for student, work, long-stay, and residence visas**, and processing it can take time. Knowing when you'll need one, and starting early, prevents a last-minute scramble that delays your visa.
 
-This guide explains when a PCC is required in 2026, how to obtain it, how long it's valid, and the pitfalls to avoid. On VisitPlane, we verify every route against official sources.
+This guide explains when a PCC is required in 2026, how to obtain it, how long it's valid, and the pitfalls to avoid. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** You usually **don't** need a PCC for a short tourist visa, but you **often do** for student, work, long-stay, or residence visas. Get it from the **official authority** (police or designated agency), allow for **processing time**, and check the **validity window** your destination accepts.
 

@@ -11,7 +11,7 @@ coverEmoji: "🇫🇷"
 
 France is an increasingly popular study destination for Indian students — globally ranked business and engineering schools, affordable public-university tuition, and a clear path through the Études en France / Campus France process. To study a programme longer than six months, Indian nationals need a **long-stay student visa (VLS-TS)**, which doubles as a residence permit once validated.
 
-This guide explains the 2026 process for Indian applicants — Campus France, the visa, the financial requirement, fees, OFII validation, and work rights. On VisitPlane, we verify every route against official sources.
+This guide explains the 2026 process for Indian applicants — Campus France, the visa, the financial requirement, fees, OFII validation, and work rights. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Indian students need a **VLS-TS long-stay student visa** for France. You go through **Campus France**, prove funds of about **€615/month (~€7,380/year)**, pay a visa fee of around **€50**, and **validate the visa with OFII** (≈€60 stamp) after arriving.
 

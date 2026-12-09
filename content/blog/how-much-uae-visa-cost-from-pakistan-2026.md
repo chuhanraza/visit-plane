@@ -11,7 +11,7 @@ coverEmoji: "🇦🇪"
 
 The United Arab Emirates — Dubai, Abu Dhabi, Sharjah — is one of the most-visited destinations for Pakistani travellers, thanks to short flights, year-round attractions, and a huge Pakistani community. The UAE tourist visa is entirely online, but the cost depends on the **duration**, **single vs multiple entry**, and **who you apply through** (airline, hotel, travel agent, or a UAE-based sponsor).
 
-This guide breaks down what a Pakistani applicant realistically pays for a UAE tourist visa in 2026 so you can budget accurately and avoid overpaying. On VisitPlane, we verify every route against official sources.
+This guide breaks down what a Pakistani applicant realistically pays for a UAE tourist visa in 2026 so you can budget accurately and avoid overpaying. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** A UAE tourist visa for Pakistanis typically costs **PKR 22,000–28,000 for 30 days** and **PKR 40,000–50,000 for 60 days**, all-in. There's no embassy visit — it's an e-visa, but prices vary widely by provider, so compare before paying.
 

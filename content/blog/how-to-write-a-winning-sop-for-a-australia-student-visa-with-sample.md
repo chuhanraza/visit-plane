@@ -11,7 +11,7 @@ coverEmoji: "🇦🇺"
 
 Your Statement of Purpose (SOP) is where a Australia student-visa application stops being a stack of documents and becomes a person with a plan. For Australia, your statement feeds the **Genuine Student (GS)** requirement (which replaced the GTE test in 2024). The Department of Home Affairs asks targeted questions about your circumstances, your course choice, and your understanding of studying in Australia. This 2026 guide shows you exactly what to include, the structure that works, the mistakes that cause refusals, and a full sample you can adapt.
 
-On VisitPlane, we verify every route against official sources, and our [document checklist](/checklist) helps you assemble the rest of your file.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [document checklist](/checklist) helps you assemble the rest of your file.
 
 > **Key takeaway:** A winning SOP is **specific, honest, and consistent** with your documents. Focus on why this course and provider, how it fits your background and career, your ties and circumstances at home, and your understanding of the visa conditions. Write like someone who made a deliberate choice — because you did.
 

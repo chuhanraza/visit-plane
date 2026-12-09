@@ -11,7 +11,7 @@ coverEmoji: "🎓"
 
 For Pakistani students, the US F-1 visa rests on a **short consular interview** at the embassy in Islamabad or the consulate in Karachi — often just a couple of minutes. The officer is testing three things: are you a **genuine student**, can you **fund your studies**, and will you **return home** afterward? Knowing the common questions and answering with calm, honest brevity is how you satisfy that test.
 
-This guide covers the most common F-1 interview questions for Pakistani applicants in 2026, the intent behind them, and how to answer. On VisitPlane, we verify every route against official sources, and our [interview prep tool](/interview-prep) lets you rehearse.
+This guide covers the most common F-1 interview questions for Pakistani applicants in 2026, the intent behind them, and how to answer. Visa rules change often, so always confirm the current requirement on the official government portal, and our [interview prep tool](/interview-prep) lets you rehearse.
 
 > **Key takeaway:** F-1 officers assess whether you're a **genuine student, can pay, and will return to Pakistan.** Answer briefly and honestly, keep everything consistent with your DS-160 and I-20, and know your course and funding figures cold.
 

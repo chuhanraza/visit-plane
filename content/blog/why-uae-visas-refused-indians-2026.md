@@ -11,7 +11,7 @@ coverEmoji: "🇦🇪"
 
 The UAE tourist e-visa has a high approval rate, so a rejection often catches Indian travellers by surprise. Unlike Western visas, there's no interview and little discretion — UAE rejections are usually triggered by **concrete, checkable problems**: a data mismatch, a prior immigration record, or a document issue. The upside is that most are entirely avoidable.
 
-This guide explains why UAE visas get refused for Indians in 2026, the specific issues that cause rejections, and exactly how to avoid them. On VisitPlane, we verify every route against official sources.
+This guide explains why UAE visas get refused for Indians in 2026, the specific issues that cause rejections, and exactly how to avoid them. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Most UAE visa rejections for Indians come from **typos or mismatches in your name/passport details, a previous overstay or absconding record, an unclear passport scan, or incomplete documents** — not from a judgement about your intent. Fix the specific issue and reapply.
 

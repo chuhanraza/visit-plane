@@ -17,7 +17,7 @@ A China tourist (L) visa from Nigeria carries a government fee of roughly **USD 
 
 For Nigerian travellers, the real cost of a China tourist (L) visa is more than the government fee on the official website. Once you add the visa-centre service charge, biometrics, insurance, photos, and the supporting paperwork, the all-in figure can be noticeably higher. This 2026 guide breaks down exactly what you'll pay — headline fee and hidden extras — so you can budget accurately.
 
-On VisitPlane, we verify every route against official sources, and our [document checklist](/checklist) helps you avoid paying for things twice.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [document checklist](/checklist) helps you avoid paying for things twice.
 
 > **Key takeaway:** The headline China tourist (L) visa fee is around **USD 30–60** for a single-entry tourist visa for many nationalities (US citizens pay much more under reciprocity). But the **all-in cost** from Nigeria is higher once you add service charges, biometrics, insurance, photos, and document costs — budget for the full picture, not just the visa fee.
 

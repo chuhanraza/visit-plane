@@ -11,7 +11,7 @@ coverEmoji: "🇦🇺"
 
 Sydney pairs an iconic harbour with golden beaches, buzzing neighbourhoods, and easy access to nature — one of the world's most beautiful and liveable cities. This 2026 guide covers what to see, when to go, what it costs, how to get around, and the visa basics — everything you need to plan a smooth first trip.
 
-On VisitPlane, we verify every route against official sources, and our [Visa Wizard](/wizard) confirms exactly what you need to enter Australia.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [Visa Wizard](/wizard) confirms exactly what you need to enter Australia.
 
 > **Key takeaway:** Visit Sydney ideally in spring (September–November) and autumn (March–May). See the headline sights, eat well for less, use public transport, and sort your visa before booking — and you'll have a brilliant, well-paced trip.
 

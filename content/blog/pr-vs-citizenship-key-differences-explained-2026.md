@@ -11,7 +11,7 @@ coverEmoji: "🛂"
 
 After living abroad, many wonder whether to pursue permanent residence or full citizenship. They confer different rights. Getting the distinction right matters, because choosing the wrong category — or confusing the two — is a common, avoidable cause of delay and refusal.
 
-On VisitPlane, we verify every route against official sources, and our [Visa Wizard](/wizard) confirms exactly which type applies to your nationality and trip.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [Visa Wizard](/wizard) confirms exactly which type applies to your nationality and trip.
 
 > **Key takeaway:** The key difference is **rights and permanence**: PR is a strong status that can lapse; citizenship is the fullest status, often allowing a passport and voting. PR suits those keeping ties to their home country; citizenship suits those fully settling — though rules on dual nationality vary widely.
 

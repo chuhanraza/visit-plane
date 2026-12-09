@@ -11,7 +11,7 @@ coverEmoji: "🇲🇾"
 
 Malaysia — Kuala Lumpur's Petronas Towers, the beaches of Langkawi, the rainforests of Borneo, and a food scene that rivals anywhere in Asia — is a top destination for Bangladeshi travellers. Unlike Indian and Chinese nationals (who currently enjoy visa-free entry), **Bangladeshi passport holders need a visa**, most commonly the **Malaysia eVisa**, applied for online.
 
-This guide explains the 2026 process for Bangladeshi citizens — eligibility, the eVisa vs eNTRI options, the mandatory arrival card, documents, fees, and entry tips. On VisitPlane, we verify every route against official sources.
+This guide explains the 2026 process for Bangladeshi citizens — eligibility, the eVisa vs eNTRI options, the mandatory arrival card, documents, fees, and entry tips. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Bangladeshi citizens need a Malaysia **eVisa** (or eNTRI where eligible), applied for **online** before travel. You must also complete the **Malaysia Digital Arrival Card (MDAC)** before arrival.
 

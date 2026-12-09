@@ -11,7 +11,7 @@ coverEmoji: "🇦🇺"
 
 One of the most common questions Indian travellers ask before booking flights to Australia is simple: how long will the visa actually take? The honest answer is that processing for the **Visitor visa (subclass 600)** varies — published estimates and real-world waits aren't always the same, and your own documents heavily influence the outcome.
 
-This guide explains the realistic 2026 timeline for Indian applicants, the stages your application moves through, what speeds it up or slows it down, and exactly when to apply so you're never racing the clock. On VisitPlane, we verify every route against official sources.
+This guide explains the realistic 2026 timeline for Indian applicants, the stages your application moves through, what speeds it up or slows it down, and exactly when to apply so you're never racing the clock. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Most Indian subclass 600 Tourist stream applications are decided in **about 20–40 days**, though well-documented cases can be faster and complex ones slower. Apply **6–8 weeks before travel** to leave room for biometrics and any extra checks.
 

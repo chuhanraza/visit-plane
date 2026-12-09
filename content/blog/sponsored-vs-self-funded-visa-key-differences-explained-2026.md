@@ -11,7 +11,7 @@ coverEmoji: "💰"
 
 Whether a sponsor backs your trip or you fund it yourself changes the documents, not the standard. Getting the distinction right matters, because choosing the wrong category — or confusing the two — is a common, avoidable cause of delay and refusal.
 
-On VisitPlane, we verify every route against official sources, and our [Visa Wizard](/wizard) confirms exactly which type applies to your nationality and trip.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [Visa Wizard](/wizard) confirms exactly which type applies to your nationality and trip.
 
 > **Key takeaway:** The key difference is **whose money is shown**: sponsored applications must clearly link you to the sponsor and prove their means; self-funded ones rely on your own evidence. Either works if documented well — sponsored applicants must prove the relationship and the sponsor's funds; self-funded applicants must show a clean personal history.
 

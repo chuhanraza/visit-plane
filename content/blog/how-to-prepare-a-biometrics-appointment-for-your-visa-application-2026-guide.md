@@ -11,7 +11,7 @@ coverEmoji: "🖐️"
 
 A strong biometrics appointment is one of those small things that quietly decides a visa application. Many visas require biometrics — fingerprints and a photo — at a visa application centre. Preparing properly avoids wasted trips. Get it right and it strengthens your whole file; get it wrong and it can trigger questions, delays, or a refusal. This 2026 guide shows you exactly what a good one contains, the format, and the mistakes to avoid.
 
-On VisitPlane, we verify every route against official sources, and our [document checklist](/checklist) puts your biometrics appointment in the context of the full file.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [document checklist](/checklist) puts your biometrics appointment in the context of the full file.
 
 > **Key takeaway:** A good biometrics appointment is accurate, current, and **consistent with the rest of your application**. Include your appointment confirmation, passport, the visa application reference, and any documents the centre asks you to bring. Keep it clear and genuine, and it does its job without drawing questions.
 

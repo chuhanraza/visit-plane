@@ -11,7 +11,7 @@ coverEmoji: "🏷️"
 
 Visas come either as a physical sticker in your passport or as an electronic authorisation. Here's how they differ. Getting the distinction right matters, because choosing the wrong category — or confusing the two — is a common, avoidable cause of delay and refusal.
 
-On VisitPlane, we verify every route against official sources, and our [Visa Wizard](/wizard) confirms exactly which type applies to your nationality and trip.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [Visa Wizard](/wizard) confirms exactly which type applies to your nationality and trip.
 
 > **Key takeaway:** The key difference is **physical versus electronic**: sticker visas need passport submission and take longer; e-visas are faster and fully online. Use the e-visa where your nationality qualifies; a sticker visa is required where no e-visa exists or your case needs in-person processing.
 

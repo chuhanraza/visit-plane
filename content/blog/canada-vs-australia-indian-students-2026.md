@@ -11,7 +11,7 @@ coverEmoji: "🇦🇺"
 
 Canada and Australia are the two destinations Indian students most often weigh against each other — both are English-speaking, both have strong universities, generous post-study work, and clear immigration pathways. The differences are in the detail: cost, climate, the size of the upfront financial requirement, and how each country's settlement route works.
 
-This guide compares Canada and Australia head-to-head for Indian students in 2026 so you can match the choice to your goals and budget. On VisitPlane, we verify every route against official sources.
+This guide compares Canada and Australia head-to-head for Indian students in 2026 so you can match the choice to your goals and budget. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Both offer excellent education, work rights, and PR pathways. Choose **Canada** for lower tuition and a long-established Express Entry route; choose **Australia** for strong graduate-job prospects, a warmer lifestyle, and a points-based skilled-migration system. The upfront visa cost is notably higher for Australia.
 

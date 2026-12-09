@@ -11,7 +11,7 @@ coverEmoji: "🇮🇹"
 
 Rome is an open-air museum where ancient ruins, Renaissance art, baroque fountains, and world-famous food sit side by side — one of the world's essential city breaks. This 2026 guide covers what to see, when to go, what it costs, how to get around, and the visa basics — everything you need to plan a smooth first trip.
 
-On VisitPlane, we verify every route against official sources, and our [Visa Wizard](/wizard) confirms exactly what you need to enter Italy.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [Visa Wizard](/wizard) confirms exactly what you need to enter Italy.
 
 > **Key takeaway:** Visit Rome ideally in spring (April–June) and autumn (September–October), warm and a little less crowded. See the headline sights, eat well for less, use public transport, and sort your visa before booking — and you'll have a brilliant, well-paced trip.
 

@@ -11,7 +11,7 @@ coverEmoji: "🇲🇻"
 
 The Maldives is a dream honeymoon and beach destination for Indian travellers — overwater villas, turquoise lagoons, and world-class diving and snorkelling. And here's the best part for budgeting: the **tourist visa itself is completely free** for Indian passport holders, granted **on arrival** for 30 days. There's no application fee, no embassy visit, and no online portal to pay.
 
-This guide explains what's free, what isn't, and what an Indian traveller actually spends on a Maldives trip in 2026. On VisitPlane, we verify every route against official sources.
+This guide explains what's free, what isn't, and what an Indian traveller actually spends on a Maldives trip in 2026. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** The Maldives gives Indians a **free 30-day visa on arrival** — the visa costs **₹0**. You only need a passport, a confirmed hotel/resort booking, a return ticket, and sufficient funds. Budget instead for the **trip itself**, which is where the real cost lies.
 

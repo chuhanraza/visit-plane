@@ -11,7 +11,7 @@ coverEmoji: "🇨🇳"
 
 There has never been an easier time for Pakistani travellers to visit China. From **10 November 2025 through 31 December 2026**, Pakistani passport holders can enter mainland China **visa-free for up to 30 days** for tourism, business, or transit — no advance visa, and **no visa fee**.
 
-This is a major change. Below, we explain exactly how the visa-free policy works for Pakistani citizens, what you must carry on arrival, the limits of the scheme, and the standard **visa route** to use if you need a longer or different type of stay. On VisitPlane, we verify every route against official sources.
+This is a major change. Below, we explain exactly how the visa-free policy works for Pakistani citizens, what you must carry on arrival, the limits of the scheme, and the standard **visa route** to use if you need a longer or different type of stay. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Pakistani citizens can enter China **visa-free for up to 30 days** for tourism, business, or transit until **31 December 2026**. Carry your passport, return ticket, and proof of accommodation and funds.
 

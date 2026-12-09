@@ -11,7 +11,7 @@ coverEmoji: "🌏"
 
 From iconic highlights to underrated gems, Asia rewards every kind of traveller. This 2026 guide rounds up ten standout countries, with a quick visa and budget note for each.
 
-On VisitPlane, we verify every route against official sources. Visa rules differ by nationality and change often, so treat this list as inspiration and **confirm your exact requirement** for each country with our [Visa Wizard](/wizard) before you book.
+Visa rules change often, so always confirm the current requirement on the official government portal. Visa rules differ by nationality and change often, so treat this list as inspiration and **confirm your exact requirement** for each country with our [Visa Wizard](/wizard) before you book.
 
 > **Key takeaway:** These ten Asia destinations span every style of trip — confirm the visa rule for your passport for each before you book. Whatever you choose, confirm the current visa rule for your passport before booking — our [Visa Wizard](/wizard) does it in seconds.
 

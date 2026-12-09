@@ -11,7 +11,7 @@ coverEmoji: "🌍"
 
 As remote work grows, many countries now offer digital nomad visas. Here's how they differ from a normal tourist visa. Getting the distinction right matters, because choosing the wrong category — or confusing the two — is a common, avoidable cause of delay and refusal.
 
-On VisitPlane, we verify every route against official sources, and our [Visa Wizard](/wizard) confirms exactly which type applies to your nationality and trip.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [Visa Wizard](/wizard) confirms exactly which type applies to your nationality and trip.
 
 > **Key takeaway:** The key difference is **the right to work remotely and stay longer**: tourist visas are short and non-working; nomad visas are longer and built for remote workers. Choose a digital nomad visa if you'll work remotely for an extended stay; a tourist visa suits a genuine short holiday only.
 

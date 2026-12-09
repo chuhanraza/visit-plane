@@ -11,7 +11,7 @@ coverEmoji: "🇨🇦"
 
 Canada's visa and immigration landscape has shifted significantly heading into 2026, with changes affecting students, visitors, and the documents you need. This guide rounds up what's changed and what travellers should know — always confirming the detail against official IRCC sources, since policy continues to evolve.
 
-On VisitPlane, we verify every route against official sources, and our [Visa Wizard](/wizard) reflects the current requirement for your nationality and trip.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [Visa Wizard](/wizard) reflects the current requirement for your nationality and trip.
 
 > **Key takeaway:** Canada's visa rules are evolving fast in 2026. Below are the key changes to know — but because policy keeps moving, always confirm the current detail with IRCC (Immigration, Refugees and Citizenship Canada) or our [Visa Wizard](/wizard) before you apply or book.
 

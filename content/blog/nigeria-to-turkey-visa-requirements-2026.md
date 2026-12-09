@@ -11,7 +11,7 @@ coverEmoji: "🇹🇷"
 
 Turkey — straddling Europe and Asia, with Istanbul's mosques and bazaars, the fairy chimneys of Cappadocia, and the turquoise coast — is a bucket-list destination for many Nigerian travellers. But the entry process is more involved than for some nationalities: **Nigerian passport holders are NOT eligible for the Turkey e-Visa**. You must obtain a **sticker visa** through the Turkish embassy/consulate or an authorised visa application centre.
 
-This guide explains the 2026 process for Nigerian citizens — eligibility, the documents (including a key supporting-visa requirement), the fee, processing time, and approval tips. On VisitPlane, we verify every route against official sources.
+This guide explains the 2026 process for Nigerian citizens — eligibility, the documents (including a key supporting-visa requirement), the fee, processing time, and approval tips. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Nigerians **cannot** use the Turkey e-Visa. You need a **sticker (stamped) visa** via the Turkish mission/VFS — and you generally must hold a **valid Schengen, US, UK, or Ireland visa/residence** as a supporting document.
 

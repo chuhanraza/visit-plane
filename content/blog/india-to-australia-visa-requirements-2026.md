@@ -11,7 +11,7 @@ coverEmoji: "🇦🇺"
 
 Australia is one of the most sought-after destinations for Indian travellers — from the Sydney Opera House and the Great Barrier Reef to family visits and business trips. But unlike citizens of many Western countries, Indian passport holders **cannot** use Australia's quick Electronic Travel Authority (ETA, subclass 601) or eVisitor (subclass 651). Instead, Indians must apply for the full **Visitor visa (subclass 600)**, which is applied for entirely online and requires more documentation.
 
-This guide walks Indian applicants through every step of the subclass 600 process in 2026 — who is eligible, exactly which documents you need, the official fees, realistic processing times, and the practical steps that separate approvals from refusals. On VisitPlane, we verify every visa route against official government sources, and this guide is based on the Australian Department of Home Affairs.
+This guide walks Indian applicants through every step of the subclass 600 process in 2026 — who is eligible, exactly which documents you need, the official fees, realistic processing times, and the practical steps that separate approvals from refusals. This guide is based on the Australian Department of Home Affairs, but visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Indian citizens are not eligible for Australia's ETA or eVisitor. The Visitor visa (subclass 600), Tourist stream, applied through ImmiAccount, is the correct route for tourism and family visits.
 

@@ -11,7 +11,7 @@ coverEmoji: "🇸🇦"
 
 Saudi Arabia has rapidly expanded and digitised its visa system as it grows tourism, and 2026 brings continued change for visitors and pilgrims. This guide rounds up what's changed and what travellers should know — always confirming the detail against official sources, since the rules continue to evolve quickly.
 
-On VisitPlane, we verify every route against official sources, and our [Visa Wizard](/wizard) reflects the current requirement for your nationality and trip.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [Visa Wizard](/wizard) reflects the current requirement for your nationality and trip.
 
 > **Key takeaway:** Saudi Arabia's visa rules are evolving fast in 2026. Below are the key changes to know — but because policy keeps moving, always confirm the current detail with the Saudi authorities (MOFA / the official e-visa portal) or our [Visa Wizard](/wizard) before you apply or book.
 

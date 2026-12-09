@@ -11,7 +11,7 @@ coverEmoji: "🇺🇸"
 
 Money is the part of a United States student-visa application that trips up the most applicants — not because the rules are unknowable, but because they're specific. The US does not publish a single nationwide figure. Instead, your **Form I-20** states the total **cost of attendance**, and you must prove you can cover the **first year** before the school issues the I-20 and again at your F-1 interview. This 2026 guide explains exactly how much you need, what counts as acceptable evidence, and the mistakes that turn a strong file into a refusal.
 
-On VisitPlane, we verify every route against official sources, and our [document checklist](/checklist) helps you assemble a clean financial file.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [document checklist](/checklist) helps you assemble a clean financial file.
 
 > **Key takeaway:** For the F-1 student visa, plan around **your first-year cost of attendance (Form I-20)** in living costs (varies by school) on top of tuition, hold the money in an acceptable form, and be ready to prove it's genuinely yours. Precise, well-documented funds are what convert a hopeful application into an approval.
 

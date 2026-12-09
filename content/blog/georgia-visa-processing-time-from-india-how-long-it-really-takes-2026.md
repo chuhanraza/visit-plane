@@ -11,7 +11,7 @@ coverEmoji: "🇬🇪"
 
 "How long will it take?" is the first question every Indian traveller asks about a Georgia visa — and the honest answer is *it depends on the route and the season*, not a single fixed number. This 2026 guide gives realistic timelines for applying to Georgia from India, explains what drives delays, and shows how to get your visa as fast as possible.
 
-On VisitPlane, we verify every route against official sources, and our [document checklist](/checklist) helps you submit a clean application that won't get held up.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [document checklist](/checklist) helps you submit a clean application that won't get held up.
 
 > **Key takeaway:** From India, a Georgia visa is typically a time that about five working days for the e-visa; visa-free travellers are processed on arrival. Apply early, submit a complete and accurate file, and you avoid the delays that catch unprepared applicants.
 

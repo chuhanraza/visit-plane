@@ -11,7 +11,7 @@ coverEmoji: "🇹🇷"
 
 A refusal feels like a verdict, but for Turkey it's usually a **fixable problem with a single application** — not a judgement on you. The applicants who succeed on the second attempt are the ones who find out *exactly* why they were refused, fix that specific weakness, and reapply with a genuinely stronger file. This 2026 guide walks through that process step by step.
 
-On VisitPlane, we verify every route against official sources, and our [document checklist](/checklist) and [interview prep tool](/interview-prep) help you rebuild a stronger application.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [document checklist](/checklist) and [interview prep tool](/interview-prep) help you rebuild a stronger application.
 
 > **Key takeaway:** Don't panic and don't resubmit the same file. Read the refusal, identify the **specific** reason, fix *that*, and reapply with stronger evidence. A refusal addressed properly often becomes an approval.
 

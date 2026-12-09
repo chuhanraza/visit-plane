@@ -11,7 +11,7 @@ coverEmoji: "🤝"
 
 A strong sponsorship letter is one of those small things that quietly decides a visa application. A sponsorship letter is a sponsor's written commitment to fund your trip, backed by their identity, relationship, and financial proof. Get it right and it strengthens your whole file; get it wrong and it can trigger questions, delays, or a refusal. This 2026 guide shows you exactly what a good one contains, the format, and the mistakes to avoid.
 
-On VisitPlane, we verify every route against official sources, and our [document checklist](/checklist) puts your sponsorship letter in the context of the full file.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [document checklist](/checklist) puts your sponsorship letter in the context of the full file.
 
 > **Key takeaway:** A good sponsorship letter is accurate, current, and **consistent with the rest of your application**. Include the sponsor's details, relationship to you, the amount and scope of support, and their bank statements and income evidence. Keep it clear and genuine, and it does its job without drawing questions.
 

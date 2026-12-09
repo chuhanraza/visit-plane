@@ -11,7 +11,7 @@ coverEmoji: "🇪🇸"
 
 Spain is one of Europe's most rewarding destinations for Indian travellers — Barcelona's Gaudí architecture, Madrid's museums and nightlife, the Alhambra in Granada, the beaches of the Costa del Sol, and a food-and-football culture that's hard to beat. To visit, Indian passport holders need a **Schengen short-stay visa (Type C)** issued by Spain for tourism, family visits, or business.
 
-This guide explains the 2026 process for Indian citizens — the new fee, the documents, where you apply, how long it takes, and the tips that improve approval odds. On VisitPlane, we verify every route against official sources.
+This guide explains the 2026 process for Indian citizens — the new fee, the documents, where you apply, how long it takes, and the tips that improve approval odds. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Indians need a **Schengen visa** for Spain. Apply through Spain's official partner (usually **BLS International**, with VFS for some categories) up to **6 months** ahead; the fee rose to **€90** on 11 June 2026, and a decision usually takes **about 15 days**, longer in peak season.
 

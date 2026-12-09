@@ -11,7 +11,7 @@ coverEmoji: "🎤"
 
 Across visa types and countries, interviews circle the same handful of concerns: **why are you going, can you afford it, will you come back, and is your story consistent?** Whether it's a US consular interview, a UK credibility check, or a few questions at a Schengen counter, mastering the universal questions prepares you for almost any route. This guide collects the 20 most common visa interview questions, the intent behind each, and how to answer.
 
-On VisitPlane, we verify every route against official sources, and our [interview prep tool](/interview-prep) lets you rehearse the exact questions for your route.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [interview prep tool](/interview-prep) lets you rehearse the exact questions for your route.
 
 > **Key takeaway:** Nearly every visa interview tests four things — **purpose, funding, ties/intent, and consistency**. Answer each question briefly and honestly, keep everything aligned with your application, and you'll cover all four.
 

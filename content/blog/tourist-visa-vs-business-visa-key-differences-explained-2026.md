@@ -11,7 +11,7 @@ coverEmoji: "💼"
 
 Both are short-stay visas, but they cover different activities and need different supporting documents. Getting the distinction right matters, because choosing the wrong category — or confusing the two — is a common, avoidable cause of delay and refusal.
 
-On VisitPlane, we verify every route against official sources, and our [Visa Wizard](/wizard) confirms exactly which type applies to your nationality and trip.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [Visa Wizard](/wizard) confirms exactly which type applies to your nationality and trip.
 
 > **Key takeaway:** The key difference is **the purpose of your visit**: tourism versus business activity, each needing matching documents. Apply for the type that matches your real purpose; using a tourist visa for business activity (or vice versa) can cause problems at the border.
 

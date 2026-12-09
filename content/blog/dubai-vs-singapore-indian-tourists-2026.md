@@ -11,7 +11,7 @@ coverEmoji: "🇸🇬"
 
 Dubai and Singapore are two of the most popular short-haul holiday destinations for Indian travellers — both are safe, modern, family-friendly, well-connected, and packed with attractions. Choosing between them comes down to visa ease, budget, the kind of experience you want, and the time of year.
 
-This guide compares Dubai (UAE) and Singapore head-to-head for Indian tourists in 2026. On VisitPlane, we verify every route against official sources.
+This guide compares Dubai (UAE) and Singapore head-to-head for Indian tourists in 2026. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** **Dubai** is cheaper to reach, has a simpler e-visa, and dazzles with desert-and-skyline glamour. **Singapore** is greener, cleaner, superb for families, and effortless to get around, but pricier and with a slightly more involved visa (via an authorised agent for some, straightforward for Indians). Both are excellent 4–6 day trips.
 

@@ -11,7 +11,7 @@ coverEmoji: "🇬🇧"
 
 The United Kingdom is one of the most popular destinations for Indian travellers — for tourism, family visits, and business. But the cost of a UK visa surprises many first-time applicants, because the headline visa fee is only one part of the total. Between the visa charge, the VFS Global service fee, biometrics, travel insurance, and optional add-ons, the real number is higher than the figure you see advertised.
 
-This guide breaks down exactly what an Indian applicant pays for a **UK Standard Visitor visa** in 2026, including the fee rise that took effect in April 2026, so you can budget accurately. On VisitPlane, we verify every route against official sources.
+This guide breaks down exactly what an Indian applicant pays for a **UK Standard Visitor visa** in 2026, including the fee rise that took effect in April 2026, so you can budget accurately. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** A 6-month **UK Standard Visitor visa** costs **£135** (about **₹16,500**) in 2026, up from £127. Add VFS service charges, biometrics, and insurance, and most Indian applicants spend **₹18,000–₹22,000** all-in before flights and hotels.
 

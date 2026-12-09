@@ -11,7 +11,7 @@ coverEmoji: "🇹🇭"
 
 Thailand — beaches in Phuket and Krabi, temples and street food in Bangkok, and the mountains of Chiang Mai — is a favourite first international trip for Pakistani travellers. The big change to know in 2026: Thailand has moved to a **mandatory e-Visa system**. Pakistani citizens must now apply **online** through the official Thai e-Visa portal; paper applications at the embassy have been phased out for most applicants.
 
-This guide explains the e-Visa process for Pakistani passport holders in 2026 — documents, the fee, processing time, and how to give yourself the best chance of approval. On VisitPlane, we verify every route against official sources.
+This guide explains the e-Visa process for Pakistani passport holders in 2026 — documents, the fee, processing time, and how to give yourself the best chance of approval. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Pakistani citizens need a Thailand tourist visa, and since 2025 it must be applied for **online** at the official Thai e-Visa portal (**thaievisa.go.th**). There is no visa on arrival for a standard tourist visit.
 

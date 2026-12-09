@@ -11,7 +11,7 @@ coverEmoji: "🇰🇷"
 
 South Korea is a rising destination for Pakistani travellers — Seoul's blend of palaces and K-pop modernity, the food, the cherry blossoms and autumn colours, Jeju Island, and a culture made globally famous by Korean dramas and music. To visit, Pakistani passport holders need a **C-3 short-term tourist visa**, applied for **in person** at the Korean Embassy or its consular office.
 
-This guide explains the 2026 process for Pakistani citizens — the documents, processing, validity, and approval tips. On VisitPlane, we verify every route against official sources.
+This guide explains the 2026 process for Pakistani citizens — the documents, processing, validity, and approval tips. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Pakistanis need a **C-3 tourist visa** for South Korea. Pakistan is **not** on the K-ETA / visa-waiver list, so apply **in person** at the **Korean Embassy in Islamabad or the Karachi office**; processing takes **at least 3 weeks**, for a short-term stay of up to **30 days**.
 

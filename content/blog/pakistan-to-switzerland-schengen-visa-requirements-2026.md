@@ -11,7 +11,7 @@ coverEmoji: "🇨🇭"
 
 Switzerland is a dream destination for Pakistani travellers — snow-capped Alps, the Jungfrau and Matterhorn, the lakes at Lucerne and Geneva, scenic trains, and storybook villages like Interlaken and Zermatt. Made famous by countless films, it's a top European pick. To visit, Pakistani passport holders need a **Schengen short-stay visa (Type C)** — Switzerland is in the Schengen area even though it isn't in the EU.
 
-This guide explains the 2026 process for Pakistani citizens — the new fee, documents, where you apply, how long it takes, and how to maximise approval. On VisitPlane, we verify every route against official sources.
+This guide explains the 2026 process for Pakistani citizens — the new fee, documents, where you apply, how long it takes, and how to maximise approval. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Pakistanis need a **Schengen visa** for Switzerland. Apply through the official partner (**VFS Global**) up to **6 months** ahead; the fee rose to **€90** on 11 June 2026, and a decision usually takes **about 15 days**.
 

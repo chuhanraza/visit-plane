@@ -11,7 +11,7 @@ coverEmoji: "🎓"
 
 For Indian students, the US F-1 visa is decided in a **short, face-to-face consular interview** — often just two or three minutes. The officer isn't grading your English; they're testing whether you're a **genuine student**, whether you can **fund your studies**, and whether you intend to **return home** after graduating. Knowing the common questions, and what each one is really probing, lets you answer with the calm clarity that wins approvals.
 
-This guide covers the most common F-1 interview questions in 2026, the intent behind them, and how to answer well. On VisitPlane, we verify every route against official sources, and our [interview prep tool](/interview-prep) lets you rehearse.
+This guide covers the most common F-1 interview questions in 2026, the intent behind them, and how to answer well. Visa rules change often, so always confirm the current requirement on the official government portal, and our [interview prep tool](/interview-prep) lets you rehearse.
 
 > **Key takeaway:** F-1 officers assess three things — **are you a genuine student, can you pay, and will you return?** Answer every question briefly, honestly, and consistently with your DS-160 and I-20, and you'll address all three.
 

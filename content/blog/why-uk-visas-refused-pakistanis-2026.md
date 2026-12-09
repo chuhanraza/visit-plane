@@ -11,7 +11,7 @@ coverEmoji: "🇬🇧"
 
 A UK Standard Visitor visa refusal is hard to read at the best of times, and Pakistani applicants face particularly close scrutiny on finances and intent. But the refusals aren't arbitrary — they cluster around one central question: are you a **genuine visitor** who can support the trip and will leave at the end of it?
 
-This guide explains why UK visas get refused for Pakistanis in 2026, what the "genuine visitor" test means, the patterns that trigger refusals, and exactly how to avoid them. On VisitPlane, we verify every route against official sources.
+This guide explains why UK visas get refused for Pakistanis in 2026, what the "genuine visitor" test means, the patterns that trigger refusals, and exactly how to avoid them. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Most UK visit-visa refusals for Pakistanis come down to the **genuine-visitor assessment** — the caseworker wasn't satisfied about finances, ties to Pakistan, or credibility. There's usually **no full right of appeal**, so a stronger fresh application is the remedy.
 

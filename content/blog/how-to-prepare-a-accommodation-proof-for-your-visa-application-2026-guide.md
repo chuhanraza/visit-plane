@@ -11,7 +11,7 @@ coverEmoji: "🏨"
 
 A strong accommodation proof is one of those small things that quietly decides a visa application. Accommodation proof shows where you'll stay — hotel bookings, a host's address, or a rental confirmation — and supports the genuineness of your trip. Get it right and it strengthens your whole file; get it wrong and it can trigger questions, delays, or a refusal. This 2026 guide shows you exactly what a good one contains, the format, and the mistakes to avoid.
 
-On VisitPlane, we verify every route against official sources, and our [document checklist](/checklist) puts your accommodation proof in the context of the full file.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [document checklist](/checklist) puts your accommodation proof in the context of the full file.
 
 > **Key takeaway:** A good accommodation proof is accurate, current, and **consistent with the rest of your application**. Include confirmed hotel reservations or a host's invitation with their address, covering your full stay and matching your travel dates and itinerary. Keep it clear and genuine, and it does its job without drawing questions.
 

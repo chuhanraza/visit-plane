@@ -11,7 +11,7 @@ coverEmoji: "🇮🇹"
 
 Studying in Italy is a major goal for many Pakistani students, and the student visa (type D) is the gateway. This 2026 guide walks you through the whole process step by step — eligibility, the funds you must show, the documents, the application, your work rights, and how to avoid the mistakes that cause refusals.
 
-On VisitPlane, we verify every route against official sources, and our [document checklist](/checklist) and [interview prep tool](/interview-prep) help you build a strong file.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [document checklist](/checklist) and [interview prep tool](/interview-prep) help you build a strong file.
 
 > **Key takeaway:** For the Italy student visa (type D), Pakistani students need an offer from a recognised institution, proof of means of around **€460 a month** plus your tuition and accommodation, and a clean, consistent application. Prepare early, show genuine funds, and keep your study plan credible.
 

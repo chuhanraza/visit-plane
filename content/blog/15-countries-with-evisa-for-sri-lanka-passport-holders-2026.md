@@ -11,7 +11,7 @@ coverEmoji: "💻"
 
 An e-visa lets you apply online and skip the embassy queue — a huge convenience for Sri Lankan passport holders. This 2026 guide highlights fifteen destinations that operate e-visa systems many travellers can use, and how to confirm your eligibility before applying.
 
-On VisitPlane, we verify every route against official sources. Visa rules differ by nationality and change often, so treat this list as inspiration and **confirm your exact requirement** for each country with our [Visa Wizard](/wizard) before you book.
+Visa rules change often, so always confirm the current requirement on the official government portal. Visa rules differ by nationality and change often, so treat this list as inspiration and **confirm your exact requirement** for each country with our [Visa Wizard](/wizard) before you book.
 
 > **Key takeaway:** These fifteen destinations operate online e-visa systems that Sri Lankan passport holders can commonly use. Always verify the current visa rule for your Sri Lankan passport before booking — our [Visa Wizard](/wizard) does it in seconds.
 

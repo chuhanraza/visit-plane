@@ -11,7 +11,7 @@ coverEmoji: "📝"
 
 A **leave letter** — your employer's written confirmation that your time off is approved for specific dates — is a small document that does big work in a visa application. It proves you have a job to return to and that your absence is sanctioned, directly supporting the "ties to home" case that visit-visa decisions depend on. Many applicants overlook it or submit a vague version; a precise one strengthens your file.
 
-This guide explains how to write (or request) an employer leave letter that helps your visa application in 2026, what it should contain, how it differs from an NOC, and the mistakes to avoid. On VisitPlane, we verify every route against official sources.
+This guide explains how to write (or request) an employer leave letter that helps your visa application in 2026, what it should contain, how it differs from an NOC, and the mistakes to avoid. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** A strong leave letter, on **company letterhead**, confirms your **approved leave dates, your position, and that you're expected back at work** — signed by an authorised person. It reassures the officer your trip is temporary and your job anchors you at home.
 

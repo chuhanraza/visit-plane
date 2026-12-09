@@ -11,7 +11,7 @@ coverEmoji: "🇬🇧"
 
 Your Statement of Purpose (SOP) is where a United Kingdom student-visa application stops being a stack of documents and becomes a person with a plan. For the UK, a strong personal statement underpins your **CAS** and prepares you for any **credibility interview**. The Home Office wants a genuine student who knows the course, can fund it, and will comply with the visa. This 2026 guide shows you exactly what to include, the structure that works, the mistakes that cause refusals, and a full sample you can adapt.
 
-On VisitPlane, we verify every route against official sources, and our [document checklist](/checklist) helps you assemble the rest of your file.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [document checklist](/checklist) helps you assemble the rest of your file.
 
 > **Key takeaway:** A winning SOP is **specific, honest, and consistent** with your documents. Focus on why this course and university, the modules that drew you, how it fits your background and goals, your funding, and your plans after the Graduate Route. Write like someone who made a deliberate choice — because you did.
 

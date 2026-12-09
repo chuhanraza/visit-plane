@@ -11,7 +11,7 @@ coverEmoji: "🇫🇷"
 
 Studying in France is a major goal for many Nigerian students, and the VLS-TS long-stay student visa is the gateway. This 2026 guide walks you through the whole process step by step — eligibility, the funds you must show, the documents, the application, your work rights, and how to avoid the mistakes that cause refusals.
 
-On VisitPlane, we verify every route against official sources, and our [document checklist](/checklist) and [interview prep tool](/interview-prep) help you build a strong file.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [document checklist](/checklist) and [interview prep tool](/interview-prep) help you build a strong file.
 
 > **Key takeaway:** For the France VLS-TS long-stay student visa, Nigerian students need an offer from a recognised institution, a financial guarantee of about **€615 a month** (around €7,380 a year), and a clean, consistent application. Prepare early, show genuine funds, and keep your study plan credible.
 

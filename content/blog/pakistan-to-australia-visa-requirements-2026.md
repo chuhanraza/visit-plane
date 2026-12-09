@@ -11,7 +11,7 @@ coverEmoji: "🇦🇺"
 
 Australia is a top long-haul destination for Pakistani travellers — Sydney's Opera House and Harbour Bridge, Melbourne's laneways and coffee culture, the Great Barrier Reef, and a huge, welcoming Pakistani diaspora that draws family visits year-round. To visit, Pakistani passport holders need a **Visitor visa (subclass 600)**, applied for **online** through the Australian government's **ImmiAccount** system — there is no visa-on-arrival.
 
-This guide explains the 2026 process for Pakistani citizens — the fee, the documents, the all-important Genuine Temporary Entrant test, processing times, and approval tips. On VisitPlane, we verify every route against official sources.
+This guide explains the 2026 process for Pakistani citizens — the fee, the documents, the all-important Genuine Temporary Entrant test, processing times, and approval tips. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Pakistanis need a **subclass 600 Visitor visa** for Australia. Apply **online via ImmiAccount**; the application charge is around **AUD 200** (Tourist stream, offshore), biometrics are usually required, and processing typically runs **about 20–33 days**.
 

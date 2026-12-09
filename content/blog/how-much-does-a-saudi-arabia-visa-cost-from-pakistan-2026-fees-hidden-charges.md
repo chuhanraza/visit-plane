@@ -21,7 +21,7 @@ This 2026 guide breaks down exactly what you'll pay: the headline fee, the hidde
 
 > **Key takeaway:** The Saudi tourist e-visa (where you're eligible) is around **SAR 535**, which already bundles compulsory insurance. But the **all-in cost from Pakistan** is higher once you add service charges, photos, document costs, and currency/card fees. Always confirm the current fee on the official portal before budgeting — and use the [VisitPlane Visa Wizard](/wizard) to check which visa type applies to you.
 
-On VisitPlane we verify every route against official government sources, but fees and eligibility are reviewed periodically. Treat the figures here as a well-researched starting point and confirm the live amount before you pay.
+Fees and eligibility change, so always confirm the current requirement on the official government portal. Treat the figures here as a well-researched starting point and confirm the live amount before you pay.
 
 ## Which Saudi Visa Do You Actually Need?
 

@@ -11,7 +11,7 @@ coverEmoji: "🇸🇬"
 
 Singapore is a top short-haul destination for Pakistani travellers — the futuristic Marina Bay Sands and Gardens by the Bay, Sentosa's beaches and theme parks, world-class shopping, and an exceptionally clean, safe, halal-friendly city. To visit, Pakistani passport holders need a **Singapore visa**, which is applied for through an **authorised visa agent or a local sponsor** rather than an individual online portal.
 
-This guide explains the 2026 process for Pakistani citizens — how to apply, the fee, documents, processing, and approval tips. On VisitPlane, we verify every route against official sources.
+This guide explains the 2026 process for Pakistani citizens — how to apply, the fee, documents, processing, and approval tips. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Pakistanis need a **Singapore visa**. Applications are submitted through an **authorised visa agent (a Singapore-authorised strategic partner)** or a local sponsor; the government visa fee is around **SGD 30**, and processing usually takes a few working days.
 

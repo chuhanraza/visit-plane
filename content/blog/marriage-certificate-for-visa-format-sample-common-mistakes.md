@@ -11,7 +11,7 @@ coverEmoji: "💍"
 
 A strong marriage certificate is one of those small things that quietly decides a visa application. A marriage certificate proves a spousal relationship, often needed for family visas or when a spouse sponsors or accompanies you. Get it right and it strengthens your whole file; get it wrong and it can trigger questions, delays, or a refusal. This 2026 guide shows you exactly what a good one contains, the format, and the mistakes to avoid.
 
-On VisitPlane, we verify every route against official sources, and our [document checklist](/checklist) puts your marriage certificate in the context of the full file.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [document checklist](/checklist) puts your marriage certificate in the context of the full file.
 
 > **Key takeaway:** A good marriage certificate is accurate, current, and **consistent with the rest of your application**. Include an official certificate, with a certified translation where required, matching the names on your passports. Keep it clear and genuine, and it does its job without drawing questions.
 

@@ -11,7 +11,7 @@ coverEmoji: "🟢"
 
 People often confuse permanent residence with a temporary work visa. They're very different things with different rights and timelines. Getting the distinction right matters, because choosing the wrong category — or confusing the two — is a common, avoidable cause of delay and refusal.
 
-On VisitPlane, we verify every route against official sources, and our [Visa Wizard](/wizard) confirms exactly which type applies to your nationality and trip.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [Visa Wizard](/wizard) confirms exactly which type applies to your nationality and trip.
 
 > **Key takeaway:** The key difference is **permanence and freedom**: a green card is long-term and flexible; a work visa is time-limited and conditional on your job and sponsor. If your goal is to settle, aim for permanent residence; if it's to work abroad for a defined period, a work visa fits. Many people move from one to the other over time.
 

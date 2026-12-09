@@ -11,7 +11,7 @@ coverEmoji: "🌏"
 
 Sri Lankan travellers are superbly placed to explore Asia's best-value destinations and beyond. This 2026 guide rounds up ten places where a modest budget goes a long way, from beaches and temples to vibrant cities.
 
-On VisitPlane, we verify every route against official sources. Visa rules differ by nationality and change often, so treat this list as inspiration and **confirm your exact requirement** for each country with our [Visa Wizard](/wizard) before you book.
+Visa rules change often, so always confirm the current requirement on the official government portal. Visa rules differ by nationality and change often, so treat this list as inspiration and **confirm your exact requirement** for each country with our [Visa Wizard](/wizard) before you book.
 
 > **Key takeaway:** These ten destinations offer the most travel for your money from Sri Lanka, mostly across affordable, accessible Asia. Always verify the current visa rule for your Sri Lankan passport before booking — our [Visa Wizard](/wizard) does it in seconds.
 

@@ -11,7 +11,7 @@ coverEmoji: "✉️"
 
 When you're visiting family or friends abroad, an **invitation letter** from your host is one of the most important supporting documents. It tells the visa officer who you're visiting, why, where you'll stay, and who's responsible for what — answering several of their key questions in one document. A vague or thin invitation weakens an otherwise strong file; a complete, well-evidenced one strengthens it.
 
-This guide explains how to write an invitation letter that works in 2026, what to include, who should write it, and the mistakes that cause problems. On VisitPlane, we verify every route against official sources.
+This guide explains how to write an invitation letter that works in 2026, what to include, who should write it, and the mistakes that cause problems. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** A strong invitation letter clearly states the **host's identity and status, the relationship, the visit dates and purpose, the accommodation, and who covers costs** — backed by the host's supporting documents. Detail and evidence beat warmth and length.
 

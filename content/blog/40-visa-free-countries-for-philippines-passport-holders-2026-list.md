@@ -11,7 +11,7 @@ coverEmoji: "🗺️"
 
 One of the most common questions Filipino travellers ask is: *where can I go without the hassle of a full embassy visa application?* This 2026 guide explains how **visa-free** access works for a Philippine passport, where it broadly applies, and — crucially — how to confirm the **current, authoritative list** for your exact situation, since these lists change frequently.
 
-On VisitPlane, we verify every route against official sources. Because visa-free access changes as governments update their policies, treat the guidance below as a **starting point**, and always confirm each destination with our [Visa Wizard](/wizard) before booking.
+Visa rules change often, so always confirm the current requirement on the official government portal. Because visa-free access changes as governments update their policies, treat the guidance below as a **starting point**, and always confirm each destination with our [Visa Wizard](/wizard) before booking.
 
 > **Key takeaway:** A Philippine passport offers visa-free or easy access to a meaningful number of destinations, but the exact list changes often. Use this guide to understand the categories, then confirm the **current rule for each country** with our [Visa Wizard](/wizard) before you travel.
 

@@ -11,7 +11,7 @@ coverEmoji: "🗺️"
 
 A strong day-by-day travel plan is one of those small things that quietly decides a visa application. A day-by-day travel plan sets out where you'll be each day — it demonstrates a genuine, well-thought-out trip. Get it right and it strengthens your whole file; get it wrong and it can trigger questions, delays, or a refusal. This 2026 guide shows you exactly what a good one contains, the format, and the mistakes to avoid.
 
-On VisitPlane, we verify every route against official sources, and our [document checklist](/checklist) puts your day-by-day travel plan in the context of the full file.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [document checklist](/checklist) puts your day-by-day travel plan in the context of the full file.
 
 > **Key takeaway:** A good day-by-day travel plan is accurate, current, and **consistent with the rest of your application**. Include a realistic daily outline of cities, activities, and accommodation that aligns with your bookings and the length of your stay. Keep it clear and genuine, and it does its job without drawing questions.
 

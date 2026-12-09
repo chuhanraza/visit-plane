@@ -11,7 +11,7 @@ coverEmoji: "🇱🇰"
 
 Planning a trip to Sri Lanka? This 2026 guide brings together the essentials — the visa, a realistic budget, the best time to visit, the top sights, and a sample itinerary — so you can plan with confidence rather than piecing it together from a dozen tabs.
 
-On VisitPlane, we verify every route against official sources, and our [Visa Wizard](/wizard) confirms exactly what you need to enter Sri Lanka.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [Visa Wizard](/wizard) confirms exactly what you need to enter Sri Lanka.
 
 > **Key takeaway:** Visit Sri Lanka ideally in the dry seasons (regional). Sort your visa first, build your days around a few standout sights, and pace the trip sensibly — the sample itinerary below is a ready-made starting point.
 

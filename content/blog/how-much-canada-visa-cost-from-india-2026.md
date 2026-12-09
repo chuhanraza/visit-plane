@@ -11,7 +11,7 @@ coverEmoji: "🇨🇦"
 
 Canada is a top destination for Indian travellers — visiting family, tourism across its national parks and cities, and business. But the true cost of a Canada visitor visa (a Temporary Resident Visa, or TRV) is more than the headline government fee, once you add biometrics, the VFS service charge, and supporting costs.
 
-This guide breaks down exactly what an Indian applicant pays for a Canada visitor visa in 2026 so you can budget accurately. On VisitPlane, we verify every route against official sources.
+This guide breaks down exactly what an Indian applicant pays for a Canada visitor visa in 2026 so you can budget accurately. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** A Canada **visitor visa (TRV)** costs **CAD 100**, plus the **CAD 85 biometrics fee** — about **CAD 185 (~₹11,500)** in government charges. Add VFS service and supporting costs and most Indian applicants spend **₹13,000–₹16,000** all-in before flights and hotels.
 

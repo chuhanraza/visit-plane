@@ -11,7 +11,7 @@ coverEmoji: "🇶🇦"
 
 Doha pairs futuristic skylines and world-class museums with traditional souqs and desert adventures, making Qatar's capital a striking short-break or stopover destination. This 2026 guide covers what to see, when to go, what it costs, how to get around, and the visa basics — everything you need to plan a smooth first trip.
 
-On VisitPlane, we verify every route against official sources, and our [Visa Wizard](/wizard) confirms exactly what you need to enter Qatar.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [Visa Wizard](/wizard) confirms exactly what you need to enter Qatar.
 
 > **Key takeaway:** Visit Doha ideally in winter (November–March), when the weather is comfortable for sightseeing. See the headline sights, eat well for less, use public transport, and sort your visa before booking — and you'll have a brilliant, well-paced trip.
 

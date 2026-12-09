@@ -11,7 +11,7 @@ coverEmoji: "🇨🇳"
 
 China — from the Great Wall and the Forbidden City to Shanghai's skyline and the karst landscapes of Guilin — is reopening to Indian travellers, and there has never been a more affordable time to go. **Reduced visa fees remain in effect through 31 December 2026**, making the Chinese **L (tourist) visa** notably cheaper than in previous years.
 
-Indian passport holders do, however, need a **visa in advance** — China does not offer visa on arrival or visa-free entry to Indian tourists. This guide explains the full 2026 process: who applies where, the documents and biometrics required, the current fees, and realistic processing times. On VisitPlane, we verify every route against official sources.
+Indian passport holders do, however, need a **visa in advance** — China does not offer visa on arrival or visa-free entry to Indian tourists. This guide explains the full 2026 process: who applies where, the documents and biometrics required, the current fees, and realistic processing times. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Indians need a pre-approved Chinese visa. Apply through a **Chinese Visa Application Service Centre (CVASC)** — reduced fees apply through 31 December 2026, after which prices may rise.
 

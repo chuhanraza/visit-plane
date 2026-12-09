@@ -17,7 +17,7 @@ For a France student visa (VLS-TS) in 2026, plan for about EUR 615 per month —
 
 Money is the part of a France student-visa application that trips up the most applicants — not because the rules are unknowable, but because they're specific. France assesses your money for the **VLS-TS** long-stay student visa through Campus France and the consulate. The benchmark is modest by international standards but you must show a stable monthly means of support. This 2026 guide explains exactly how much you need, what counts as acceptable evidence, and the mistakes that turn a strong file into a refusal.
 
-On VisitPlane, we verify every route against official sources, and our [document checklist](/checklist) helps you assemble a clean financial file.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [document checklist](/checklist) helps you assemble a clean financial file.
 
 > **Key takeaway:** For the VLS-TS long-stay student visa, plan around **about €7,380 per year** in living costs (€615 per month) on top of tuition, hold the money in an acceptable form, and be ready to prove it's genuinely yours. Precise, well-documented funds are what convert a hopeful application into an approval.
 

@@ -11,7 +11,7 @@ coverEmoji: "🇦🇿"
 
 Azerbaijan has surged in popularity with Indian travellers — Baku's striking modern skyline beside a UNESCO old town, the Caspian seafront, and easy day trips to the mountains and mud volcanoes. It's affordable, visually spectacular, and just a short flight away. Entry is simple: Indian passport holders apply for the **ASAN e-visa** online and receive it by email, with **no embassy visit** needed.
 
-This guide explains the 2026 process for Indian citizens — the fee, documents, processing speed (with a same-day urgent option), validity, and approval tips. On VisitPlane, we verify every route against official sources.
+This guide explains the 2026 process for Indian citizens — the fee, documents, processing speed (with a same-day urgent option), validity, and approval tips. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Indians need an Azerbaijan **ASAN e-visa** (no visa-on-arrival). Apply at the **official portal (evisa.gov.az)**; standard processing is **3 working days**, with an **urgent** option in hours for an extra fee.
 

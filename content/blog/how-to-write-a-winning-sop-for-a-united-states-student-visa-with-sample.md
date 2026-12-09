@@ -11,7 +11,7 @@ coverEmoji: "🇺🇸"
 
 Your Statement of Purpose (SOP) is where a United States student-visa application stops being a stack of documents and becomes a person with a plan. For the US, the Statement of Purpose is central to **admission**, and its themes — genuine academic intent, clear funding, and a plan to return home — are exactly what the **F-1 visa interview** tests. A coherent SOP and a consistent interview reinforce each other. This 2026 guide shows you exactly what to include, the structure that works, the mistakes that cause refusals, and a full sample you can adapt.
 
-On VisitPlane, we verify every route against official sources, and our [document checklist](/checklist) helps you assemble the rest of your file.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [document checklist](/checklist) helps you assemble the rest of your file.
 
 > **Key takeaway:** A winning SOP is **specific, honest, and consistent** with your documents. Focus on your academic and career goals, why this programme and university, how it builds on your background, your funding, and a credible plan that shows intent to return to your home country. Write like someone who made a deliberate choice — because you did.
 

@@ -11,7 +11,7 @@ coverEmoji: "✈️"
 
 A strong flight reservation is one of those small things that quietly decides a visa application. A flight reservation (a held booking, not always a paid ticket) shows your intended travel dates. Don't buy non-refundable tickets before approval. Get it right and it strengthens your whole file; get it wrong and it can trigger questions, delays, or a refusal. This 2026 guide shows you exactly what a good one contains, the format, and the mistakes to avoid.
 
-On VisitPlane, we verify every route against official sources, and our [document checklist](/checklist) puts your flight reservation in the context of the full file.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [document checklist](/checklist) puts your flight reservation in the context of the full file.
 
 > **Key takeaway:** A good flight reservation is accurate, current, and **consistent with the rest of your application**. Include a reservation showing your name, route, and dates that match your visa application and accommodation. Keep it clear and genuine, and it does its job without drawing questions.
 

@@ -11,7 +11,7 @@ coverEmoji: "🎓"
 
 For student visa applicants, the **statement of purpose (SOP)** — sometimes called a study plan or genuine-student statement — is where you make your case in your own words. It explains why you chose this course, this institution, and this country, how you'll fund it, and what you'll do afterward. A focused, honest SOP reassures the visa officer you're a genuine student; a vague or templated one is a leading reason study applications stall.
 
-This guide explains how to write a student-visa SOP that wins in 2026, what officers look for, how to structure it, and the mistakes to avoid. On VisitPlane, we verify every route against official sources.
+This guide explains how to write a student-visa SOP that wins in 2026, what officers look for, how to structure it, and the mistakes to avoid. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** A winning SOP answers four questions clearly and credibly: **why this course, why this institution and country, how you'll fund it, and how it fits your career plans** — ideally back home. Specificity and honesty beat polished generic prose.
 

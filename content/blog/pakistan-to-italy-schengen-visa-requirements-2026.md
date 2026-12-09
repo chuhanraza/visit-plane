@@ -11,7 +11,7 @@ coverEmoji: "🇮🇹"
 
 Italy — Rome's ancient ruins, Venice's canals, Florence's art, and the Amalfi Coast — is one of the most popular Schengen destinations for Pakistani travellers. An Italy **short-stay Schengen visa (Type C)** lets you travel across the whole Schengen Area for up to **90 days within any 180-day period**, for tourism, family visits, or business.
 
-This guide explains exactly how Pakistani citizens apply for an Italy Schengen visa in 2026 — when to apply through Italy, the documents you need, the fee, the VFS Global process, processing times, and how to maximise approval. On VisitPlane, we verify every route against official consular sources.
+This guide explains exactly how Pakistani citizens apply for an Italy Schengen visa in 2026 — when to apply through Italy, the documents you need, the fee, the VFS Global process, processing times, and how to maximise approval. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Apply through **Italy** only if Italy is your **main destination** (most nights) or your **first point of entry**. Applications at the wrong consulate are a common rejection reason.
 

@@ -11,7 +11,7 @@ coverEmoji: "🛠️"
 
 People use these terms interchangeably, but in many systems they're distinct documents serving different functions. Getting the distinction right matters, because choosing the wrong category — or confusing the two — is a common, avoidable cause of delay and refusal.
 
-On VisitPlane, we verify every route against official sources, and our [Visa Wizard](/wizard) confirms exactly which type applies to your nationality and trip.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [Visa Wizard](/wizard) confirms exactly which type applies to your nationality and trip.
 
 > **Key takeaway:** The key difference is **entry versus authorisation to work**: the visa gets you in; the permit lets you work — and some systems require both. Check your destination's exact terminology; in many countries you need both, obtained in a set sequence, before you can start a job.
 

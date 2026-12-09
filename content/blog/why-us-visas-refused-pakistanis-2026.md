@@ -11,7 +11,7 @@ coverEmoji: "🇺🇸"
 
 A US visa refusal is one of the most misunderstood outcomes Pakistani travellers face. The refusal letter is brief, the non-refundable fee is gone, and it's easy to assume the worst. The reality: the overwhelming majority of US B1/B2 (visitor) refusals for Pakistani applicants rest on a single legal provision — and understanding it is the key to a successful reapplication.
 
-This guide explains why US visas get refused for Pakistanis in 2026, what **Section 214(b)** really means, the patterns that trigger refusals, and exactly how to avoid them. On VisitPlane, we verify every route against official sources.
+This guide explains why US visas get refused for Pakistanis in 2026, what **Section 214(b)** really means, the patterns that trigger refusals, and exactly how to avoid them. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Most US visitor-visa refusals for Pakistanis cite **Section 214(b)** — the applicant didn't convince the officer of strong ties to Pakistan and an intention to return. It's not a ban; you can reapply once your circumstances or presentation improve.
 

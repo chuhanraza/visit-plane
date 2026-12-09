@@ -11,7 +11,7 @@ coverEmoji: "🇹🇭"
 
 Thailand is a bucket-list destination for Nigerian travellers — Bangkok's temples and street food, the beaches of Phuket and Krabi, the islands of the south, and the cultural north around Chiang Mai. To visit, Nigerian passport holders need a **tourist visa**, which Thailand now offers as an **e-Visa** through its official online portal, with the embassy route as an alternative.
 
-This guide explains the 2026 process for Nigerian citizens — the application, the fee, documents, processing, and approval tips. On VisitPlane, we verify every route against official sources.
+This guide explains the 2026 process for Nigerian citizens — the application, the fee, documents, processing, and approval tips. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Nigerians need a **Thailand tourist visa** (there's no visa-on-arrival for Nigerian passport holders). Apply through the **official Thai e-Visa portal** (thaievisa.go.th) or the Royal Thai Embassy; processing typically takes about **5–10 working days**, for a stay of up to **60 days**.
 

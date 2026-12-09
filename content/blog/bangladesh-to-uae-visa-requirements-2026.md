@@ -17,7 +17,7 @@ Bangladeshi passport holders need a UAE visit (tourist) visa — there is no vis
 
 Dubai and the wider UAE — the Burj Khalifa, desert safaris, gold souks, and family attractions — are among the most popular destinations for Bangladeshi travellers, for tourism, shopping, and visiting relatives who live and work there. Bangladeshi passport holders need a **UAE visit (tourist) visa**, but the process is entirely **online** — no embassy visit — usually arranged through an **airline, hotel, or authorised agent** that sponsors the application.
 
-This guide explains the 2026 process for Bangladeshi citizens — the 30 vs 60-day options, documents, fees, processing, and entry tips. On VisitPlane, we verify every route against official sources.
+This guide explains the 2026 process for Bangladeshi citizens — the 30 vs 60-day options, documents, fees, processing, and entry tips. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Bangladeshi citizens need a **UAE visit visa** (no visa on arrival). It's applied for **online** via an airline (Emirates, flydubai, Air Arabia), a hotel, or an authorised agent, in **30-day** or **60-day** options.
 

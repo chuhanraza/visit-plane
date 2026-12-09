@@ -11,7 +11,7 @@ coverEmoji: "🛬"
 
 One of the most common questions Indian travellers ask is where they can go without a full embassy visa. This 2026 guide explains how visa-on-arrival access works for a India passport, where it broadly applies, and how to confirm the current list.
 
-On VisitPlane, we verify every route against official sources. Visa rules differ by nationality and change often, so treat this list as inspiration and **confirm your exact requirement** for each country with our [Visa Wizard](/wizard) before you book.
+Visa rules change often, so always confirm the current requirement on the official government portal. Visa rules differ by nationality and change often, so treat this list as inspiration and **confirm your exact requirement** for each country with our [Visa Wizard](/wizard) before you book.
 
 > **Key takeaway:** A India passport offers visa-on-arrival or easy access to a number of destinations, but the list changes often — use this guide to understand the categories, then verify each route. Whatever you choose, confirm the current visa rule for your passport before booking — our [Visa Wizard](/wizard) does it in seconds.
 

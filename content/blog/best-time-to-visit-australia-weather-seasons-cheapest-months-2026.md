@@ -11,7 +11,7 @@ coverEmoji: "🇦🇺"
 
 There's no single "best" time to visit Australia — it depends on whether you're chasing good weather, low prices, or thin crowds. This 2026 guide lays out the seasons clearly so you can choose the trip that fits you, with a quick word on visas and what to pack.
 
-On VisitPlane, we verify every route against official sources, and our [Visa Wizard](/wizard) confirms exactly what you need to enter Australia.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [Visa Wizard](/wizard) confirms exactly what you need to enter Australia.
 
 > **Key takeaway:** The best time to visit Australia is generally spring (September–November) and autumn (March–May), with the north best in the dry season (May–October). For the lowest prices, target the shoulder seasons, when domestic fares and accommodation ease. Match the season to your priorities — weather, budget, or crowds — and book early for the peak.
 

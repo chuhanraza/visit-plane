@@ -11,7 +11,7 @@ coverEmoji: "🇬🇧"
 
 Studying in United Kingdom is a major goal for many Filipino students, and the Student visa is the gateway. This 2026 guide walks you through the whole process step by step — eligibility, the funds you must show, the documents, the application, your work rights, and how to avoid the mistakes that cause refusals.
 
-On VisitPlane, we verify every route against official sources, and our [document checklist](/checklist) and [interview prep tool](/interview-prep) help you build a strong file.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [document checklist](/checklist) and [interview prep tool](/interview-prep) help you build a strong file.
 
 > **Key takeaway:** For the United Kingdom Student visa, Filipino students need an offer from a recognised institution, your first-year tuition plus maintenance of **£1,483/month (London) or £1,136/month (outside London) for up to 9 months**, held in your account for 28 consecutive days, and a clean, consistent application. Prepare early, show genuine funds, and keep your study plan credible.
 

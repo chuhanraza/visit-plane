@@ -11,7 +11,7 @@ coverEmoji: "🇮🇹"
 
 Italy is a bucket-list favourite for Indian travellers — the Colosseum and Vatican in Rome, the canals of Venice, Florence's Renaissance art, the Amalfi Coast, and food that needs no introduction. It's one of the most-applied-for Schengen destinations from India. To visit, Indian passport holders need a **Schengen short-stay visa (Type C)** issued by Italy for tourism, family visits, or business.
 
-This guide explains the 2026 process for Indian citizens — the new fee, the documents, where you apply, how long it really takes (Italy can be slow in summer), and how to maximise approval. On VisitPlane, we verify every route against official sources.
+This guide explains the 2026 process for Indian citizens — the new fee, the documents, where you apply, how long it really takes (Italy can be slow in summer), and how to maximise approval. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Indians need a **Schengen visa** for Italy. Apply via Italy's official partner (**VFS Global**) up to **6 months** ahead; the fee rose to **€90** on 11 June 2026, and while the legal standard is **15 days**, Italian consulates can take **4–6 weeks in summer** — so apply early.
 

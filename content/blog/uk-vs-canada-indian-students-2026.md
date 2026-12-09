@@ -11,7 +11,7 @@ coverEmoji: "🇬🇧"
 
 For Indian students, the UK and Canada are two of the most popular study-abroad destinations — and choosing between them is one of the biggest decisions of the journey. Both offer world-class universities, English-language instruction, and post-study work, but they differ sharply on course length, cost, work rights, and the path to permanent residence.
 
-This guide compares the UK and Canada head-to-head for Indian students in 2026, so you can match the choice to your goals and budget. On VisitPlane, we verify every route against official sources.
+This guide compares the UK and Canada head-to-head for Indian students in 2026, so you can match the choice to your goals and budget. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Choose the **UK** for **shorter, faster degrees** (one-year master's) and a quicker, cheaper route to a foreign qualification. Choose **Canada** for a **clearer long-term path to permanent residence** and lower tuition over a longer study period. Both are excellent — the right answer depends on whether your priority is speed or settlement.
 

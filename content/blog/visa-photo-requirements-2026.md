@@ -11,7 +11,7 @@ coverEmoji: "📸"
 
 It sounds trivial, but a **non-compliant photo** is one of the most common — and most avoidable — reasons visa applications and e-visas get delayed or rejected. Each country has precise rules on size, background, expression, and recency, and automated systems increasingly reject photos that don't meet them. Getting your photo right the first time removes a silent, frustrating cause of refusal.
 
-This guide explains visa photo requirements in 2026, the common specifications, the rules that trip people up, and how to avoid rejection. On VisitPlane, we verify every route against official sources.
+This guide explains visa photo requirements in 2026, the common specifications, the rules that trip people up, and how to avoid rejection. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Most visa photos must be **recent (within 6 months), in colour, on a plain light background, with a neutral expression and full face visible**. Sizes vary by country (commonly 35×45 mm, or 2×2 inches for the US), so always check your destination's exact spec.
 

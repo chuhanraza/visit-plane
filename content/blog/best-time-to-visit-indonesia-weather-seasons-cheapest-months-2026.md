@@ -11,7 +11,7 @@ coverEmoji: "🇮🇩"
 
 There's no single "best" time to visit Indonesia — it depends on whether you're chasing good weather, low prices, or thin crowds. This 2026 guide lays out the seasons clearly so you can choose the trip that fits you, with a quick word on visas and what to pack.
 
-On VisitPlane, we verify every route against official sources, and our [Visa Wizard](/wizard) confirms exactly what you need to enter Indonesia.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [Visa Wizard](/wizard) confirms exactly what you need to enter Indonesia.
 
 > **Key takeaway:** The best time to visit Indonesia is generally the dry season, roughly April to October. For the lowest prices, target the green (wet) shoulder months, when flights and villas are cheapest. Match the season to your priorities — weather, budget, or crowds — and book early for the peak.
 

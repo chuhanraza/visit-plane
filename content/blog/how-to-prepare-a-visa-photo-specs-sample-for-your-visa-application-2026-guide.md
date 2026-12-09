@@ -11,7 +11,7 @@ coverEmoji: "📷"
 
 A strong visa photo is one of those small things that quietly decides a visa application. A compliant visa photo meets exact specifications for size, background, and expression — a frequent, easily avoided cause of rejection. Get it right and it strengthens your whole file; get it wrong and it can trigger questions, delays, or a refusal. This 2026 guide shows you exactly what a good one contains, the format, and the mistakes to avoid.
 
-On VisitPlane, we verify every route against official sources, and our [document checklist](/checklist) puts your visa photo in the context of the full file.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [document checklist](/checklist) puts your visa photo in the context of the full file.
 
 > **Key takeaway:** A good visa photo is accurate, current, and **consistent with the rest of your application**. Include a recent photo to the destination's exact size and background rules, with a neutral expression and no obstructions. Keep it clear and genuine, and it does its job without drawing questions.
 

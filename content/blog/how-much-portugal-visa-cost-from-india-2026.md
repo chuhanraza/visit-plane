@@ -11,7 +11,7 @@ coverEmoji: "🇵🇹"
 
 Portugal has become a favourite European destination for Indian travellers — Lisbon's hills and trams, Porto's riverside and port wine, the beaches of the Algarve, and a relaxed, affordable feel compared with much of Western Europe. To visit, Indian passport holders need a **Schengen short-stay visa (Type C)**, and the cost is the standard Schengen fee plus the usual service charges.
 
-This guide breaks down exactly what an Indian applicant pays for a Portugal Schengen visa in 2026 so you can budget accurately. On VisitPlane, we verify every route against official sources.
+This guide breaks down exactly what an Indian applicant pays for a Portugal Schengen visa in 2026 so you can budget accurately. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** A Portugal **Schengen visa** costs **€90** (about **₹8,500**) in 2026. Add the VFS service charge, insurance, and biometrics, and most Indian applicants spend **₹11,000–₹13,000** all-in before flights and hotels.
 

@@ -11,7 +11,7 @@ coverEmoji: "🛂"
 
 Many countries welcome Indian travellers as independent tourists — through visa-free entry, visa-on-arrival, or a straightforward e-visa. Here are twelve such destinations.
 
-On VisitPlane, we verify every route against official sources. Visa rules differ by nationality and change often, so treat this list as inspiration and **confirm your exact requirement** for each country with our [Visa Wizard](/wizard) before you book.
+Visa rules change often, so always confirm the current requirement on the official government portal. Visa rules differ by nationality and change often, so treat this list as inspiration and **confirm your exact requirement** for each country with our [Visa Wizard](/wizard) before you book.
 
 > **Key takeaway:** These twelve destinations can typically be visited as an independent tourist, without a local sponsor. Whatever you choose, confirm the current visa rule for your passport before booking — our [Visa Wizard](/wizard) does it in seconds.
 

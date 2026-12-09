@@ -11,7 +11,7 @@ coverEmoji: "🇦🇺"
 
 Australia is one of the top study-abroad destinations for Indian students — globally ranked universities, strong post-study work rights, and a large, welcoming Indian community. To study a full-time course, Indian nationals need the **Student visa (subclass 500)**, applied for online through ImmiAccount.
 
-This guide explains the 2026 process for Indian applicants — eligibility, the all-important financial requirement, health cover, fees, processing, and work rights. On VisitPlane, we verify every route against official sources.
+This guide explains the 2026 process for Indian applicants — eligibility, the all-important financial requirement, health cover, fees, processing, and work rights. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Indian students need a **subclass 500 Student visa**. You must hold a **CoE** from a registered provider, show **funds for tuition + living costs (AUD 29,710/year)**, hold **OSHC** health cover, and pay a visa charge of around **AUD 2,000**.
 

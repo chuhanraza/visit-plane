@@ -11,7 +11,7 @@ coverEmoji: "🇨🇦"
 
 Your Statement of Purpose (SOP) is where a Canada student-visa application stops being a stack of documents and becomes a person with a plan. For Canada, the SOP — often called a **Letter of Explanation** — is one of the most weighted documents in a study-permit application. A clear, honest SOP can offset a borderline profile; a vague one can sink a strong one. This 2026 guide shows you exactly what to include, the structure that works, the mistakes that cause refusals, and a full sample you can adapt.
 
-On VisitPlane, we verify every route against official sources, and our [document checklist](/checklist) helps you assemble the rest of your file.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [document checklist](/checklist) helps you assemble the rest of your file.
 
 > **Key takeaway:** A winning SOP is **specific, honest, and consistent** with your documents. Focus on why this programme and institution, why Canada over other countries, how the course builds on your past study or work, your funding, and your plans after graduation that show genuine intent. Write like someone who made a deliberate choice — because you did.
 

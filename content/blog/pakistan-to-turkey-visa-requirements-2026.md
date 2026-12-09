@@ -11,7 +11,7 @@ coverEmoji: "🇹🇷"
 
 Turkey is a hugely popular destination for Pakistani travellers — Istanbul's mosques and bazaars straddling two continents, the fairy chimneys and balloons of Cappadocia, the turquoise coast at Antalya, and the white travertines of Pamukkale. But there's a crucial catch on the visa: **most Pakistani passport holders are NOT eligible for the Turkey e-visa** and must apply for a **sticker (embassy) visa** instead.
 
-This guide explains the 2026 process for Pakistani citizens — who qualifies for the e-visa, how the sticker visa works, fees, the mandatory polio certificate, processing times, and approval tips. On VisitPlane, we verify every route against official sources.
+This guide explains the 2026 process for Pakistani citizens — who qualifies for the e-visa, how the sticker visa works, fees, the mandatory polio certificate, processing times, and approval tips. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Pakistanis can only use the **Turkey e-visa** if they hold a **valid visa or residence permit from a Schengen country, the USA, the UK, or Ireland**. Without that, you must apply for a **sticker visa** through the official Turkish visa centre (Anatolia), which takes about **15–20 working days**.
 

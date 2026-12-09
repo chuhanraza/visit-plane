@@ -11,7 +11,7 @@ coverEmoji: "🇪🇸"
 
 Barcelona blends Gaudí's surreal architecture, Mediterranean beaches, vibrant markets, and a legendary food and football culture into one of Europe's most enjoyable city breaks. This 2026 guide covers what to see, when to go, what it costs, how to get around, and the visa basics — everything you need to plan a smooth first trip.
 
-On VisitPlane, we verify every route against official sources, and our [Visa Wizard](/wizard) confirms exactly what you need to enter Spain.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [Visa Wizard](/wizard) confirms exactly what you need to enter Spain.
 
 > **Key takeaway:** Visit Barcelona ideally in late spring (May–June) and early autumn (September), warm but not crowded. See the headline sights, eat well for less, use public transport, and sort your visa before booking — and you'll have a brilliant, well-paced trip.
 

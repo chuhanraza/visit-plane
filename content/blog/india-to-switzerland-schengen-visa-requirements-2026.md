@@ -11,7 +11,7 @@ coverEmoji: "🇨🇭"
 
 Switzerland is a dream destination for Indian travellers — snow-capped Alps, the Jungfrau and Matterhorn, glittering lakes at Lucerne and Geneva, scenic trains like the Glacier Express, and storybook villages such as Interlaken and Zermatt. Made famous by countless Bollywood films, it remains a top European honeymoon and family pick. To visit, Indian passport holders need a **Schengen short-stay visa (Type C)** — Switzerland is in the Schengen area even though it isn't in the EU.
 
-This guide explains the 2026 process for Indian citizens — the new fee, the documents, where you apply, how long it takes, and how to maximise approval. On VisitPlane, we verify every route against official sources.
+This guide explains the 2026 process for Indian citizens — the new fee, the documents, where you apply, how long it takes, and how to maximise approval. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Indians need a **Schengen visa** for Switzerland. Apply through the official partner (**VFS Global**) up to **6 months** ahead; the fee rose to **€90** on 11 June 2026, and a decision usually takes **about 15 days**.
 

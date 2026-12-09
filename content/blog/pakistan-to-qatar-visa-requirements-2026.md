@@ -11,7 +11,7 @@ coverEmoji: "🇶🇦"
 
 Qatar — Doha's futuristic skyline, the Museum of Islamic Art, desert safaris, and a major airline hub — is highly accessible for Pakistani travellers thanks to the country's **Hayya** digital visa platform. Pakistani passport holders apply **online** for the **Hayya entry visa (A1 tourist)** and receive it electronically — no embassy or consulate visit required.
 
-This guide explains the Hayya A1 process for Pakistani citizens in 2026: eligibility, the **Discover Qatar accommodation** requirement, documents, fees, validity, and tips for a smooth trip. On VisitPlane, we verify every route against official sources.
+This guide explains the Hayya A1 process for Pakistani citizens in 2026: eligibility, the **Discover Qatar accommodation** requirement, documents, fees, validity, and tips for a smooth trip. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Pakistani citizens apply for the **Hayya A1 tourist visa** online (~**QAR 100**). For Pakistani applicants, **booking accommodation through Discover Qatar is typically mandatory** as part of the Hayya A1 application.
 

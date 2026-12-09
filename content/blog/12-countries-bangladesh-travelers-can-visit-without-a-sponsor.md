@@ -11,7 +11,7 @@ coverEmoji: "🛂"
 
 Many countries welcome Bangladeshi travellers as independent tourists — through visa-free entry, visa-on-arrival, or a straightforward e-visa — without the local sponsor some Gulf routes require. This 2026 guide highlights twelve such destinations.
 
-On VisitPlane, we verify every route against official sources. Visa rules differ by nationality and change often, so treat this list as inspiration and **confirm your exact requirement** for each country with our [Visa Wizard](/wizard) before you book.
+Visa rules change often, so always confirm the current requirement on the official government portal. Visa rules differ by nationality and change often, so treat this list as inspiration and **confirm your exact requirement** for each country with our [Visa Wizard](/wizard) before you book.
 
 > **Key takeaway:** These twelve destinations can typically be visited as an independent tourist, without needing a local sponsor. Always verify the current visa rule for your Bangladeshi passport before booking — our [Visa Wizard](/wizard) does it in seconds.
 

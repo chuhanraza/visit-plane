@@ -11,7 +11,7 @@ coverEmoji: "🇻🇳"
 
 Vietnam is one of Asia's best-value and most beautiful destinations for Pakistani travellers — the limestone karsts of Ha Long Bay, the lantern-lit old town of Hoi An, bustling Hanoi and Ho Chi Minh City, terraced rice fields, and incredible street food. Best of all, the visa is simple: Pakistani passport holders apply for a **Vietnam e-Visa** entirely online and receive it by email.
 
-This guide explains the 2026 process for Pakistani citizens — the application, the fee, documents, processing, validity, and approval tips. On VisitPlane, we verify every route against official sources.
+This guide explains the 2026 process for Pakistani citizens — the application, the fee, documents, processing, validity, and approval tips. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Pakistanis can get a **Vietnam e-Visa** online at the official portal. It allows stays of **up to 90 days** (single or multiple entry), processing usually takes about **3 working days**, and there's **no embassy visit** required.
 

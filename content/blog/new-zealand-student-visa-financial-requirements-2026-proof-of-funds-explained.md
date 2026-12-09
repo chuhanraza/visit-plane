@@ -11,7 +11,7 @@ coverEmoji: "🇳🇿"
 
 Money is the part of a New Zealand student-visa application that trips up the most applicants — not because the rules are unknowable, but because they're specific. Immigration New Zealand (INZ) assesses your money for the student visa, and in 2026 scrutiny of the **source and genuineness** of funds is tighter than ever. This 2026 guide explains exactly how much you need, what counts as acceptable evidence, and the mistakes that turn a strong file into a refusal.
 
-On VisitPlane, we verify every route against official sources, and our [document checklist](/checklist) helps you assemble a clean financial file.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [document checklist](/checklist) helps you assemble a clean financial file.
 
 > **Key takeaway:** For the student visa, plan around **NZD 20,000 per year** in living costs (about NZD 1,667 per month) on top of tuition, hold the money in an acceptable form, and be ready to prove it's genuinely yours. Precise, well-documented funds are what convert a hopeful application into an approval.
 

@@ -11,7 +11,7 @@ coverEmoji: "🇨🇦"
 
 Studying in Canada is a major goal for many Nigerian students, and the study permit is the gateway. This 2026 guide walks you through the whole process step by step — eligibility, the funds you must show, the documents, the application, your work rights, and how to avoid the mistakes that cause refusals.
 
-On VisitPlane, we verify every route against official sources, and our [document checklist](/checklist) and [interview prep tool](/interview-prep) help you build a strong file.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [document checklist](/checklist) and [interview prep tool](/interview-prep) help you build a strong file.
 
 > **Key takeaway:** For the Canada study permit, Nigerian students need an offer from a recognised institution, living funds of **CAD 22,895 a year** (single applicant, outside Quebec, from September 2025) plus your first-year tuition — a **Guaranteed Investment Certificate (GIC)** is the cleanest proof, and a clean, consistent application. Prepare early, show genuine funds, and keep your study plan credible.
 

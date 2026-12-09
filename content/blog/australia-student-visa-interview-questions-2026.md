@@ -11,7 +11,7 @@ coverEmoji: "🇦🇺"
 
 Australia's student visa (subclass 500) is assessed against the **Genuine Student (GS)** requirement, and applicants — including many from India — can be interviewed to confirm it. The officer is testing whether you genuinely intend to study, whether your choices make sense, whether you can fund it, and whether your plans are credible. A specific, honest, well-prepared performance is what satisfies the GS test.
 
-This guide covers the common Australia student-visa interview questions in 2026, what's assessed, and how to answer. On VisitPlane, we verify every route against official sources, and our [interview prep tool](/interview-prep) lets you rehearse.
+This guide covers the common Australia student-visa interview questions in 2026, what's assessed, and how to answer. Visa rules change often, so always confirm the current requirement on the official government portal, and our [interview prep tool](/interview-prep) lets you rehearse.
 
 > **Key takeaway:** Australia's GS assessment tests whether you're a **genuine student** with credible choices, funding, and plans. Know your course and provider, keep funding answers consistent with your evidence, and explain your decisions clearly and honestly.
 

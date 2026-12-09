@@ -11,7 +11,7 @@ coverEmoji: "🏦"
 
 Of every document in a visa file, the **bank statement** is the one officers study most closely. It's where they test whether your trip is genuinely funded and whether your money is *real and stable* rather than arranged for the application. Get it right and you remove the single biggest reason visas are refused; get it wrong and even a strong file can fall apart.
 
-This guide explains what visa officers actually look for in a bank statement in 2026, how much to show, how to present it, and the mistakes to avoid. On VisitPlane, we verify every route against official sources.
+This guide explains what visa officers actually look for in a bank statement in 2026, how much to show, how to present it, and the mistakes to avoid. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Officers want a bank statement that shows a **stable, sufficient, well-explained balance held over 3–6 months** — not a large sum that appeared just before you applied. Sufficiency, stability, and a clear source matter more than a single big number.
 

@@ -11,7 +11,7 @@ coverEmoji: "🤝"
 
 Not every traveller funds their own trip — parents sponsor children, children sponsor elderly parents, spouses and relatives support each other. When someone else pays, the visa officer shifts their financial scrutiny to **the sponsor**, and you need to document that support properly through a **sponsorship letter or affidavit of support**. Done well, it turns "where's the money coming from?" into a clear, answered question; done poorly, it's a leading cause of refusal.
 
-This guide explains how visa sponsorship works in 2026, who can sponsor, what documents are required, and the mistakes to avoid. On VisitPlane, we verify every route against official sources.
+This guide explains how visa sponsorship works in 2026, who can sponsor, what documents are required, and the mistakes to avoid. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** A sponsor must show they **genuinely have the means and a credible relationship** to support you. Provide a signed sponsorship letter/affidavit plus the **sponsor's bank statements, income proof, and ID/status** — and make sure the money trail is clean and explained.
 

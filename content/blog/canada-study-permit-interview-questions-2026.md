@@ -11,7 +11,7 @@ coverEmoji: "🇨🇦"
 
 Most Canada study-permit decisions rest on documents and your statement of purpose, but applicants — including many from India — can face **an interview or close questioning** about their study plan. The officer is testing whether you're a **genuine student** with credible funding and a coherent reason to study in Canada, and whether you'll respect the terms of your permit. Clear, specific answers that match your file are what reassure them.
 
-This guide covers the common Canada study-permit interview questions in 2026, what's assessed, and how to answer. On VisitPlane, we verify every route against official sources, and our [interview prep tool](/interview-prep) lets you rehearse.
+This guide covers the common Canada study-permit interview questions in 2026, what's assessed, and how to answer. Visa rules change often, so always confirm the current requirement on the official government portal, and our [interview prep tool](/interview-prep) lets you rehearse.
 
 > **Key takeaway:** Canada assesses whether you're a **genuine student** — your study plan, funding, and ties. Know your course and institution, keep funding answers consistent with your proof of funds and GIC, and explain your choices clearly.
 

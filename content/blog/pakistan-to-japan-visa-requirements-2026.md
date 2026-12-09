@@ -11,7 +11,7 @@ coverEmoji: "🇯🇵"
 
 Japan is a bucket-list destination for Pakistani travellers — Tokyo's neon energy, Kyoto's temples and geisha districts, Mount Fuji, the bullet trains, cherry blossoms in spring, and a culture unlike anywhere else. To visit, Pakistani passport holders need a **tourist visa**, applied for **in person** through **VFS Global**, the authorised partner of the Embassy of Japan.
 
-This guide explains the 2026 process for Pakistani citizens — the fee, documents, processing, validity, and approval tips. On VisitPlane, we verify every route against official sources.
+This guide explains the 2026 process for Pakistani citizens — the fee, documents, processing, validity, and approval tips. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Pakistanis need a **Japan tourist visa** (no visa-on-arrival, and the e-visa system is not generally open to Pakistani passport holders). Apply through **VFS Global**; the government visa fee is low (with a VFS service charge of around **PKR 3,000**), processing takes about **6 working days**, and a single-entry visa allows a **30-day stay**.
 

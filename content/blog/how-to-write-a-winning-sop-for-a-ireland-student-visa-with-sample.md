@@ -11,7 +11,7 @@ coverEmoji: "🇮🇪"
 
 Your Statement of Purpose (SOP) is where a Ireland student-visa application stops being a stack of documents and becomes a person with a plan. For Ireland, the SOP underpins your student-visa application and **Stamp 2** permission. A clear, honest statement shows you're a genuine student with the funds and intent to study. This 2026 guide shows you exactly what to include, the structure that works, the mistakes that cause refusals, and a full sample you can adapt.
 
-On VisitPlane, we verify every route against official sources, and our [document checklist](/checklist) helps you assemble the rest of your file.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [document checklist](/checklist) helps you assemble the rest of your file.
 
 > **Key takeaway:** A winning SOP is **specific, honest, and consistent** with your documents. Focus on why this course and college, why Ireland, how it fits your background, your funding (at least €10,000 a year), and your plans after graduating. Write like someone who made a deliberate choice — because you did.
 

@@ -11,7 +11,7 @@ coverEmoji: "🎯"
 
 Knowing the likely questions is half the battle; the other half is **how you show up** — your preparation, your composure, your documents, and the way you carry yourself. Officers make quick judgements, and a calm, organised, honest applicant is reassuring in a way a nervous or evasive one is not. This guide covers practical visa-interview preparation, body language, what to bring, and the do's and don'ts that make the difference.
 
-On VisitPlane, we verify every route against official sources, and our [interview prep tool](/interview-prep) lets you rehearse the questions for your specific route.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [interview prep tool](/interview-prep) lets you rehearse the questions for your specific route.
 
 > **Key takeaway:** Preparation, consistency, and composure win interviews. Know your own application cold, dress neatly, bring organised documents, answer briefly and honestly, and stay calm — how you say it matters as much as what you say.
 

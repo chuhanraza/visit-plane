@@ -11,7 +11,7 @@ coverEmoji: "🇮🇩"
 
 Travelling from Philippines to Indonesia means securing the right visa before you go. This 2026 guide walks Filipino travellers through who needs a visa, what the Indonesia **visa-on-arrival / e-VOA** requires, what it costs, how long it takes, and how to apply — so you arrive at the application already prepared.
 
-On VisitPlane, we verify every route against official sources, and our [document checklist](/checklist) helps you assemble a clean file.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [document checklist](/checklist) helps you assemble a clean file.
 
 > **Key takeaway:** Filipino travellers need a Indonesia visa-on-arrival / e-VOA. Apply through the official channel, show genuine **funds** and strong **ties** to Philippines, keep every detail consistent, and apply early — clean, well-documented applications are what win approvals.
 

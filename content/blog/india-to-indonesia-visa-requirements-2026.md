@@ -11,7 +11,7 @@ coverEmoji: "🇮🇩"
 
 Indonesia — and Bali in particular — is a top beach-and-culture destination for Indian travellers, and entry is refreshingly simple. Indian passport holders are eligible for a **Visa on Arrival (VoA)** or the online **e-VOA**, granting a **30-day stay** that is **extendable once** for a further 30 days.
 
-There is one newer cost to plan for: Bali now charges a separate **tourist levy** on top of the visa fee. This guide explains the VoA vs e-VOA choice, the exact fees, the Bali levy, how to extend, and the documents you need. On VisitPlane, we verify every route against official sources.
+There is one newer cost to plan for: Bali now charges a separate **tourist levy** on top of the visa fee. This guide explains the VoA vs e-VOA choice, the exact fees, the Bali levy, how to extend, and the documents you need. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Indians can enter Indonesia on a **VoA / e-VOA (IDR 500,000, ~₹2,950)** for **30 days**, extendable once. For Bali, also budget the **tourist levy of IDR 150,000 (~₹750)** per person.
 

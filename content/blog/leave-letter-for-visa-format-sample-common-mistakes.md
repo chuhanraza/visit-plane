@@ -11,7 +11,7 @@ coverEmoji: "📝"
 
 A strong leave letter is one of those small things that quietly decides a visa application. A leave letter (or approved-leave confirmation) shows your employer has sanctioned your time off and expects you back — clear evidence of ties. Get it right and it strengthens your whole file; get it wrong and it can trigger questions, delays, or a refusal. This 2026 guide shows you exactly what a good one contains, the format, and the mistakes to avoid.
 
-On VisitPlane, we verify every route against official sources, and our [document checklist](/checklist) puts your leave letter in the context of the full file.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [document checklist](/checklist) puts your leave letter in the context of the full file.
 
 > **Key takeaway:** A good leave letter is accurate, current, and **consistent with the rest of your application**. Include the approved leave dates, your role, and a clear statement that you'll return to your position, on company letterhead. Keep it clear and genuine, and it does its job without drawing questions.
 

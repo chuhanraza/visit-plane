@@ -11,7 +11,7 @@ coverEmoji: "✨"
 
 Some bucket-list trips are more affordable than they look. For Nepali travellers, several dream destinations — from Bali's beaches to Turkey's wonders — are within reach on a sensible budget with smart planning. Here are ten that deliver the wow without the eye-watering price tag.
 
-On VisitPlane, we verify every route against official sources. Visa rules differ by nationality and change often, so treat this list as inspiration and **confirm your exact requirement** for each country with our [Visa Wizard](/wizard) before you book.
+Visa rules change often, so always confirm the current requirement on the official government portal. Visa rules differ by nationality and change often, so treat this list as inspiration and **confirm your exact requirement** for each country with our [Visa Wizard](/wizard) before you book.
 
 > **Key takeaway:** These ten dream destinations are genuinely affordable from Nepal with off-peak timing and smart booking. Always verify the current visa rule for your Nepali passport before booking — our [Visa Wizard](/wizard) does it in seconds.
 

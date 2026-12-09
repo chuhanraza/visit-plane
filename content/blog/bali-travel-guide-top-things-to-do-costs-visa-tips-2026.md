@@ -11,7 +11,7 @@ coverEmoji: "🇮🇩"
 
 Bali blends beaches, surf, lush rice terraces, and a deeply spiritual temple culture into one of the world’s favourite island destinations — and it remains remarkably good value. This 2026 guide covers what to see, when to go, what it costs, how to get around, and the visa basics — everything you need to plan a smooth first trip.
 
-On VisitPlane, we verify every route against official sources, and our [Visa Wizard](/wizard) confirms exactly what you need to enter Indonesia.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [Visa Wizard](/wizard) confirms exactly what you need to enter Indonesia.
 
 > **Key takeaway:** Visit Bali ideally in the dry season from April to October, with July–August the busiest. See the headline sights, eat well for less, use public transport, and sort your visa before booking — and you'll have a brilliant, well-paced trip.
 

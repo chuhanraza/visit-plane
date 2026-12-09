@@ -11,7 +11,7 @@ coverEmoji: "🇪🇺"
 
 Most Schengen visa decisions are made on documents, but applicants — including many from India — are sometimes asked **a few questions** at submission, or called for a short interview, especially where the consulate wants to confirm the trip is genuine. The questions probe the same things the documents do: your **purpose, itinerary, funding, and intention to return**. Clear, consistent answers reinforce a strong file.
 
-This guide covers the common Schengen interview questions in 2026, what officers assess, and how to answer. On VisitPlane, we verify every route against official sources, and our [interview prep tool](/interview-prep) lets you rehearse.
+This guide covers the common Schengen interview questions in 2026, what officers assess, and how to answer. Visa rules change often, so always confirm the current requirement on the official government portal, and our [interview prep tool](/interview-prep) lets you rehearse.
 
 > **Key takeaway:** Schengen questions test that your trip is **genuine, funded, and temporary**. Answer consistently with your itinerary, bookings, and bank statements, and make your ties to India clear.
 

@@ -11,7 +11,7 @@ coverEmoji: "🇩🇪"
 
 Money is the part of a Germany student-visa application that trips up the most applicants — not because the rules are unknowable, but because they're specific. Germany assesses your money for the **national (D) student visa** mainly through a **blocked account (Sperrkonto)** — the standard, most reliable way to prove you can support yourself. This 2026 guide explains exactly how much you need, what counts as acceptable evidence, and the mistakes that turn a strong file into a refusal.
 
-On VisitPlane, we verify every route against official sources, and our [document checklist](/checklist) helps you assemble a clean financial file.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [document checklist](/checklist) helps you assemble a clean financial file.
 
 > **Key takeaway:** For the national (D) student visa, plan around **€11,904 per year** in living costs (€992 per month) on top of tuition, hold the money in an acceptable form, and be ready to prove it's genuinely yours. Precise, well-documented funds are what convert a hopeful application into an approval.
 

@@ -11,7 +11,7 @@ coverEmoji: "🇸🇦"
 
 Saudi Arabia is now one of the easiest Gulf destinations for Indian travellers, thanks to a fast online **tourist eVisa**. Whether you're drawn to AlUla, the Red Sea, Riyadh and Jeddah, or you intend to perform **Umrah**, Indian passport holders can apply online and often receive approval within **24–48 hours** — and, since a November 2025 platform upgrade, sometimes in **as little as a minute**.
 
-This guide explains how Indian citizens apply in 2026 — the documents, the fee, validity, processing times, and how Umrah works through the Nusuk platform. On VisitPlane, we verify every route against official sources.
+This guide explains how Indian citizens apply in 2026 — the documents, the fee, validity, processing times, and how Umrah works through the Nusuk platform. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Indians can apply for the Saudi **tourist eVisa online**. It allows tourism **and Umrah** (not Hajj), and is commonly issued as a **single-entry 90-day** or **one-year multiple-entry** (90 days per visit) visa.
 

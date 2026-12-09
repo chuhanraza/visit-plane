@@ -17,7 +17,7 @@ A Saudi Arabia tourist e-visa from India costs about **SAR 535** (~₹12,000) on
 
 Saudi Arabia has opened up dramatically to tourism, and it's increasingly popular with Indian travellers — the futuristic developments, the historic sites of AlUla and Diriyah, the Red Sea coast, and of course Umrah and religious visits. For tourism, Indian passport holders can apply for a **tourist e-visa** online. Religious (Umrah/Hajj) travel uses a separate route.
 
-This guide breaks down what an Indian applicant pays for a Saudi tourist visa in 2026 so you can budget accurately. On VisitPlane, we verify every route against official sources.
+This guide breaks down what an Indian applicant pays for a Saudi tourist visa in 2026 so you can budget accurately. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** A Saudi **tourist e-visa** costs about **SAR 535 (around ₹12,000)** when applied for online, **including mandatory medical insurance**. It's typically a **one-year, multiple-entry** visa allowing stays of up to 90 days — strong value for the price.
 

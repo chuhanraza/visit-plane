@@ -11,7 +11,7 @@ coverEmoji: "🇶🇦"
 
 Qatar — home to Doha's striking skyline, the Museum of Islamic Art, desert adventures, and a world-class airport hub — is one of the **easiest** destinations for Indian travellers in 2026. Indian passport holders enjoy **visa-free entry** to Qatar, granted as a **free visa waiver / visa on arrival** for stays of up to **30 days**.
 
-That said, "visa-free" still comes with conditions you must meet at immigration, and some travellers prefer to secure a **Hayya** entry permit online in advance for peace of mind. This guide explains both routes, exactly what you need to show on arrival, costs, and how to avoid being turned away. On VisitPlane, we verify every route against official sources.
+That said, "visa-free" still comes with conditions you must meet at immigration, and some travellers prefer to secure a **Hayya** entry permit online in advance for peace of mind. This guide explains both routes, exactly what you need to show on arrival, costs, and how to avoid being turned away. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Indian citizens can enter Qatar **visa-free for up to 30 days** with a valid passport, confirmed onward ticket, accommodation, and sufficient funds. No advance visa is required for a standard tourist visit.
 

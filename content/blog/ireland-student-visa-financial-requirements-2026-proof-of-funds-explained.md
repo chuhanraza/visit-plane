@@ -17,7 +17,7 @@ For an Ireland student visa in 2026, courses longer than 8 months require proof 
 
 Money is the part of a Ireland student-visa application that trips up the most applicants — not because the rules are unknowable, but because they're specific. Ireland assesses your money for the student visa and **Stamp 2** permission. The headline figure rose in 2025 and applies to both visa-required and non-visa-required nationals. This 2026 guide explains exactly how much you need, what counts as acceptable evidence, and the mistakes that turn a strong file into a refusal.
 
-On VisitPlane, we verify every route against official sources, and our [document checklist](/checklist) helps you assemble a clean financial file.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [document checklist](/checklist) helps you assemble a clean financial file.
 
 > **Key takeaway:** For the Stamp 2 student permission, plan around **€10,000 per year** in living costs (€833 per month) on top of tuition, hold the money in an acceptable form, and be ready to prove it's genuinely yours. Precise, well-documented funds are what convert a hopeful application into an approval.
 

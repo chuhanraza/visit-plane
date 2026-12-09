@@ -11,7 +11,7 @@ coverEmoji: "🇲🇾"
 
 Malaysia is one of the easiest and most affordable international destinations for Indian travellers in 2026 — and right now, it is also one of the most convenient. Under a visa-exemption arrangement, **Indian citizens can enter Malaysia visa-free for social and tourism visits of up to 30 days** until **31 December 2026**.
 
-"Visa-free," however, does not mean "no paperwork." You still need to complete the mandatory **Malaysia Digital Arrival Card (MDAC)** online before you fly, carry proof of funds, and hold confirmed onward travel. This guide explains exactly what Indian travellers must do in 2026, what happens if the exemption is not extended, and how to avoid being turned away at immigration. On VisitPlane, we verify every route against official immigration sources.
+"Visa-free," however, does not mean "no paperwork." You still need to complete the mandatory **Malaysia Digital Arrival Card (MDAC)** online before you fly, carry proof of funds, and hold confirmed onward travel. This guide explains exactly what Indian travellers must do in 2026, what happens if the exemption is not extended, and how to avoid being turned away at immigration. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Indians do **not** need a visa for short tourist visits to Malaysia until 31 December 2026 — but the **MDAC is compulsory** and must be submitted within 3 days before arrival.
 

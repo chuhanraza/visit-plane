@@ -11,7 +11,7 @@ coverEmoji: "🇺🇸"
 
 A US visa refusal is one of the most disheartening — and most misunderstood — outcomes Indian travellers face. The non-refundable fee is gone, the trip is in doubt, and the refusal letter often feels vague. The good news: the vast majority of US B1/B2 (visitor) refusals for Indian applicants come down to a single, well-understood legal provision, and understanding it is the key to a successful reapplication.
 
-This guide explains why US visas get refused for Indians in 2026, what **Section 214(b)** really means, the specific patterns that trigger refusals, and exactly how to fix them. On VisitPlane, we verify every route against official sources.
+This guide explains why US visas get refused for Indians in 2026, what **Section 214(b)** really means, the specific patterns that trigger refusals, and exactly how to fix them. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Most US visitor-visa refusals for Indians cite **Section 214(b)** — the applicant didn't convince the officer they have strong enough ties to India and will return. It's not a ban; you can reapply as soon as your circumstances or presentation improve.
 

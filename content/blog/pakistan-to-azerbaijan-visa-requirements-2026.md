@@ -11,7 +11,7 @@ coverEmoji: "🇦🇿"
 
 Azerbaijan — the flame-shaped towers of Baku, the old city walls, the Caspian coast, and mountain villages like Sheki and Gabala — has become a popular, affordable getaway for Pakistani travellers. Best of all, entry is simple: Pakistani passport holders apply for the **ASAN e-visa** entirely online and receive it by email, with **no embassy visit** required.
 
-This guide explains the 2026 process for Pakistani citizens — the fee, documents, processing speed (including a same-day urgent option), validity, and approval tips. On VisitPlane, we verify every route against official sources.
+This guide explains the 2026 process for Pakistani citizens — the fee, documents, processing speed (including a same-day urgent option), validity, and approval tips. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Pakistani citizens need an Azerbaijan **ASAN e-visa**. Apply at the **official portal (evisa.gov.az)**; standard processing is **3 working days**, with an **urgent (≈3-hour)** option for an extra fee.
 

@@ -11,7 +11,7 @@ coverEmoji: "🇺🇸"
 
 The United States is a top destination for Pakistani travellers — tourism, family visits, and business all run through the **B1/B2 visitor visa**. But the cost has changed in 2026, and the headline application fee is no longer the full story. New charges mean the real total is higher than many expect.
 
-This guide breaks down exactly what a Pakistani applicant pays for a US B1/B2 visa in 2026 so you can budget accurately. On VisitPlane, we verify every route against official sources.
+This guide breaks down exactly what a Pakistani applicant pays for a US B1/B2 visa in 2026 so you can budget accurately. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** The **US B1/B2 visa application (MRV) fee** rose to **US$205** (about PKR 58,000) on 30 May 2026. A new **Visa Integrity Fee of US$250** now applies to most visitor visas on issuance, pushing the realistic total to roughly **US$455** (around **PKR 128,000**) before travel costs.
 

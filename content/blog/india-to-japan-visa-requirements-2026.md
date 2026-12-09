@@ -11,7 +11,7 @@ coverEmoji: "🇯🇵"
 
 Japan — cherry blossoms in spring, Mount Fuji, the neon of Tokyo, and the temples of Kyoto — is one of the most rewarding destinations for Indian travellers. Indian passport holders need a **visa in advance** (there is no visa on arrival), but the process has become easier: since **1 April 2024**, Indian travellers can apply for a **short-term tourist eVisa**, with approval delivered digitally as a **Visa Issuance Notice** you display on your phone at the airport.
 
-This guide explains both the **eVisa** and the traditional **sticker visa**, the documents you need, the fees, and realistic processing times. On VisitPlane, we verify every route against official sources.
+This guide explains both the **eVisa** and the traditional **sticker visa**, the documents you need, the fees, and realistic processing times. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Indians need a Japan visa. A **single-entry short-term tourist eVisa** is available via accredited agencies; the traditional **sticker visa** through VFS/the embassy remains the route for other cases.
 

@@ -11,7 +11,7 @@ coverEmoji: "🇳🇱"
 
 Amsterdam packs world-class museums, postcard canals, and easygoing café culture into a compact, walkable centre — one of Europe’s most rewarding short-break cities. This 2026 guide covers what to see, when to go, what it costs, how to get around, and the visa basics — everything you need to plan a smooth first trip.
 
-On VisitPlane, we verify every route against official sources, and our [Visa Wizard](/wizard) confirms exactly what you need to enter the Netherlands.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [Visa Wizard](/wizard) confirms exactly what you need to enter the Netherlands.
 
 > **Key takeaway:** Visit Amsterdam ideally in late spring (the April–May tulip season) and summer, though the canals are atmospheric year-round. See the headline sights, eat well for less, use public transport, and sort your visa before booking — and you'll have a brilliant, well-paced trip.
 

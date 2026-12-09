@@ -11,7 +11,7 @@ coverEmoji: "🇺🇸"
 
 The United States hosts more international students than any other country, and it remains a top goal for Pakistani students drawn by its research universities, funding opportunities, and post-study Optional Practical Training (OPT). To study a full academic programme, Pakistani nationals need an **F-1 student visa**.
 
-This guide explains the 2026 process for Pakistani applicants — the I-20, the SEVIS fee, the visa application and interview, financial requirements, processing, and work rights. On VisitPlane, we verify every route against official sources.
+This guide explains the 2026 process for Pakistani applicants — the I-20, the SEVIS fee, the visa application and interview, financial requirements, processing, and work rights. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Pakistani students need an **F-1 visa**. You must receive an **I-20** from a SEVP-approved school, pay the **$350 SEVIS I-901 fee** and the **$185 visa application (DS-160) fee**, prove you can fund your studies, and attend a **consular interview**.
 

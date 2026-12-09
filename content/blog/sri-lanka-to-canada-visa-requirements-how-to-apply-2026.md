@@ -11,7 +11,7 @@ coverEmoji: "🇨🇦"
 
 Sri Lanka passport-holders need a **Temporary Resident Visa (TRV)** — a visitor visa — to travel to Canada for tourism, visiting family, or business. The process is **online through IRCC**, with **biometrics** given in person at the VFS Global Canada Visa Application Centre in Colombo. Done in the right order, it's straightforward; the refusals usually come from weak funds or unclear ties, not from the paperwork itself.
 
-On VisitPlane, we verify every route against official sources, and our [document checklist](/checklist) helps you assemble a clean file.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [document checklist](/checklist) helps you assemble a clean file.
 
 > **Key takeaway:** Sri Lanka travellers apply online for a Canada visitor visa (TRV), pay **CAD 100** plus **CAD 85** biometrics, give biometrics in Colombo, and must show genuine funds and strong ties to Sri Lanka. Clear, well-documented finances and a credible purpose are what win approvals.
 

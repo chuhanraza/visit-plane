@@ -11,7 +11,7 @@ coverEmoji: "🇦🇺"
 
 Australia is a major long-haul destination for Bangladeshi travellers — Sydney's Opera House and Harbour Bridge, Melbourne's culture, the Great Barrier Reef, and a growing Bangladeshi community that drives family visits year-round. To visit, Bangladeshi passport holders need a **Visitor visa (subclass 600)**, applied for **online** through Australia's **ImmiAccount** — there is no visa-on-arrival.
 
-This guide explains the 2026 process for Bangladeshi citizens — the fee, documents, the Genuine Temporary Entrant test, processing, and approval tips. On VisitPlane, we verify every route against official sources.
+This guide explains the 2026 process for Bangladeshi citizens — the fee, documents, the Genuine Temporary Entrant test, processing, and approval tips. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Bangladeshis need a **subclass 600 Visitor visa** for Australia. Apply **online via ImmiAccount**; the charge is around **AUD 200** (Tourist stream, offshore), biometrics are usually required, and processing typically runs **about 20–40 days**.
 

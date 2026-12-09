@@ -11,7 +11,7 @@ coverEmoji: "🧾"
 
 Bank statements show what's in your account today; **income tax returns (ITRs)** show that your income is real, declared, and consistent over time. That's why officers across many routes value them so highly — an ITR is hard to fake, ties you to your home country's tax system, and corroborates the salary or business income behind your bank balance. For salaried professionals and business owners alike, ITRs are some of the strongest supporting documents you can submit.
 
-This guide explains why income tax returns matter for visas in 2026, how many years to provide, how to use them effectively, and the mistakes to avoid. On VisitPlane, we verify every route against official sources.
+This guide explains why income tax returns matter for visas in 2026, how many years to provide, how to use them effectively, and the mistakes to avoid. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** ITRs corroborate that your income is **genuine, declared, and stable**, and they reinforce your **ties to home**. Provide the **last 2–3 years**, make sure they're **consistent with your bank statements and stated income**, and use the official, verifiable versions.
 

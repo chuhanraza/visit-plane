@@ -11,7 +11,7 @@ coverEmoji: "🇹🇭"
 
 Thailand is one of the most popular international getaways for Bangladeshi travellers — Bangkok's temples and shopping, the beaches of Phuket and Krabi, and the cooler hills of Chiang Mai. The big change to know in 2026: Thailand now runs a **mandatory e-Visa system**, so Bangladeshi citizens apply **online** through the official Thai e-Visa portal rather than submitting passports at the embassy.
 
-This guide explains the 2026 e-Visa process for Bangladeshi passport holders — documents, the fee, processing time, validity, and how to maximise approval. On VisitPlane, we verify every route against official sources.
+This guide explains the 2026 e-Visa process for Bangladeshi passport holders — documents, the fee, processing time, validity, and how to maximise approval. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Bangladeshi citizens need a Thailand tourist visa, applied for **online** at the official Thai e-Visa portal (**thaievisa.go.th**). There is no visa on arrival for a standard tourist visit.
 

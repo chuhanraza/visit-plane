@@ -11,7 +11,7 @@ coverEmoji: "👥"
 
 Some destinations issue group visas for organised tours or delegations. Here's how they compare to a standard individual visa. Getting the distinction right matters, because choosing the wrong category — or confusing the two — is a common, avoidable cause of delay and refusal.
 
-On VisitPlane, we verify every route against official sources, and our [Visa Wizard](/wizard) confirms exactly which type applies to your nationality and trip.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [Visa Wizard](/wizard) confirms exactly which type applies to your nationality and trip.
 
 > **Key takeaway:** The key difference is **flexibility versus convenience**: group visas can be cheaper and simpler to arrange through an operator, but tie you to travelling as a group. Choose a group visa if you're on an organised tour and happy to move with the group; choose an individual visa for independent travel.
 

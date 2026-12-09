@@ -11,7 +11,7 @@ coverEmoji: "🇮🇹"
 
 Italy is one of the most sought-after Schengen destinations for Indian travellers, and its consulates see heavy demand — particularly in the summer months when everyone wants to see Rome, Venice, and the Amalfi Coast. That demand directly affects how long your visa takes, so timing your application well is essential before you book flights.
 
-This guide explains the realistic 2026 processing time for an Italy Schengen visa from India, the stages involved, what speeds it up or slows it down, and exactly when to apply. On VisitPlane, we verify every route against official sources.
+This guide explains the realistic 2026 processing time for an Italy Schengen visa from India, the stages involved, what speeds it up or slows it down, and exactly when to apply. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** An Italy Schengen visa from India typically takes **about 15 calendar days**, but **4–6 weeks in peak summer (June–August)**. Apply **at least 4 weeks ahead**, and **6–8 weeks ahead** for summer travel.
 

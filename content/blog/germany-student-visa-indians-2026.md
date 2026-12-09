@@ -11,7 +11,7 @@ coverEmoji: "🇩🇪"
 
 Germany is a magnet for Indian students — low or no tuition at public universities, world-class engineering and science programmes, and strong post-study work prospects in Europe's largest economy. To study a full degree, Indian nationals need a **German national student visa** (a long-stay "D" visa), which you convert to a residence permit after arriving.
 
-This guide explains the 2026 process for Indian applicants — admission, the blocked account, fees, documents, processing, and work rights. On VisitPlane, we verify every route against official sources.
+This guide explains the 2026 process for Indian applicants — admission, the blocked account, fees, documents, processing, and work rights. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Indian students need a **national (D) student visa** for Germany. You need a **university admission letter**, a **blocked account of about €11,904** to prove living costs, and pay a visa fee of around **€75**. Public universities often charge little or no tuition.
 

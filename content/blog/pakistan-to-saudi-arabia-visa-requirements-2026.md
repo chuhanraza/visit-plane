@@ -11,7 +11,7 @@ coverEmoji: "🇸🇦"
 
 Saudi Arabia has transformed from a country you mainly visited for Hajj and Umrah into a full tourism destination — AlUla's desert wonders, the Red Sea coast, Riyadh's skyline, and, of course, the holy cities of Makkah and Madinah. For Pakistani travellers, the key route is the **Saudi tourist eVisa**, which now also allows you to perform **Umrah** (Hajj excluded).
 
-This guide explains exactly how Pakistani citizens apply in 2026 — where to apply, the documents and financial proof required, the fee, processing times, and how Umrah ties into the Nusuk platform. On VisitPlane, we verify every route against official sources.
+This guide explains exactly how Pakistani citizens apply in 2026 — where to apply, the documents and financial proof required, the fee, processing times, and how Umrah ties into the Nusuk platform. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Pakistani citizens apply for the Saudi **tourist eVisa** (currently single-entry, 30-day) through **Tasheer** visa centres. It permits tourism **and Umrah** (not Hajj), with Umrah appointments booked via the official **Nusuk** platform.
 

@@ -11,7 +11,7 @@ coverEmoji: "🗓️"
 
 Visas broadly split into short-stay (visits) and long-stay (living, studying, working). Knowing which you need is the first decision. Getting the distinction right matters, because choosing the wrong category — or confusing the two — is a common, avoidable cause of delay and refusal.
 
-On VisitPlane, we verify every route against official sources, and our [Visa Wizard](/wizard) confirms exactly which type applies to your nationality and trip.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [Visa Wizard](/wizard) confirms exactly which type applies to your nationality and trip.
 
 > **Key takeaway:** The key difference is **duration and purpose**: short-stay is for temporary visits; long-stay is for extended living and usually requires far more documentation. Match the visa to your real plan — applying for a short-stay visa when you intend to live there leads to refusal and problems later.
 

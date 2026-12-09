@@ -11,7 +11,7 @@ coverEmoji: "💻"
 
 Many countries have moved to online visa systems, while some still use paper forms. Here's how the two compare. Getting the distinction right matters, because choosing the wrong category — or confusing the two — is a common, avoidable cause of delay and refusal.
 
-On VisitPlane, we verify every route against official sources, and our [Visa Wizard](/wizard) confirms exactly which type applies to your nationality and trip.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [Visa Wizard](/wizard) confirms exactly which type applies to your nationality and trip.
 
 > **Key takeaway:** The key difference is **convenience and speed**: online is usually faster and trackable; paper can be slower but is unavoidable for some routes. Use the official online route where it exists; only use paper where the destination requires it — and never use an unofficial 'online' middleman.
 

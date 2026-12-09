@@ -11,7 +11,7 @@ coverEmoji: "✨"
 
 Some destinations are simply made for affordable bucket-list trips. This 2026 guide rounds up our picks, with a quick word on the visa and budget for each so you can plan a trip that actually happens.
 
-On VisitPlane, we verify every route against official sources. Visa rules differ by nationality and change often, so treat this list as inspiration and **confirm your exact requirement** for each country with our [Visa Wizard](/wizard) before you book.
+Visa rules change often, so always confirm the current requirement on the official government portal. Visa rules differ by nationality and change often, so treat this list as inspiration and **confirm your exact requirement** for each country with our [Visa Wizard](/wizard) before you book.
 
 > **Key takeaway:** These destinations stand out for affordable bucket-list trips — but the right one for you also depends on your passport, budget, and season. Whatever you choose, confirm the current visa rule for your passport before booking — our [Visa Wizard](/wizard) does it in seconds.
 

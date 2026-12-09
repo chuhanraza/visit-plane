@@ -11,7 +11,7 @@ coverEmoji: "🇩🇪"
 
 Germany and Canada appeal to Indian students for different reasons. Germany is famous for **low or no public-university tuition** and strong engineering and science programmes; Canada offers English-taught degrees, a welcoming immigration system, and a clear path to permanent residence. Both lead to strong post-study work options in major economies.
 
-This guide compares Germany and Canada head-to-head for Indian students in 2026 so you can match the choice to your goals and budget. On VisitPlane, we verify every route against official sources.
+This guide compares Germany and Canada head-to-head for Indian students in 2026 so you can match the choice to your goals and budget. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Choose **Germany** for **rock-bottom tuition** and excellent STEM programmes if you can handle some German and a European setting. Choose **Canada** for **English-taught study and a clearer PR pathway**. Germany wins decisively on cost; Canada wins on language ease and settlement clarity.
 

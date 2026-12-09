@@ -11,7 +11,7 @@ coverEmoji: "🎓"
 
 The UK Student visa is mostly document-based, but Pakistani applicants are among those who may be called for a **credibility interview** — often a short video or in-person session. Its job is to confirm you're a **genuine student** who understands your course, can fund it, and will comply with your visa. A confident, well-informed performance removes doubt; a vague or scripted one can undermine a strong file.
 
-This guide covers the common UK credibility-interview questions for Pakistani students in 2026, what's assessed, and how to answer. On VisitPlane, we verify every route against official sources, and our [interview prep tool](/interview-prep) lets you rehearse.
+This guide covers the common UK credibility-interview questions for Pakistani students in 2026, what's assessed, and how to answer. Visa rules change often, so always confirm the current requirement on the official government portal, and our [interview prep tool](/interview-prep) lets you rehearse.
 
 > **Key takeaway:** The UK credibility interview tests whether you're a **genuine student** — your knowledge of the course and university, your funding, and your plans. Know your programme in detail, keep answers consistent with your CAS and documents, and speak naturally.
 

@@ -11,7 +11,7 @@ coverEmoji: "🗺️"
 
 A **travel itinerary** is the document that ties your whole application together. It shows the visa officer that your trip is real, planned, and consistent with your flights, hotels, and funds. When the itinerary, bookings, and cover letter all tell the same story, the officer's job is easy; when they contradict each other, it's one of the fastest routes to refusal.
 
-This guide explains how to build a visa-ready travel itinerary in 2026, what to include, how to handle bookings without wasting money, and the mistakes to avoid. On VisitPlane, we verify every route against official sources.
+This guide explains how to build a visa-ready travel itinerary in 2026, what to include, how to handle bookings without wasting money, and the mistakes to avoid. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** A strong itinerary is a **realistic, day-by-day plan** with dates that match your flight and hotel reservations and your stated trip length. It should be detailed enough to look genuine, but you don't need to pay for non-refundable bookings to prove it.
 

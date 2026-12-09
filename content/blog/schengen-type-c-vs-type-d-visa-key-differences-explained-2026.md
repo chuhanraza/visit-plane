@@ -11,7 +11,7 @@ coverEmoji: "🇪🇺"
 
 Europe's Schengen system has two visa types that travellers often confuse — the short-stay C and the long-stay national D. Getting the distinction right matters, because choosing the wrong category — or confusing the two — is a common, avoidable cause of delay and refusal.
 
-On VisitPlane, we verify every route against official sources, and our [Visa Wizard](/wizard) confirms exactly which type applies to your nationality and trip.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [Visa Wizard](/wizard) confirms exactly which type applies to your nationality and trip.
 
 > **Key takeaway:** The key difference is **duration and scope**: C is short-stay and Schengen-wide; D is long-stay, issued by one country, and tied to a specific purpose. Choose C for tourism or short business; you need D if you'll study, work, or live in a Schengen country for more than 90 days.
 

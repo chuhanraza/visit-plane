@@ -11,7 +11,7 @@ coverEmoji: "🇲🇾"
 
 Malaysia is a favourite destination for Pakistani travellers — the Petronas Twin Towers in Kuala Lumpur, the beaches of Langkawi and Penang, cool highland retreats, and famously diverse, halal-friendly food. It's affordable, easy to reach, and welcoming. To visit, Pakistani passport holders apply for a **Malaysia eVISA** online and receive it by email — no embassy queue required.
 
-This guide explains the 2026 process for Pakistani citizens — the fee, the documents, processing time, validity, and approval tips. On VisitPlane, we verify every route against official sources.
+This guide explains the 2026 process for Pakistani citizens — the fee, the documents, processing time, validity, and approval tips. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Pakistanis need a **Malaysia eVISA**, applied for **online** at the official portal. Standard processing takes a few working days, the visa is usually a **single-entry, 30-day stay**, and you receive it by email to print and carry.
 

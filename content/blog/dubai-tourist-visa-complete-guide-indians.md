@@ -15,7 +15,7 @@ This 2026 guide walks through the entire Dubai tourist visa process for Indian p
 
 > **Key takeaway:** Indian citizens need a UAE visit visa before arriving in Dubai. The cleanest route is applying directly through the official **ICP smart services portal**, through your **airline** (Emirates, flydubai, Air India, IndiGo), or through your **hotel**. Fees, rules, and validity change — always confirm the current requirement for your passport with the [VisitPlane Visa Wizard](/wizard) before you book.
 
-On VisitPlane we verify every route against official sources, but immigration policy shifts often. Treat the figures here as a well-researched starting point and confirm the live rule before you pay for anything non-refundable.
+Immigration policy shifts often, so always confirm the current requirement on the official government portal. Treat the figures here as a well-researched starting point and confirm the live rule before you pay for anything non-refundable.
 
 ## Do Indians Need a Visa for Dubai?
 

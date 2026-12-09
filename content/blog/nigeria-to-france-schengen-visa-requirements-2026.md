@@ -11,7 +11,7 @@ coverEmoji: "🇫🇷"
 
 France is the world's most-visited country and a top European destination for Nigerian travellers — the Eiffel Tower and Louvre in Paris, the Riviera, Provence, and the châteaux of the Loire. To visit, Nigerian passport holders need a **Schengen short-stay visa (Type C)** issued by France for tourism, family visits, or business.
 
-This guide explains the 2026 process for Nigerian citizens — the new fee, documents, where you apply, how long it takes, and how to maximise approval. On VisitPlane, we verify every route against official sources.
+This guide explains the 2026 process for Nigerian citizens — the new fee, documents, where you apply, how long it takes, and how to maximise approval. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Nigerians need a **Schengen visa** for France. Apply through France's official partner (**VFS Global**) up to **6 months** ahead; the fee rose to **€90** on 11 June 2026, and while the legal standard is **15 days**, summer and high demand can stretch waits — so apply early with a strong file.
 

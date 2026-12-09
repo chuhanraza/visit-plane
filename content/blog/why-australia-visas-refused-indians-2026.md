@@ -11,7 +11,7 @@ coverEmoji: "🇦🇺"
 
 An Australia Visitor visa (subclass 600) refusal usually comes down to one decisive concept: the **Genuine Temporary Entrant (GTE)** requirement. For Indian applicants, the Department of Home Affairs must be satisfied that you intend to visit temporarily and return home — and when the evidence doesn't convince them, the visa is refused.
 
-This guide explains why Australia visas get refused for Indians in 2026, what the GTE test really asks, the specific patterns that trigger refusals, and exactly how to avoid them. On VisitPlane, we verify every route against official sources.
+This guide explains why Australia visas get refused for Indians in 2026, what the GTE test really asks, the specific patterns that trigger refusals, and exactly how to avoid them. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Most subclass 600 refusals for Indians fail the **GTE requirement** — weak ties to India, unconvincing finances, or an inconsistent purpose left the officer doubting you'll leave. Visitor-visa refusals have **limited review rights**, so a stronger fresh application is the usual remedy.
 

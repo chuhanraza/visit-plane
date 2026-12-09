@@ -11,7 +11,7 @@ coverEmoji: "🔁"
 
 Visas specify how many times you can enter. Picking the right entry type saves money and hassle. Getting the distinction right matters, because choosing the wrong category — or confusing the two — is a common, avoidable cause of delay and refusal.
 
-On VisitPlane, we verify every route against official sources, and our [Visa Wizard](/wizard) confirms exactly which type applies to your nationality and trip.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [Visa Wizard](/wizard) confirms exactly which type applies to your nationality and trip.
 
 > **Key takeaway:** The key difference is **how many times you can cross the border**: single is cheaper but one-shot; multiple costs more but allows repeat entries. Choose single-entry for a one-off trip; choose multiple-entry if you'll hop to nearby countries or return within the validity.
 

@@ -11,7 +11,7 @@ coverEmoji: "💼"
 
 Two common work-migration routes serve different stages: one needs a job offer, the other lets you look for one. Getting the distinction right matters, because choosing the wrong category — or confusing the two — is a common, avoidable cause of delay and refusal.
 
-On VisitPlane, we verify every route against official sources, and our [Visa Wizard](/wizard) confirms exactly which type applies to your nationality and trip.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [Visa Wizard](/wizard) confirms exactly which type applies to your nationality and trip.
 
 > **Key takeaway:** The key difference is **whether you already have a job**: skilled-worker needs an offer; job-seeker is for finding one, then switching to a work permit. Use a job seeker visa to search on the ground; switch to a skilled worker visa once you have an offer.
 

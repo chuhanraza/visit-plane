@@ -11,7 +11,7 @@ coverEmoji: "🇲🇾"
 
 Thailand and Malaysia are two of the most popular Southeast Asian getaways for Indian travellers — both affordable, warm, food-obsessed, and rich in beaches, cities, and culture. Choosing between them comes down to visa logistics, budget, the kind of scenery and nightlife you want, and how halal- or family-friendly you need the trip to be.
 
-This guide compares Thailand and Malaysia head-to-head for Indian tourists in 2026. On VisitPlane, we verify every route against official sources.
+This guide compares Thailand and Malaysia head-to-head for Indian tourists in 2026. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** **Thailand** edges ahead on beaches, nightlife, and sheer variety, with famously cheap food and travel. **Malaysia** is excellent value, exceptionally **halal- and family-friendly**, and pairs city, highlands, and islands neatly. Both are easy, affordable trips; the choice is about vibe more than logistics.
 

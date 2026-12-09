@@ -11,7 +11,7 @@ coverEmoji: "👨‍👩‍👧"
 
 Visiting relatives and settling with family are different goals needing different visas. Getting the distinction right matters, because choosing the wrong category — or confusing the two — is a common, avoidable cause of delay and refusal.
 
-On VisitPlane, we verify every route against official sources, and our [Visa Wizard](/wizard) confirms exactly which type applies to your nationality and trip.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [Visa Wizard](/wizard) confirms exactly which type applies to your nationality and trip.
 
 > **Key takeaway:** The key difference is **temporary visit versus settling**: a visit visa is short and non-settling; a family visa is for long-term residence with relatives. Apply for a visit visa for a holiday with family; apply for a family/settlement visa if you intend to live with them.
 

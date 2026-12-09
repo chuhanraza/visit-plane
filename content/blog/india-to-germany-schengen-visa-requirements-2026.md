@@ -11,7 +11,7 @@ coverEmoji: "🇩🇪"
 
 Germany is one of the most popular European destinations for Indian travellers — Berlin's history and nightlife, the fairytale castles of Bavaria, Munich's beer halls, the Rhine valley, and the Black Forest. It's also a major business and study hub, which means a steady flow of Indian visitors year-round. To visit, Indian passport holders need a **Schengen short-stay visa (Type C)**, which Germany issues for tourism, family visits, and business.
 
-This guide explains the 2026 process for Indian citizens — the new fee, the documents, where you apply, how long it takes, and the tips that separate smooth approvals from frustrating delays. On VisitPlane, we verify every route against official sources.
+This guide explains the 2026 process for Indian citizens — the new fee, the documents, where you apply, how long it takes, and the tips that separate smooth approvals from frustrating delays. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** Indians need a **Schengen visa** for Germany. Apply through Germany's official partner (**VFS Global**) up to **6 months** before travel; the visa fee rose to **€90** on 11 June 2026, and a decision usually takes **about 15 days** (Germany is among the faster Schengen processors).
 

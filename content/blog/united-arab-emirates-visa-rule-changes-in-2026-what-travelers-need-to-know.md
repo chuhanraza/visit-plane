@@ -11,7 +11,7 @@ coverEmoji: "🇦🇪"
 
 Visa rules rarely stand still, and United Arab Emirates is no exception heading into 2026. Fees, document requirements, online systems, and eligibility can all shift — sometimes with little notice. This guide explains the kinds of changes to watch for, why they matter for your application, and — most importantly — how to confirm the **current, authoritative rules** for United Arab Emirates before you apply.
 
-On VisitPlane, we verify every route against official sources, and our [Visa Wizard](/wizard) reflects the current requirement for your nationality and trip.
+Visa rules change often, so always confirm the current requirement on the official government portal, and our [Visa Wizard](/wizard) reflects the current requirement for your nationality and trip.
 
 > **Key takeaway:** Treat any visa rule you read as a starting point, not the final word. Before you apply for United Arab Emirates, confirm the current fees, documents, and eligibility for your nationality with the UAE authorities (ICP / GDRFA) or our [Visa Wizard](/wizard) — because the details change.
 

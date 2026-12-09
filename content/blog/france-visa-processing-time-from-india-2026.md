@@ -11,7 +11,7 @@ coverEmoji: "🇫🇷"
 
 France is the most-visited country in the world and a top European pick for Indian travellers, which means its consulates handle huge volumes of Schengen applications — especially in summer. The most common worry before booking flights is the wait: how long does a France Schengen visa actually take from India?
 
-This guide explains the realistic 2026 timeline for Indian applicants, the stages involved, what makes the wait shorter or longer, and exactly when to apply. On VisitPlane, we verify every route against official sources.
+This guide explains the realistic 2026 timeline for Indian applicants, the stages involved, what makes the wait shorter or longer, and exactly when to apply. Visa rules change often, so always confirm the current requirement on the official government portal.
 
 > **Key takeaway:** A France Schengen visa from India typically takes **about 15 calendar days**, but **4–6 weeks in peak summer (June–August)**. Apply **3–4 weeks ahead** normally, and **6–8 weeks ahead** for summer travel.
 
