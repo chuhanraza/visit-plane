@@ -1,115 +1,70 @@
 ---
 title: "India to Vietnam Visa: Requirements & How to Apply (2026)"
-date: "2026-06-15"
-excerpt: "A complete 2026 guide for Indian travellers applying for a Vietnam visa — who needs one, the requirements, fees, processing time, proof of funds, and how to apply step by step."
+date: "2026-12-09"
+excerpt: "Indian passport holders need a Vietnam e-visa. Official fee USD 25 (single entry) or USD 50 (multiple entry), up to 90 days, applied for online at evisa.gov.vn. Here is the exact process, documents and the traps to avoid."
 category: "Visa Guides"
-readTime: "11 min read"
+readTime: "8 min read"
 coverEmoji: "🇻🇳"
 ---
 
-## Overview
+## The short answer
 
-Travelling from India to Vietnam means securing the right visa before you go. This 2026 guide walks Indian travellers through who needs a visa, what the Vietnam **e-visa** requires, what it costs, how long it takes, and how to apply — so you arrive at the application already prepared.
+Indian passport holders need a **Vietnam e-visa** before they fly. You apply online on the official government portal, **evisa.gov.vn**, and there is no embassy visit.
 
-On VisitPlane, we verify every route against official sources, and our [document checklist](/checklist) helps you assemble a clean file.
+| | Vietnam e-visa for Indians |
+|---|---|
+| Official portal | [evisa.gov.vn](https://evisa.gov.vn) (it must end in **.gov.vn**) |
+| Government fee | **USD 25** single entry · **USD 50** multiple entry |
+| Length of stay | Up to **90 days** |
+| Processing | Usually **3–5 working days** |
+| Refund if refused | **No.** The government fee is non-refundable |
 
-> **Key takeaway:** Indian travellers need a Vietnam e-visa. Apply through the official channel, show genuine **funds** and strong **ties** to India, keep every detail consistent, and apply early — clean, well-documented applications are what win approvals.
+Fees and rules can change. Confirm the amount on evisa.gov.vn before you pay.
 
-## Who Needs a Visa
+## Single or multiple entry: which one?
 
-Vietnam offers Indian travellers a straightforward **e-visa** online, valid up to **90 days** (single or multiple entry).
+Choose **single entry (USD 25)** if you fly into Vietnam and leave once.
 
-Confirm your eligibility route first, because applying through the wrong channel is a common cause of delay and refusal.
+Choose **multiple entry (USD 50)** if there's any chance you'll leave and come back during your trip, for example a side trip to Cambodia, Laos or Thailand. A single-entry visa ends the moment you leave Vietnam, so you would need a new visa to come back.
 
-## Fees
+## Documents you need
 
-About **USD 25** single and **USD 50** multiple entry.
+1. **Passport.** Check its validity and blank pages before you apply, and make sure every detail you type matches it exactly.
+2. **Scan or photo of the passport data page.** It must be clear, with no glare and all four corners visible.
+3. **A recent portrait photo.** Use a plain light background, look straight at the camera, and don't wear glasses.
+4. **A card for online payment.**
+5. **Your trip details:** the date you'll enter, your entry airport or border crossing, and your address in Vietnam (a hotel is fine).
 
-Fees change, so treat these as a guide and confirm the current amount on the official portal before you pay. Keep every payment receipt — they form part of a tidy application file.
+## How to apply, step by step
 
-## Documents You'll Need
+1. Go to **evisa.gov.vn** and choose the e-visa option for foreigners.
+2. Upload your photo and passport scan, then fill in the form. Your name, date of birth and passport number must match your passport **exactly**.
+3. Pick **single or multiple entry** and your entry date. Your entry port must match the one you'll really use.
+4. Pay the government fee online and save the **registration code**. You'll need it to check your status.
+5. After about 3–5 working days, check the result on the portal's search page and download the e-visa PDF.
+6. **Check every detail** on the e-visa, then print it or keep it on your phone for the airline and immigration.
 
-You'll typically need a **passport** valid well beyond your trip with blank pages, a recent **photo** to specification, proof of **funds** for the trip, your **purpose** (itinerary, bookings, or invitation), evidence of **ties** to India, and **travel medical insurance** where required. Organise these into a clear set so a reviewer can find anything quickly.
+## The 4 mistakes that cost Indians time and money
 
-## Step-by-Step: How to Apply
+- **Fake "official" sites.** Many private sites look like the government portal and charge 2–3× the fee. The only official portal ends in **.gov.vn**.
+- **Typos.** One wrong letter in your name or passport number can make the e-visa unusable, and the fee isn't refunded.
+- **The wrong entry port.** Enter Vietnam through the airport or border crossing written on your e-visa.
+- **Applying too late.** Apply at least **1–2 weeks** before you fly. Processing can be slower around holidays.
 
-First, **confirm your route** and gather documents. Second, **complete the application** through the correct official channel. Third, **pay the fee** and keep the receipt. Fourth, **give biometrics or attend any appointment** where required, in New Delhi. Fifth, **track your application** and, once approved, check every detail before you travel. Don't book non-refundable travel until your visa is confirmed.
+## Do I need an agent?
 
-## Proof of Funds and Finances
+No. Most people can apply on evisa.gov.vn themselves for the government fee alone.
 
-You must show you can **afford the trip** without working illegally. Provide bank statements covering the **past three to six months** — not just a recent balance — and document the source of any large deposit. If a sponsor or relative supports your trip, include their invitation, status, and financial documents. Funds that appear suddenly or sit unexplained in a third party's account are routinely questioned.
+Some travellers prefer to pay for help, for example if they're short on time, unsure about their photo or documents, or want someone to check the form. If you use a private service, you pay **its service fee on top of** the government fee. Read its refund policy before you pay.
 
-## Ties to India: The Quiet Decider
+## After you arrive
 
-For most visit routes, the officer's central question is whether you'll **return home**. Answer it before it's asked: show stable **employment** or a **business**, **family** responsibilities, **property**, and a clear reason your life continues in India after the trip. A short, honest cover letter tying these together — who you are, why you're travelling, when you'll return, and what brings you back — is one of the most valuable pages in the file.
+Keep a printed or digital copy of your e-visa, your return or onward ticket, and your hotel booking ready at immigration. An e-visa lets you travel, but the border officer makes the final decision. Never overstay: fines and future entry problems can follow.
 
-## Processing Time
+## Related
 
-Usually issued within about three working days. Whatever the route, apply **well ahead** of your travel dates and avoid committing to non-refundable bookings until you have the visa in hand.
+- [India → Vietnam visa requirements (quick facts)](/visa-requirements-for-indian-citizens-to-vietnam)
+- [Vietnam visa processing time from India](/blog/vietnam-visa-processing-time-from-india-how-long-it-really-takes-2026)
+- [How much does a Vietnam visa cost from India?](/blog/how-much-does-a-vietnam-visa-cost-from-india-2026-fees-hidden-charges)
 
-## Validity and Length of Stay
-
-Know what the visa grants before you apply. The e-visa sets a specific permitted stay and validity, so confirm the dates and entry type and never overstay, as fines and bans can follow. The visa is **permission to travel, not a guarantee of entry** — a border officer makes the final call, so keep your supporting documents accessible when you travel.
-
-## Tourism, Visiting Family, or Business
-
-The visa may be the same, but the **supporting story** differs with your purpose. For **tourism**, show a realistic itinerary and accommodation. For **visiting family or friends**, include an **invitation letter** from your host stating your relationship, the purpose and length of your visit, and where you'll stay — with their status and, if relevant, their funds. For **business**, include letters from your India employer and the inviting organisation. Matching documents to your real purpose is what makes the application read as genuine.
-
-## A Realistic Cost Snapshot
-
-Budget beyond the visa fee: the **application fee**, any **service or biometrics charges**, a compliant **photo**, **insurance** where required, document courier or translation, and — once approved — your travel. Keep receipts for everything official. Remember the money you must *show* to prove you can afford the trip is separate from, and larger than, the fees you *pay* to apply.
-
-## A Strong Travel History Helps
-
-A clean record of previous travel is a quiet advantage. If you've held visas for the US, UK, Schengen, or other major destinations and returned home on time, include copies of those visas and stamps — they show you've complied before, which speaks directly to whether you'll return to India. First-time travellers should compensate with especially clear ties and a well-documented purpose.
-
-## After You Apply: What to Expect
-
-Once you've submitted and given any biometrics, the decision arrives through the official channel for your route. If you're approved, verify the **name, validity, and entry type** on the visa as soon as you receive it, and only then convert refundable bookings into paid ones. If you're refused, find the **specific reason**, fix that weakness (most often funds or ties), and reapply with a stronger file rather than resubmitting the same one. A refusal addressed properly often becomes an approval.
-
-## Booking and Insurance
-
-Keep your travel **refundable or flexible** until the visa is confirmed, then convert it once approved. Travel insurance is wise — and required on Schengen and some other routes — so factor it into your budget early. Keep digital and printed copies of your confirmations with your visa, since a border officer may ask to see onward travel and accommodation. Handling these logistics in advance lets you focus on the parts of the application that actually decide it: your funds and your ties to India.
-
-## First-Time Traveller? Start Early
-
-If this is your first international trip, give yourself extra runway. Build your funds history months ahead so your statements look settled rather than rushed, gather your ties evidence carefully, and read the official requirements twice so nothing surprises you. First-time applicants aren't disadvantaged, but they have no travel record to lean on, so a complete, consistent, well-presented file does the reassuring instead. Apply early and double-check every name and date against your passport.
-
-## A Quick Note on Onward Travel
-
-Carry proof of **onward or return travel** and your **accommodation** details, as immigration officers can ask for them on arrival. Keep a printed and digital copy together with your visa, along with enough accessible funds for your stay. These small habits rarely cause trouble when prepared in advance — and occasionally save a great deal of it at the border.
-
-## Common Mistakes to Avoid
-
-- **A sudden large deposit** just before applying, with no source documentation.
-- **Weak or vague ties** to India, so the officer doubts you'll return.
-- **Applying through the wrong channel** or under the wrong visa type.
-- **Booking non-refundable travel** before approval.
-- **Inconsistencies** between your form, your funds, and your stated plans.
-- **Applying too late** for the current processing time.
-
-## How to Prepare
-
-Confirm your route and requirements, build a clean multi-month funds history, gather your ties evidence, prepare a short cover letter and any invitation, and apply early through the official channel. Our [document checklist](/checklist) walks through the full set, and our [interview prep tool](/interview-prep) helps where an interview is involved.
-
-Use the [VisitPlane Visa Wizard](/wizard) to confirm requirements and the [VisitPlane document checklist](/checklist) to assemble your file. VisitPlane verifies every route against official sources.
-
-## Keep Your Documents Organised
-
-A tidy file does quiet work in your favour. Arrange your passport, photo, funds evidence, itinerary or invitation, and ties documents in a clear order, and label anything that isn't obvious. An officer who can find each piece in seconds reads you as a genuine, prepared applicant — while a jumbled bundle invites doubt even when the underlying facts are fine. Keep both a printed set and digital copies, and bring the originals of anything important to any appointment.
-
-## The Bottom Line
-
-For Indian travellers, a Vietnam visa is very achievable when you approach it methodically: confirm the right route, apply through the official channel, show genuine funds with a clear history, prove strong ties to India, and keep every detail consistent. Get those right, document them cleanly, and apply early, and you turn a daunting-looking process into a predictable approval.
-
-## Frequently Asked Questions
-
-See the FAQ section below for quick answers on who needs a visa, the fees, documents, proof of funds, and processing. The short version: Indian citizens need a Vietnam e-visa; apply through the official channel, show genuine funds and strong ties to India, keep everything consistent, and apply early — and don't book non-refundable travel until you're approved.
-
-## Sources
-
-- Vietnam — e-visa: https://evisa.gov.vn/
-- Vietnam Immigration: https://xuatnhapcanh.gov.vn/
-- Vietnam tourism: https://vietnam.travel/
-
-*VisitPlane — visa requirements, decoded in seconds. Free, accurate, always updated. Fees and rules change; always confirm current details with the Vietnam Immigration Department before applying.*
+*Sources: Vietnam Immigration Department e-visa portal ([evisa.gov.vn](https://evisa.gov.vn)); Vietnam Government news portal (en.baochinhphu.vn) on e-visa fees. Checked December 2026.*

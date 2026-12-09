@@ -13,6 +13,14 @@
  */
 
 import { affiliateTrackingUrl, isInsuranceRequired } from '@/src/lib/affiliates'
+import { ivisaOffersRoute } from '@/src/lib/ivisa-routes'
+import { COUNTRIES } from '@/lib/seo/countries'
+
+function iso3Of(name?: string): string | undefined {
+  if (!name) return undefined
+  const n = name.trim().toLowerCase()
+  return COUNTRIES.find(c => c.name.toLowerCase() === n)?.iso3
+}
 
 interface BlogTripBoxProps {
   destinationName: string
@@ -59,7 +67,23 @@ export default function BlogTripBox({
     blogSlug,
   })
 
+  // iVisa: ONLY on routes iVisa confirmed it sells (src/lib/ivisa-routes.ts).
+  // Honest framing: the official portal is always an option.
+  const passIso = iso3Of(passportCountry)
+  const destIso3 = destinationIso ?? iso3Of(destinationName)
+  const showIvisa = ivisaOffersRoute(passIso, destIso3)
+  const ivisaUrl = showIvisa
+    ? affiliateTrackingUrl('ivisa', { placement: 'blog_post', destIso: destIso3, routePassport: passIso, blogSlug })
+    : ''
+
   const cards: BoxCard[] = [
+    ...(showIvisa ? [{
+      icon: '🛂',
+      label: `Want help with your ${destinationName} application?`,
+      description: `You can apply yourself on the official government portal. iVisa is a private company (not the government): it checks your documents and supports you, for its own service fee on top of the official fee.`,
+      cta: 'Apply with iVisa →',
+      href: ivisaUrl,
+    }] : []),
     {
       icon: '🛡️',
       label: insuranceRequired
@@ -136,7 +160,6 @@ export default function BlogTripBox({
 
       <p className="mt-4 text-center text-[10px]" style={{ color: 'var(--vp-muted)' }}>
         Affiliate links — VisitPlane may earn a commission at no extra cost to you.
-        We only recommend services with ≥4★ Trustpilot ratings.
       </p>
     </div>
   )
