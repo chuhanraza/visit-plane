@@ -32,13 +32,16 @@ const EDITOR = getAuthor()
 // Curated, hand-verified for a default (Pakistani) passport perspective — the
 // default link target when geo is unknown. Photos resolved centrally via
 // <DestinationImage> (verified map + branded fallback), so no fragile per-card URLs.
+// iVisa-sellable routes (allowlist in src/lib/ivisa-routes.ts). Each card opens the
+// route page, which shows the official portal next to the optional iVisa service.
+// Fees are government fees from the linked guides — keep in sync when they change.
 const POPULAR_DESTINATIONS = [
-  { slug: 'UAE',            name: 'UAE',            flag: '🇦🇪', visa: 'eVisa',         tagline: 'City of Gold' },
-  { slug: 'Turkey',         name: 'Turkey',         flag: '🇹🇷', visa: 'eVisa',         tagline: 'Where East Meets West' },
-  { slug: 'Japan',          name: 'Japan',          flag: '🇯🇵', visa: 'Visa Required', tagline: 'Land of the Rising Sun' },
-  { slug: 'United Kingdom', name: 'United Kingdom', flag: '🇬🇧', visa: 'Visa Required', tagline: 'Historic & Iconic' },
-  { slug: 'Singapore',      name: 'Singapore',      flag: '🇸🇬', visa: 'Visa Required', tagline: 'The Lion City' },
-  { slug: 'France',         name: 'France',         flag: '🇫🇷', visa: 'Visa Required', tagline: 'Art, Culture & Romance' },
+  { slug: 'Cambodia',             name: 'Cambodia',  passport: 'Pakistan', flag: '🇰🇭', fee: 'Gov fee USD 30',           tagline: 'Angkor Wat & islands' },
+  { slug: 'Vietnam',              name: 'Vietnam',   passport: 'India',    flag: '🇻🇳', fee: 'Gov fee from USD 25',      tagline: 'Ha Long Bay & street food' },
+  { slug: 'Malaysia',             name: 'Malaysia',  passport: 'Pakistan', flag: '🇲🇾', fee: 'Apply online',             tagline: 'Kuala Lumpur & Langkawi' },
+  { slug: 'Indonesia',            name: 'Indonesia', passport: 'India',    flag: '🇮🇩', fee: 'e-VOA · IDR 500,000',      tagline: 'Bali & beyond' },
+  { slug: 'Thailand',             name: 'Thailand',  passport: 'Pakistan', flag: '🇹🇭', fee: 'Apply online',             tagline: 'Bangkok, Phuket & Krabi' },
+  { slug: 'Kenya',                name: 'Kenya',     passport: 'Bangladesh', flag: '🇰🇪', fee: 'eTA from USD 30',        tagline: 'Safari in the Maasai Mara' },
 ]
 
 const CONTINENT_DESTINATIONS: Record<string, { name: string; flag: string; visa: string }[]> = {
@@ -475,9 +478,9 @@ export default function HomePage() {
           <AnimatedSection>
             <motion.div variants={fadeUp} className="mb-10 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
               <div>
-                <p className="text-[11px] font-bold uppercase tracking-widest text-emerald-500">🔥 Trending now</p>
-                <h2 className="mt-2 text-3xl font-extrabold tracking-tight text-gray-900 sm:text-4xl">Popular Destinations</h2>
-                <p className="mt-2 max-w-md text-sm text-gray-500">Countries travelers check the most. Tap any card for a full visa breakdown.</p>
+                <p className="text-[11px] font-bold uppercase tracking-widest text-emerald-500">✈️ Apply online today</p>
+                <h2 className="mt-2 text-3xl font-extrabold tracking-tight text-gray-900 sm:text-4xl">eVisa Trips You Can Book Now</h2>
+                <p className="mt-2 max-w-md text-sm text-gray-500">No embassy queue. Apply online on the official portal — or let iVisa check your documents and file it for you.</p>
               </div>
               <Link href="/destinations" className="group inline-flex items-center gap-1.5 text-sm text-gray-400 transition hover:text-emerald-500">
                 View all <ArrowRight className="h-3.5 w-3.5 group-hover:translate-x-0.5 transition" />
@@ -486,43 +489,42 @@ export default function HomePage() {
 
             <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {POPULAR_DESTINATIONS.map((d, i) => {
-                const pill = VISA_PILL[d.visa] ?? VISA_PILL['Visa Required']
                 return (
-                  <motion.div key={d.slug} variants={fadeUp} transition={{ delay: i * 0.06 }}>
+                  <motion.div key={d.passport + d.slug} variants={fadeUp} transition={{ delay: i * 0.06 }}>
                     <Link
-                      href={`/visa/${nameToSlug(linkPassport)}/${nameToSlug(d.slug)}`}
-                      className="group flex h-full flex-col overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:border-emerald-500/40 hover:shadow-2xl hover:shadow-emerald-500/10"
+                      href={`/visa/${nameToSlug(d.passport)}/${nameToSlug(d.slug)}`}
+                      className="group flex h-full flex-col overflow-hidden rounded-3xl border border-gray-200 bg-white shadow-sm ring-1 ring-transparent transition-all duration-300 hover:-translate-y-2 hover:border-emerald-400/60 hover:shadow-2xl hover:shadow-emerald-500/20 hover:ring-emerald-400/30"
                     >
-                      {/* Image with flag + country name overlay */}
-                      <div className="relative h-44 overflow-hidden">
-                        <DestinationImage name={d.name} flag={d.flag} className="transition duration-500 group-hover:scale-105" />
-                        <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-transparent" />
-                        <div className="absolute bottom-3 left-4 right-4 flex items-center gap-2">
-                          <span className="text-2xl drop-shadow-md">{d.flag}</span>
-                          <span className="text-lg font-extrabold tracking-tight text-white drop-shadow-md">{d.name}</span>
+                      <div className="relative h-52 overflow-hidden">
+                        <DestinationImage name={d.name} flag={d.flag} className="transition duration-700 group-hover:scale-110" />
+                        <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent" />
+                        <span className="absolute left-4 top-4 inline-flex items-center gap-1.5 rounded-full bg-white/95 px-3 py-1 text-[11px] font-bold uppercase tracking-wide text-emerald-700 shadow">
+                          <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-emerald-500" /> eVisa online
+                        </span>
+                        <span className="absolute right-4 top-4 rounded-full bg-black/55 px-3 py-1 text-[11px] font-semibold text-white backdrop-blur">
+                          {d.passport} passport
+                        </span>
+                        <div className="absolute bottom-4 left-5 right-5">
+                          <div className="flex items-center gap-2">
+                            <span className="text-3xl drop-shadow-md">{d.flag}</span>
+                            <span className="text-2xl font-extrabold tracking-tight text-white drop-shadow-md">{d.name}</span>
+                          </div>
+                          <p className="mt-1 text-sm font-medium text-white/85">{d.tagline}</p>
                         </div>
                       </div>
 
-                      {/* Body */}
                       <div className="flex flex-1 flex-col gap-3 p-5">
                         <div className="flex items-center justify-between gap-2">
-                          <span className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-semibold ${pill.bg} ${pill.text}`}>
-                            <span className={`h-1.5 w-1.5 rounded-full ${pill.dot}`} />
-                            {pill.label}
-                          </span>
-                          <span className="truncate text-xs text-gray-500">{d.tagline}</span>
+                          <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-50 px-3 py-1 text-xs font-bold text-amber-700">💳 {d.fee}</span>
+                          <span className="text-xs font-medium text-gray-500">No embassy visit</span>
                         </div>
-
-                        {/* Honest trust line — VisitPlane is free info, never a paid/guaranteed service */}
                         <div className="flex items-center gap-2 rounded-lg bg-emerald-50 px-3 py-2 text-[13px] font-semibold text-emerald-700">
                           <ShieldCheck className="h-4 w-4 shrink-0" />
-                          Free official-source checklist
+                          Official portal + optional iVisa help
                         </div>
-
-                        {/* CTA — opens the full visa breakdown (no payment, no application) */}
-                        <span className="mt-auto inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#0F172A] px-4 py-3 text-sm font-semibold text-white transition group-hover:bg-emerald-600">
-                          View requirements
-                          <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5" />
+                        <span className="mt-auto inline-flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-600 px-4 py-3.5 text-sm font-bold text-white shadow-lg shadow-emerald-600/20 transition group-hover:from-emerald-500 group-hover:to-teal-500">
+                          See how to apply
+                          <ArrowRight className="h-4 w-4 transition group-hover:translate-x-1" />
                         </span>
                       </div>
                     </Link>
