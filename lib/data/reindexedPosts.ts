@@ -42,4 +42,6 @@ export const reindexedPosts: string[] = [
   'india-to-nigeria-visa-requirements-how-to-apply-2026',
   'india-to-papua-new-guinea-visa-requirements-how-to-apply-2026',
   'philippines-to-kyrgyzstan-visa-requirements-how-to-apply-2026',
+  'india-to-united-arab-emirates-visa-requirements-how-to-apply-2026',
+  'philippines-to-united-arab-emirates-visa-requirements-how-to-apply-2026',
 ]
