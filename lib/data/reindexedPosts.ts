@@ -19,4 +19,7 @@ export const reindexedPosts: string[] = [
   'india-to-tanzania-visa-requirements-how-to-apply-2026',
   'india-to-uganda-visa-requirements-how-to-apply-2026',
   'india-to-ethiopia-visa-requirements-how-to-apply-2026',
+  'india-to-laos-visa-requirements-how-to-apply-2026',
+  'india-to-zambia-visa-requirements-how-to-apply-2026',
+  'pakistan-to-bhutan-visa-requirements-how-to-apply-2026',
 ]
