@@ -8150,10 +8150,10 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'bangladesh-to-kenya-visa-requirements-how-to-apply-2026',
-    title: 'Bangladesh to Kenya Visa: Requirements & How to Apply (2026)',
-    date: '2026-06-15',
+    title: "Bangladesh to Kenya Visa: eTA Requirements & How to Apply (2026)",
+    date: '2026-12-10',
     excerpt:
-      'A complete 2026 guide for Bangladeshi travellers applying for a Kenya visa — who needs one, the requirements, fees, processing time, proof of funds, and how to apply step by step.',
+      "Bangladeshi passport holders need a Kenya Electronic Travel Authorisation (eTA) from etakenya.go.ke before they fly. The official site lists fees from USD 30, decisions within about 72 hours, and an expedited option for an extra USD 100.",
     category: 'Visa Guides',
     readTime: '11 min read',
     coverEmoji: '🇰🇪',
@@ -10836,10 +10836,10 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'india-to-indonesia-visa-requirements-how-to-apply-2026',
-    title: 'India to Indonesia Visa: Requirements & How to Apply (2026)',
-    date: '2026-06-15',
+    title: "India to Indonesia Visa: e-VOA Fee & How to Apply (2026)",
+    date: '2026-12-10',
     excerpt:
-      'A complete 2026 guide for Indian travellers applying for a Indonesia visa — who needs one, the requirements, fees, processing time, proof of funds, and how to apply step by step.',
+      "Indian passport holders can get an Indonesia e-VOA online at evisa.imigrasi.go.id. It is widely reported at IDR 500,000 for 30 days; higher tiered fees were announced in August 2026 with no start date yet.",
     category: 'Visa Guides',
     readTime: '11 min read',
     coverEmoji: '🇮🇩',
@@ -11536,10 +11536,10 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'india-to-oman-visa-requirements-how-to-apply-2026',
-    title: 'India to Oman Visa: Requirements & How to Apply (2026)',
-    date: '2026-06-15',
+    title: "India to Oman Visa: e-Visa Types, Fees & How to Apply (2026)",
+    date: '2026-12-10',
     excerpt:
-      'A complete 2026 guide for Indian travellers applying for a Oman visa — who needs one, the requirements, fees, processing time, proof of funds, and how to apply step by step.',
+      "Indian passport holders apply for an Oman tourist e-visa on the Royal Oman Police portal, evisa.rop.gov.om. Published fees start at OMR 5 for 10 days, OMR 20 for 30 days and OMR 50 for a 1-year multiple-entry visa.",
     category: 'Visa Guides',
     readTime: '11 min read',
     coverEmoji: '🇴🇲',
