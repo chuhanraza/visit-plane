@@ -1,5 +1,5 @@
 import { BY_ISO3 } from '@/lib/seo/countries'
-import { ivisaOffersRoute } from '@/src/lib/ivisa-routes'
+import { ivisaOffersRoute, IVISA_SLUG_OVERRIDES } from '@/src/lib/ivisa-routes'
 /**
  * Affiliate partner configuration for VisitPlane
  * ─────────────────────────────────────────────────────────────────────────────
@@ -276,7 +276,7 @@ export function buildAffiliateUrl(
       const dest = BY_ISO3[(opts.destIso ?? '').toUpperCase()]
       const pass = BY_ISO3[(opts.originIso ?? '').toUpperCase()]
       if (dest && pass && ivisaOffersRoute(pass.iso3, dest.iso3)) {
-        return `https://www.ivisa.com/partner/visitplane/visas/${dest.slug}/${pass.slug}`
+        return `https://www.ivisa.com/partner/visitplane/visas/${IVISA_SLUG_OVERRIDES[dest.iso3] ?? dest.slug}/${IVISA_SLUG_OVERRIDES[pass.iso3] ?? pass.slug}`
       }
       const tracking = AFFILIATE_IDS.IVISA_TRACKING_URL.trim()
       if (tracking) {
