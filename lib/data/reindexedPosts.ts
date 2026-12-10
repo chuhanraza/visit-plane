@@ -15,4 +15,8 @@ export const reindexedPosts: string[] = [
   'bangladesh-to-thailand-visa-requirements-how-to-apply-2026',
   'bangladesh-to-sri-lanka-visa-requirements-how-to-apply-2026',
   'india-to-bahrain-visa-requirements-how-to-apply-2026',
+  'india-to-uzbekistan-visa-requirements-how-to-apply-2026',
+  'india-to-tanzania-visa-requirements-how-to-apply-2026',
+  'india-to-uganda-visa-requirements-how-to-apply-2026',
+  'india-to-ethiopia-visa-requirements-how-to-apply-2026',
 ]
