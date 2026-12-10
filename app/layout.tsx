@@ -16,6 +16,11 @@ import { CONSENT_DEFAULT_SCRIPT } from "@/lib/consent";
 import { getAuthor } from "@/lib/data/authors";
 import "./globals.css";
 
+// Pages are prerendered. Without this, Next sends s-maxage=31536000 (1 year), and
+// Cloudflare keeps an old copy of the HTML for a year after every deploy.
+// 1 hour means a deploy shows up for visitors within about an hour.
+export const revalidate = 3600;
+
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
