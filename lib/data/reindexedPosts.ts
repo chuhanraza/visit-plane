@@ -35,4 +35,8 @@ export const reindexedPosts: string[] = [
   'philippines-to-sri-lanka-visa-requirements-how-to-apply-2026',
   'bangladesh-to-ethiopia-visa-requirements-how-to-apply-2026',
   'egypt-to-ethiopia-visa-requirements-how-to-apply-2026',
+  'philippines-to-uzbekistan-visa-requirements-how-to-apply-2026',
+  'philippines-to-bhutan-visa-requirements-how-to-apply-2026',
+  'bangladesh-to-moldova-visa-requirements-how-to-apply-2026',
+  'india-to-madagascar-visa-requirements-how-to-apply-2026',
 ]
