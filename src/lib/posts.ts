@@ -13945,7 +13945,7 @@ export const blogPosts: BlogPost[] = [
     title: "India to Ethiopia Visa: eVisa Fee & How to Apply (2026)",
     date: '2026-12-10',
     excerpt:
-      "Indian passport holders can get an Ethiopia tourist eVisa at evisa.gov.et. The 30-day fee was revised in 2026 to about USD 62.",
+      "Indian passport holders can get an Ethiopia tourist eVisa at evisa.gov.et. The 30-day tourist eVisa is reported at about USD 62 — confirm on the portal.",
     category: 'Visa Guides',
     readTime: '4 min read',
     coverEmoji: '🇪🇹',
