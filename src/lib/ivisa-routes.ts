@@ -42,7 +42,24 @@ export const IVISA_OFFERED_ROUTES: ReadonlySet<string> = new Set([
   'BGD>BHR', // Bahrain Tourist eVisa
   'BGD>KGZ', // Kyrgyzstan Tourist eVisa
   'BGD>TJK', // Tajikistan eVisa (+ GBAO permit option)
+  // ── Expansion 10 Dec 2026: scanned every ivisa.com/visas/<dest>/<passport>
+  // page for PK/IN/BD/NG/EG/PH and kept only paid products whose own
+  // "eligible" list includes that passport. Still excluded: visas that need a
+  // third-country visa/residence (Japan, Morocco, NZ, Turkey for IN/PH,
+  // Argentina, Israel), embassy/appointment visas (UK, Canada, Australia),
+  // Seychelles (govt warning), IND>LKA (free ETA), and Benin/Togo (no page yet).
+  'PAK>BTN', 'PAK>MYS', 'PAK>MDA', 'PAK>MDG', 'PAK>THA',
+  'IND>BHR', 'IND>ETH', 'IND>IDN', 'IND>KGZ', 'IND>LAO', 'IND>MDG', 'IND>MWI',
+  'IND>MDA', 'IND>NGA', 'IND>OMN', 'IND>PNG', 'IND>TZA', 'IND>TJK', 'IND>UGA',
+  'IND>ARE', 'IND>UZB', 'IND>ZMB',
+  'BGD>ETH', 'BGD>KEN', 'BGD>MDA', 'BGD>MYS', 'BGD>LKA', 'BGD>THA', 'BGD>TZA',
+  'EGY>ETH', 'EGY>THA',
+  'PHL>ARM', 'PHL>BHR', 'PHL>BTN', 'PHL>IND', 'PHL>KGZ', 'PHL>OMN', 'PHL>LKA',
+  'PHL>ARE', 'PHL>UZB', 'PHL>ZWE',
 ])
+
+/** iVisa URL slugs that differ from our country slugs. */
+export const IVISA_SLUG_OVERRIDES: Readonly<Record<string, string>> = { ARE: 'united-arab-emirates' }
 
 export function ivisaOffersRoute(passportIso3?: string | null, destIso3?: string | null): boolean {
   if (!passportIso3 || !destIso3) return false
