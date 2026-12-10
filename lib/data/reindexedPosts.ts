@@ -12,4 +12,7 @@ export const reindexedPosts: string[] = [
   'bangladesh-to-kenya-visa-requirements-how-to-apply-2026',
   'india-to-oman-visa-requirements-how-to-apply-2026',
   'india-to-indonesia-visa-requirements-how-to-apply-2026',
+  'bangladesh-to-thailand-visa-requirements-how-to-apply-2026',
+  'bangladesh-to-sri-lanka-visa-requirements-how-to-apply-2026',
+  'india-to-bahrain-visa-requirements-how-to-apply-2026',
 ]

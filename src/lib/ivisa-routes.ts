@@ -54,8 +54,9 @@ export const IVISA_OFFERED_ROUTES: ReadonlySet<string> = new Set([
   'IND>ARE', 'IND>UZB', 'IND>ZMB',
   'BGD>ETH', 'BGD>KEN', 'BGD>MDA', 'BGD>MYS', 'BGD>LKA', 'BGD>THA', 'BGD>TZA',
   'EGY>ETH', 'EGY>THA',
-  'PHL>ARM', 'PHL>BHR', 'PHL>BTN', 'PHL>IND', 'PHL>KGZ', 'PHL>OMN', 'PHL>LKA',
+  'PHL>ARM', 'PHL>BHR', 'PHL>BTN', 'PHL>IND', 'PHL>KGZ', 'PHL>LKA',
   'PHL>ARE', 'PHL>UZB', 'PHL>ZWE',
+  // PHL>OMN removed 10 Dec 2026: Oman made Filipinos visa-free for short tourist stays in 2026.
 ])
 
 /** iVisa URL slugs that differ from our country slugs. */

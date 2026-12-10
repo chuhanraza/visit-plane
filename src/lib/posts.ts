@@ -8290,10 +8290,10 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'bangladesh-to-sri-lanka-visa-requirements-how-to-apply-2026',
-    title: 'Bangladesh to Sri Lanka Visa: Requirements & How to Apply (2026)',
-    date: '2026-06-15',
+    title: "Bangladesh to Sri Lanka Visa: ETA Requirements & Fee (2026)",
+    date: '2026-12-10',
     excerpt:
-      'A complete 2026 guide for Bangladeshi travellers applying for a Sri Lanka visa — who needs one, the requirements, fees, processing time, proof of funds, and how to apply step by step.',
+      "Bangladeshi passport holders need a Sri Lanka ETA from eta.gov.lk. Bangladesh was not included when Sri Lanka made the tourist ETA free for 40 countries in May 2026.",
     category: 'Visa Guides',
     readTime: '11 min read',
     coverEmoji: '🇱🇰',
@@ -10996,10 +10996,10 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'bangladesh-to-thailand-visa-requirements-how-to-apply-2026',
-    title: 'Bangladesh to Thailand Visa: Requirements & How to Apply (2026)',
-    date: '2026-06-15',
+    title: "Bangladesh to Thailand Visa: e-Visa & How to Pay the Fee (2026)",
+    date: '2026-12-10',
     excerpt:
-      'A complete 2026 guide for Bangladeshi travellers applying for a Thailand visa — who needs one, the requirements, fees, processing time, proof of funds, and how to apply step by step.',
+      "Bangladeshi passport holders apply for a Thailand tourist e-visa at thaievisa.go.th. The fee is paid through the embassy's bank payment link, not on the portal. Processing takes about 10 working days.",
     category: 'Visa Guides',
     readTime: '11 min read',
     coverEmoji: '🇹🇭',
@@ -12820,10 +12820,10 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'india-to-bahrain-visa-requirements-how-to-apply-2026',
-    title: 'India to Bahrain Visa: Requirements & How to Apply (2026)',
-    date: '2026-06-15',
+    title: "India to Bahrain Visa: eVisa vs Visa on Arrival (2026)",
+    date: '2026-12-10',
     excerpt:
-      'A complete 2026 guide for Indian travellers applying for a Bahrain visa — who needs one, the requirements, fees, processing time, proof of funds, and how to apply step by step.',
+      "Indian passport holders apply for a Bahrain eVisa at evisa.gov.bh. Visa on arrival is only for Indians with a valid US, UK or Schengen visa, a US Green Card or a GCC residence permit.",
     category: 'Visa Guides',
     readTime: '11 min read',
     coverEmoji: '🇧🇭',
