@@ -26,4 +26,7 @@ export const reindexedPosts: string[] = [
   'india-to-malawi-visa-requirements-how-to-apply-2026',
   'india-to-moldova-visa-requirements-how-to-apply-2026',
   'philippines-to-zimbabwe-visa-requirements-how-to-apply-2026',
+  'pakistan-to-madagascar-visa-requirements-how-to-apply-2026',
+  'bangladesh-to-tanzania-visa-requirements-how-to-apply-2026',
+  'pakistan-to-moldova-visa-requirements-how-to-apply-2026',
 ]
