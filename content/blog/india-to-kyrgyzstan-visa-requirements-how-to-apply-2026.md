@@ -17,7 +17,7 @@ Indian passport holders need a visa for Kyrgyzstan. They apply online for an **e
 | Government fee | Shown on the portal when you apply. It depends on the visa type and length. |
 | Processing | Usually a few business days |
 
-Fees quoted by agents in Pakistan vary a lot, because their own fee is added. **The portal's price is the real government fee.**
+Fees quoted by agents in India vary a lot, because their own fee is added. **The portal's price is the real government fee.**
 
 ## Important: use the right entry point
 
