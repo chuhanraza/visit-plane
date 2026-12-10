@@ -3,6 +3,7 @@
 import { useState, useEffect } from 'react'
 import { useRouter } from 'next/navigation'
 import Link from 'next/link'
+import EvisaByPassport from '@/components/home/EvisaByPassport'
 import { getPublicClient } from '@/lib/supabase/public'
 import { motion, useInView, AnimatePresence, type Variants } from 'framer-motion'
 import { useRef } from 'react'
@@ -109,12 +110,12 @@ const CONTINENT_DESTINATIONS: Record<string, { name: string; flag: string; visa:
 
 // Proven, in-depth guides — all indexed, canonical blog routes.
 const PROVEN_ROUTES = [
-  { emoji: '✈️', title: 'Flight Itinerary for a Visa', desc: 'How to get a verifiable flight reservation for your application — safely and cheaply.', href: '/blog/flight-itinerary-for-visa-complete-guide-2026', tag: 'Most read' },
-  { emoji: '🇩🇪', title: 'Germany Job Seeker Visa', desc: 'Full requirements, eligibility and step-by-step process for the job-seeker route.', href: '/blog/germany-job-seeker-visa-complete-requirements', tag: 'Guide' },
-  { emoji: '🇦🇪', title: 'Dubai Tourist Visa', desc: 'Complete tourist-visa guide: documents, costs, validity and how to apply.', href: '/blog/dubai-tourist-visa-complete-guide-indians', tag: 'Popular' },
-  { emoji: '💰', title: 'Proof of Funds Explained', desc: 'How much money you need to show and how to document it for a visa application.', href: '/blog/proof-of-funds-visa-applications', tag: 'Essentials' },
-  { emoji: '🎫', title: 'Dummy Ticket for Visa', desc: 'What a dummy ticket is, when it’s accepted, and how to get one without overpaying.', href: '/blog/dummy-ticket-for-visa-application', tag: 'Guide' },
-  { emoji: '🛂', title: 'Flight Itinerary for Schengen', desc: 'Exactly what Schengen consulates expect for your onward/return travel proof.', href: '/blog/flight-itinerary-for-schengen-visa', tag: 'Schengen' },
+  { emoji: '🇮🇩', title: 'India → Indonesia (Bali) e-VOA', desc: 'Apply online before you fly: fee, 30-day stay and the arrival form most people forget.', href: '/blog/india-to-indonesia-visa-requirements-how-to-apply-2026', tag: 'Most read' },
+  { emoji: '🇰🇭', title: 'Pakistan → Cambodia eVisa', desc: 'USD 30 government fee, online in a few days — step by step.', href: '/blog/pakistan-to-cambodia-visa-requirements-how-to-apply-2026', tag: 'Popular' },
+  { emoji: '🇻🇳', title: 'India → Vietnam eVisa', desc: 'Official portal, fees for single and multiple entry, and how to avoid fake sites.', href: '/blog/india-to-vietnam-visa-requirements-how-to-apply-2026', tag: 'Popular' },
+  { emoji: '🇰🇪', title: 'Bangladesh → Kenya eTA', desc: 'From USD 30, decision in about 72 hours, expedited option explained.', href: '/blog/bangladesh-to-kenya-visa-requirements-how-to-apply-2026', tag: 'Guide' },
+  { emoji: '🇴🇲', title: 'India → Oman eVisa', desc: '10-day, 30-day or 1-year visa — which one to pick and what it costs.', href: '/blog/india-to-oman-visa-requirements-how-to-apply-2026', tag: 'Guide' },
+  { emoji: '🇧🇭', title: 'Pakistan → Bahrain eVisa', desc: 'Apply online at evisa.gov.bh — fee, documents and steps.', href: '/blog/pakistan-to-bahrain-visa-requirements-how-to-apply-2026', tag: 'Guide' },
 ]
 
 // Working tools only — stubs (embassy-finder, cost-calculator) deliberately excluded.
@@ -535,6 +536,9 @@ export default function HomePage() {
           </AnimatedSection>
         </div>
       </section>
+
+      {/* ── Every eVisa by passport (iVisa-sellable routes) ── */}
+      <EvisaByPassport defaultPassport={linkPassport} />
 
       {/* ────────────────────── 4. THE DIFFERENCE (problem → solution) ───────────── */}
       <DifferenceSection />

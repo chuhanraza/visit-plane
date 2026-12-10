@@ -22,7 +22,7 @@ const PROBLEMS = [
 const SOLUTIONS = [
   'One free place for every passport & destination',
   'Plain-language requirements you can act on',
-  'Checked against official government & embassy sources',
+  'Linked to official government & embassy sources',
   'Exact documents, fees & timelines, upfront',
   'Free tools — checklist, compare, passport strength & more',
 ]
