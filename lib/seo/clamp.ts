@@ -4,7 +4,10 @@ function clamp(s: string, max: number): string {
   if (t.length <= max) return t
   const cut = t.slice(0, max + 1)
   const i = cut.lastIndexOf(' ')
-  return cut.slice(0, i > 0 ? i : max).replace(/[\s,;:—–-]+$/, '')
+  return cut
+    .slice(0, i > 0 ? i : max)
+    .replace(/(\s+(for|to|and|the|of|in|a|an|from|with))+$/i, '')
+    .replace(/[\s,;:—–-]+$/, '')
 }
 
 /** SERP-safe title (≤60). */
@@ -19,7 +22,8 @@ export const clampTitle = (s: string): string => clamp(s, 60)
 export function clampDesc(s: string): string {
   const t = s.replace(/\s+/g, ' ').trim()
   if (t.length <= 155) return t
-  const sentences = t.match(/[^.!?]+[.!?]+(?=\s|$)/g) ?? []
+  // Split only at punctuation followed by a space, so "evisa.tj" stays whole.
+  const sentences = t.split(/(?<=[.!?])\s+/).filter((x) => /[.!?]$/.test(x))
   let out = ''
   for (const raw of sentences) {
     const next = (out ? out + ' ' : '') + raw.trim()

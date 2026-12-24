@@ -9,6 +9,7 @@
  *
  * ISR: revalidated every 30 days
  */
+import { visaHref } from '@/lib/seo/visaHref'
 import Link from 'next/link'
 import { clampTitle, clampDesc } from '@/lib/seo/clamp'
 import { getPublicClient } from '@/lib/supabase/public'
@@ -31,97 +32,10 @@ export const revalidate = 2592000
 // highest-value routes below skip the on-demand ISR write.
 export const dynamicParams = true
 
-// Pre-render the curated top-50 list (below) so these highest-traffic pairs
-// are static at build time — zero ISR write on every subsequent hit. This was
-// previously abandoned because a Supabase error for ANY one route would
-// throw and fail the WHOLE build (fetchLegacyVisaData threw on error; the
-// page itself threw 'Visa data temporarily unavailable' below). Fixed here
-// two ways: (1) below, each route's data is checked with its own try/catch —
-// a route that errors or has no data is silently skipped, not thrown; (2) in
-// the page component, the request-time throw is now build-phase-gated (see
-// `PHASE_PRODUCTION_BUILD` below) so even a route that slips past this check
-// can never crash the build — it just soft-404s for that one route instead.
+// No build-time prerender: one slow query during `next build` made this page call
+// notFound(), and that 404 was then cached for 30 days. Pages render on demand.
 export async function generateStaticParams() {
-  const routes = topRoutesReference()
-  const validParams: Array<{ passport: string; destination: string }> = []
-
-  for (const route of routes) {
-    try {
-      const passportCountry = BY_NATIONALITY[route.passport.toLowerCase()] ?? BY_SLUG[route.passport.toLowerCase()]
-      const destinationCountry = BY_SLUG[route.destination.toLowerCase()]
-      if (!passportCountry || !destinationCountry) continue
-
-      const [verifiedReq, legacyData] = await Promise.all([
-        fetchVisaRequirement(passportCountry.iso3, destinationCountry.iso3),
-        fetchLegacyVisaData(passportCountry.name, destinationCountry.name),
-      ])
-      if (!verifiedReq && legacyData.length === 0) continue // no renderable data — skip, don't prerender a dud
-
-      validParams.push({ passport: route.passport, destination: route.destination })
-    } catch (err) {
-      // A single route's Supabase hiccup must never take out the other ~49 —
-      // log and move on, this route just falls back to on-demand rendering.
-      console.error(`[seo/req] generateStaticParams: skipping ${route.passport}→${route.destination}`, err)
-    }
-  }
-
-  return validParams
-}
-
-// Top-50 routes list — the curated set generateStaticParams above prerenders.
-function topRoutesReference() {
-  const topRoutes: Array<{ passport: string; destination: string }> = [
-    { passport: 'pakistani',   destination: 'uae' },
-    { passport: 'pakistani',   destination: 'saudi-arabia' },
-    { passport: 'pakistani',   destination: 'turkey' },
-    { passport: 'pakistani',   destination: 'thailand' },
-    { passport: 'pakistani',   destination: 'malaysia' },
-    { passport: 'pakistani',   destination: 'united-kingdom' },
-    { passport: 'pakistani',   destination: 'germany' },
-    { passport: 'pakistani',   destination: 'united-states' },
-    { passport: 'pakistani',   destination: 'china' },
-    { passport: 'pakistani',   destination: 'qatar' },
-    { passport: 'pakistani',   destination: 'oman' },
-    { passport: 'pakistani',   destination: 'bahrain' },
-    { passport: 'indian',      destination: 'uae' },
-    { passport: 'indian',      destination: 'united-states' },
-    { passport: 'indian',      destination: 'united-kingdom' },
-    { passport: 'indian',      destination: 'germany' },
-    { passport: 'indian',      destination: 'canada' },
-    { passport: 'indian',      destination: 'australia' },
-    { passport: 'indian',      destination: 'singapore' },
-    { passport: 'indian',      destination: 'thailand' },
-    { passport: 'bangladeshi', destination: 'uae' },
-    { passport: 'bangladeshi', destination: 'saudi-arabia' },
-    { passport: 'bangladeshi', destination: 'malaysia' },
-    { passport: 'bangladeshi', destination: 'united-kingdom' },
-    { passport: 'nigerian',    destination: 'united-kingdom' },
-    { passport: 'nigerian',    destination: 'united-states' },
-    { passport: 'nigerian',    destination: 'germany' },
-    { passport: 'nigerian',    destination: 'uae' },
-    { passport: 'indonesian',  destination: 'saudi-arabia' },
-    { passport: 'indonesian',  destination: 'malaysia' },
-    { passport: 'indonesian',  destination: 'japan' },
-    { passport: 'indonesian',  destination: 'australia' },
-    { passport: 'filipino',    destination: 'japan' },
-    { passport: 'filipino',    destination: 'united-states' },
-    { passport: 'filipino',    destination: 'australia' },
-    { passport: 'filipino',    destination: 'south-korea' },
-    { passport: 'egyptian',    destination: 'saudi-arabia' },
-    { passport: 'egyptian',    destination: 'uae' },
-    { passport: 'egyptian',    destination: 'germany' },
-    { passport: 'american',    destination: 'uae' },
-    { passport: 'american',    destination: 'japan' },
-    { passport: 'british',     destination: 'uae' },
-    { passport: 'british',     destination: 'australia' },
-    { passport: 'german',      destination: 'uae' },
-    { passport: 'german',      destination: 'japan' },
-    { passport: 'canadian',    destination: 'uae' },
-    { passport: 'kenyan',      destination: 'uae' },
-    { passport: 'ethiopian',   destination: 'uae' },
-    { passport: 'south-african', destination: 'uae' },
-  ]
-  return topRoutes
+  return []
 }
 
 // ── Supabase ─────────────────────────────────────────────────────────────────────
@@ -945,11 +859,10 @@ export default async function Template1Page({
                 <div className="space-y-1.5">
                   {relatedRoutes.samePassport.map(dest => {
                     const destCountry = COUNTRIES.find(c => c.name.toLowerCase() === dest.toLowerCase())
-                    const destSlug    = destCountry?.slug ?? dest.toLowerCase().replace(/\s+/g, '-')
                     return (
                       <Link
                         key={dest}
-                        href={`/visa-requirements-for-${passportSlug}-citizens-to-${destSlug}`}
+                        href={visaHref(passportName, dest)}
                         className="flex items-center gap-2 text-sm text-gray-600 hover:text-teal-600 hover:bg-teal-50 rounded-lg px-2 py-1.5 transition-colors"
                       >
                         <span>{destCountry?.flag ?? '🌍'}</span>
@@ -968,11 +881,10 @@ export default async function Template1Page({
                 <div className="space-y-1.5">
                   {relatedRoutes.sameDestination.map(passport => {
                     const ppCountry  = COUNTRIES.find(c => c.name.toLowerCase() === passport.toLowerCase())
-                    const ppNat      = ppCountry?.nationality ?? passport.toLowerCase().replace(/\s+/g, '-')
                     return (
                       <Link
                         key={passport}
-                        href={`/visa-requirements-for-${ppNat}-citizens-to-${destinationSlug}`}
+                        href={visaHref(passport, destinationName)}
                         className="flex items-center gap-2 text-sm text-gray-600 hover:text-teal-600 hover:bg-teal-50 rounded-lg px-2 py-1.5 transition-colors"
                       >
                         <span>{ppCountry?.flag ?? '🌍'}</span>

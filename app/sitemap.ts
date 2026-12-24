@@ -206,31 +206,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
     // ── NEW programmatic SEO templates (from lib/seo/countries.ts) ────────────
 
-    // Template 1: /visa-requirements-for-{nationality}-citizens-to-{destination}
-    // Priority scaled by traffic potential (high-traffic passport+dest combos get 0.95)
-    const template1Pages: MetadataRoute.Sitemap = TOP_50_ROUTES.flatMap(([passportIso, destIso]) => {
-      const pp   = BY_ISO3[passportIso]
-      const dest = BY_ISO3[destIso]
-      if (!pp || !dest) return []
-      return [{
-        url:             `${base}/visa-requirements-for-${pp.nationality}-citizens-to-${dest.slug}`,
-        lastModified:    LASTMOD,
-      }]
-    })
-
-    // Template 1: full matrix from seo_page_content (published pages only)
-    const { data: publishedT1 } = await supabase
-      .from('seo_page_content')
-      .select('url_slug, updated_at')
-      .eq('template', 'template1')
-      .eq('published', true)
-      .order('updated_at', { ascending: false })
-      .limit(20000)
-
-    const template1Full: MetadataRoute.Sitemap = (publishedT1 ?? []).map((row) => ({
-      url:             `${base}/${row.url_slug}`,
-      lastModified:    new Date(row.updated_at),
-    }))
+    // Template 1 (/visa-requirements-for-x-citizens-to-y) is left out on purpose:
+    // those pages canonicalise to /visa/{passport}/{destination}, listed below.
 
     // T2/T3 pages notFound() when the passport has zero `destinations` rows, so
     // only emit them for passports that actually have data — same match the
@@ -300,8 +277,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     // Deduplicate by URL
     const allPages = [
       ...staticPages,
-      ...template1Pages,
-      ...template1Full,
       ...template2Pages,
       ...template3Pages,
       ...template4Pages,

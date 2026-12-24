@@ -319,7 +319,7 @@ export default function DestinationsClient() {
                     return (
                       <Link
                         key={name}
-                        href={`/visa/${encodeURIComponent(passport)}/${encodeURIComponent(name)}`}
+                        href={name === passport ? `/destinations/${encodeURIComponent(name)}` : `/visa/${encodeURIComponent(passport)}/${encodeURIComponent(name)}`}
                         className="flex items-center gap-2 rounded-xl border border-gray-200 bg-white px-4 py-2.5 text-sm font-medium hover:border-emerald-500/40 hover:shadow transition"
                       >
                         <span>{c.flag}</span>
