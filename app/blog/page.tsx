@@ -3,14 +3,15 @@ import type { Metadata } from 'next'
 import type { ReactNode } from 'react'
 import { blogPosts, getAllCategories, toSlug, type BlogPost } from '@/src/lib/posts'
 import { getBlogCardImage, CATEGORY_COLORS } from '@/utils/blogPhotos'
+import { searchTitle } from '@/lib/seo/searchTitle'
 import BlogBreadcrumb from '@/components/blog/BlogBreadcrumb'
 import BlogEmailCapture from '@/components/blog/BlogEmailCapture'
 import RouteSearchBar from '@/components/blog/RouteSearchBar'
 
 export const metadata: Metadata = {
-  title: 'Visa Blog — Expert Guides for Every Route | VisitPlane',
+  title: 'Visa Guides 2026: Fees, Processing Times, Visa-Free Lists',
   description:
-    'Expert visa guides for Pakistani and Indian travelers. Schengen, Dubai, UK, Canada, Australia, Germany, Japan, USA, and more. Updated 2026.',
+    'Visa fee, processing time, eVisa and visa-free guides for Pakistani, Indian, Nigerian, Filipino and Sri Lankan travellers.',
   alternates: {
     canonical: 'https://www.visitplane.com/blog',
   },
@@ -69,7 +70,7 @@ function FeaturedCard({ post }: { post: BlogPost }) {
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={getBlogCardImage(post.slug)}
-          alt={post.title}
+          alt={searchTitle(post.slug, post.title)}
           width={1200}
           height={514}
           fetchPriority="high"
@@ -94,7 +95,7 @@ function FeaturedCard({ post }: { post: BlogPost }) {
           {post.coverEmoji} {post.passportCountry} → {post.destinationCountry}
         </p>
         <h2 className="text-xl font-extrabold leading-tight text-white drop-shadow sm:text-2xl lg:text-3xl line-clamp-2">
-          {post.title}
+          {searchTitle(post.slug, post.title)}
         </h2>
         <p className="mt-2 hidden max-w-2xl text-sm leading-relaxed text-white/75 line-clamp-2 sm:block">
           {post.excerpt}
@@ -124,7 +125,7 @@ function IndexPostCard({ post }: { post: BlogPost }) {
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={getBlogCardImage(post.slug)}
-          alt={post.title}
+          alt={searchTitle(post.slug, post.title)}
           width={800}
           height={600}
           loading="lazy"
@@ -145,7 +146,7 @@ function IndexPostCard({ post }: { post: BlogPost }) {
           {post.coverEmoji} {post.passportCountry} → {post.destinationCountry}
         </p>
         <h2 className="text-base font-bold leading-snug transition line-clamp-2" style={{ color: 'var(--vp-ink)' }}>
-          {post.title}
+          {searchTitle(post.slug, post.title)}
         </h2>
         <p className="flex-1 text-sm leading-relaxed line-clamp-2" style={{ color: 'var(--vp-muted)' }}>
           {post.excerpt}
