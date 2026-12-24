@@ -9,7 +9,7 @@ coverEmoji: "🇦🇪"
 
 ## Quick Answer
 
-Nigerian passport holders **need a visa before travelling to Dubai** — there is no visa-free entry and no visa-on-arrival for Nigerians. Crucially, Nigerians cannot simply fill in a public UAE tourist eVisa form themselves: applications go through a **sponsor** — an airline (Emirates, flydubai, Air Arabia), a hotel, a licensed UAE travel agency, or a UAE resident host. A 30-day tourist visa is commonly around **AED 350 (~USD 95 / roughly NGN 145,000 at mid-2026 rates)** and a 60-day around **AED 650 (~USD 175 / roughly NGN 270,000)**, plus service charges. Processing usually takes **3–7 working days**, longer if a security check applies. Check your route on the [Nigeria to UAE visa page](/visa/Nigeria/United%20Arab%20Emirates) and confirm final pricing with your sponsor before paying.
+Nigerian passport holders **need a visa before travelling to Dubai** — there is no visa-free entry and no visa-on-arrival for Nigerians. Crucially, Nigerians cannot simply fill in a public UAE tourist eVisa form themselves: applications go through a **sponsor** — an airline (Emirates, flydubai, Air Arabia), a hotel, a licensed UAE travel agency, or a UAE resident host. A 30-day tourist visa is commonly around **AED 350 (~USD 95 / roughly NGN 145,000 at mid-2026 rates)** and a 60-day around **AED 650 (~USD 175 / roughly NGN 270,000)**, plus service charges. Processing usually takes **3–7 working days**, longer if a security check applies. Check your route on the [Nigeria to UAE visa page](/visa/Nigeria/UAE) and confirm final pricing with your sponsor before paying.
 
 **Related on VisitPlane:** [Nigeria to UAE visa requirements](/blog/nigeria-to-uae-visa-requirements-2026) · [Cheapest visas from a Nigerian passport](/cheapest-visas-from-nigerian-passport) · [Visa-free countries for Nigerian passport holders](/visa-free-countries-for-nigerian-passport)
 
@@ -101,7 +101,7 @@ Two practical extras: travel medical insurance is strongly advisable for the UAE
 
 ## Before You Book: Verify Officially
 
-This guide is honest planning help, not a guarantee. UAE visa rules, fees and screening practices for Nigerian applicants have changed several times in recent years and can change again with little notice. Before paying anyone, confirm current requirements on the official UAE government portal and with your chosen sponsor, and run your route through our [Visa Wizard](/wizard) and the [Nigeria to UAE page](/visa/Nigeria/United%20Arab%20Emirates) for a fast starting point. If any detail here conflicts with what GDRFA, ICP or your airline tells you today, the official source wins.
+This guide is honest planning help, not a guarantee. UAE visa rules, fees and screening practices for Nigerian applicants have changed several times in recent years and can change again with little notice. Before paying anyone, confirm current requirements on the official UAE government portal and with your chosen sponsor, and run your route through our [Visa Wizard](/wizard) and the [Nigeria to UAE page](/visa/Nigeria/UAE) for a fast starting point. If any detail here conflicts with what GDRFA, ICP or your airline tells you today, the official source wins.
 
 ## Sources
 
