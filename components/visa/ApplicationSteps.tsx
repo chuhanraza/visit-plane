@@ -143,8 +143,10 @@ function resolveSteps(record: VisaRecord, passportName: string, destinationName:
     {
       num: 4,
       emoji: '💳',
-      title: feeResolved ? `Pay ${feeDisplay} visa fee` : 'Pay visa fee',
-      summary: feeResolved
+      title: feeResolved === 'Free' ? 'No government visa fee' : feeResolved ? `Pay ${feeDisplay} visa fee` : 'Pay visa fee',
+      summary: feeResolved === 'Free'
+        ? 'The official application is free of charge'
+        : feeResolved
         ? `Pay ${feeDisplay} by credit or debit card through the official portal`
         : 'Pay the required fee by credit or debit card through the official portal (see fee at portal)',
       detail: 'Only pay through the official government portal. Third-party services may charge extra fees. Save your payment receipt.',
