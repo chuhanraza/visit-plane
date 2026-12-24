@@ -1,6 +1,21 @@
 // @ts-check
 import createNextIntlPlugin from 'next-intl/plugin';
 import { blogRedirects } from './lib/data/blogRedirects.mjs';
+import dns from 'node:dns';
+import net from 'node:net';
+
+// The mini PC has no working IPv6 route, but Google/Supabase hosts return AAAA
+// records. Node then tries IPv6 first and times out: `next build` fails with
+// "Failed to fetch Geist from Google Fonts" (24 Dec 2026) and runtime fetches stall.
+// Force IPv4 here (also for build workers via NODE_OPTIONS).
+dns.setDefaultResultOrder('ipv4first');
+net.setDefaultAutoSelectionFamily(false);
+{
+  const flags = ['--dns-result-order=ipv4first', '--no-network-family-autoselection'];
+  const cur = process.env.NODE_OPTIONS || '';
+  const missing = flags.filter((f) => !cur.includes(f));
+  if (missing.length) process.env.NODE_OPTIONS = (cur + ' ' + missing.join(' ')).trim();
+}
 
 const withNextIntl = createNextIntlPlugin('./i18n.ts');
 
