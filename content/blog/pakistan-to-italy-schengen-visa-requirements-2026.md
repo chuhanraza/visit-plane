@@ -155,6 +155,6 @@ See the FAQ section below for quick answers on the fee, processing time, insuran
 
 - VFS Global — Italy visa applications, Pakistan: https://visa.vfsglobal.com/pak/en/ita
 - Italian Ministry of Foreign Affairs — Visa for Italy: https://vistoperitalia.esteri.it/home/en
-- European Union — Schengen visa & short-stay rules: https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa/visa-policy_en
+- European Union — Schengen visa & short-stay rules: https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/eu-visa-policy_en
 
 *VisitPlane — visa requirements, decoded in seconds. Free, accurate, always updated. Fees and processing times can change; always confirm with the Italian mission or VFS Global before applying.*
