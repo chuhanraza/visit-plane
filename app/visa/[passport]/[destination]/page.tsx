@@ -7,7 +7,7 @@ import { hasConflictingStatus } from '@/lib/visa/detectConflict'
 import VisaPageClient, { type VisaRecord } from './VisaPageClient'
 import IvisaChoiceBox from '@/components/affiliate/IvisaChoiceBox'
 import { ivisaOffersRoute } from '@/src/lib/ivisa-routes'
-import { BY_NAME, OFFICIAL_VISA_PORTALS } from '@/lib/seo/countries'
+import { BY_NAME, BY_SLUG, OFFICIAL_VISA_PORTALS } from '@/lib/seo/countries'
 
 // Sourced row for the iVisa choice box (allowlisted routes only).
 async function fetchIvisaChoice(passportName: string, destinationName: string) {
@@ -293,6 +293,22 @@ export async function generateMetadata({
   }
 }
 
+// Inbound links (older templates, other sites, Google's own crawl history) often use
+// lowercase hyphenated slugs ("south-africa", "north-macedonia") or double-encoded
+// names ("San%2520Marino"). Those never match the `destinations` rows, so they
+// 404ed. Resolve them to the canonical country name; the page then 308s to it.
+function cleanName(raw: string): string {
+  let n = raw
+  try { if (n.includes('%')) n = decodeURIComponent(n) } catch { /* keep as is */ }
+  return n
+}
+function canonicalCountryName(name: string): string | null {
+  const key = name.trim().toLowerCase()
+  if (BY_NAME[key]) return null // already a real country name
+  const hit = BY_SLUG[key]
+  return hit ? hit.name : null
+}
+
 // ─── Page ──────────────────────────────────────────────────────────────────────
 export default async function VisaResultPage({
   params,
@@ -301,8 +317,17 @@ export default async function VisaResultPage({
 }) {
   const { passport: passportSlug, destination: destinationSlug } = await params
 
-  const passportName    = decodeURIComponent(passportSlug)
-  const destinationName = decodeURIComponent(destinationSlug)
+  const rawPassport    = decodeURIComponent(passportSlug)
+  const rawDestination = decodeURIComponent(destinationSlug)
+  const passportName    = cleanName(rawPassport)
+  const destinationName = cleanName(rawDestination)
+
+  // Slug-style or double-encoded URL → permanent redirect to the canonical spelling.
+  const fixedPassport    = canonicalCountryName(passportName)
+  const fixedDestination = canonicalCountryName(destinationName)
+  if (fixedPassport || fixedDestination || passportName !== rawPassport || destinationName !== rawDestination) {
+    permanentRedirect(`/visa/${encodeURIComponent(fixedPassport ?? passportName)}/${encodeURIComponent(fixedDestination ?? destinationName)}`)
+  }
   const ivisaChoice = await fetchIvisaChoice(passportName, destinationName)
 
   // ── Soft-404 guard ───────────────────────────────────────────────────────────
@@ -322,8 +347,13 @@ export default async function VisaResultPage({
     visaResult = await fetchVisaTypesResult(passportName, destinationName)
   } catch (err) {
     console.error('[VisaResultPage] visa fetch error for', passportName, '→', destinationName, err)
-    // Transient fetch failure: treat as not-ok so we render gracefully at HTTP 200.
     visaResult = { ok: false, rows: [] }
+  }
+  // Transient data failure: do NOT render a thin page. ISR would cache it as a
+  // 200 for 30 days (Google then files it under "crawled, not indexed").
+  // Throwing returns an uncached 5xx so the next visit or crawl retries cleanly.
+  if (!visaResult.ok) {
+    throw new Error('visa data temporarily unavailable: ' + passportName + ' -> ' + destinationName)
   }
   if (visaResult.ok && visaResult.rows.length === 0) {
     notFound() // real 404 — invalid pair / no visa record exists for this route

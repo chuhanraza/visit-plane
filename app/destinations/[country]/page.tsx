@@ -9,7 +9,13 @@ import { COUNTRIES } from '@/lib/seo/countries'
 // ─── Helpers ──────────────────────────────────────────────────────────────────
 
 function findCountry(slug: string) {
-  const decoded = decodeURIComponent(slug)
+  let decoded = decodeURIComponent(slug)
+  // Tolerate double-encoded names ("San%2520Marino") and lowercase hyphen slugs
+  // ("costa-rica", "czech-republic"); the canonical tag still points at the real name.
+  try { if (decoded.includes('%')) decoded = decodeURIComponent(decoded) } catch { /* keep */ }
+  const spaced = decoded.replace(/-/g, ' ')
+  const exact = ALL_COUNTRIES.find((c) => c.name.toLowerCase() === spaced.toLowerCase())
+  if (exact && decoded.toLowerCase() !== exact.name.toLowerCase()) return exact
   // Match by name (case-insensitive) or alt terms
   return (
     ALL_COUNTRIES.find((c) => c.name.toLowerCase() === decoded.toLowerCase()) ??
