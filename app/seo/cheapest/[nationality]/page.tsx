@@ -42,7 +42,8 @@ function parsePrice(pricing: string | null): number {
   const lower = pricing.toLowerCase()
   if (/free|no visa|visa.free/i.test(lower) || lower === '0') return 0
   const m = pricing.match(/[\d.]+/)
-  return m ? parseFloat(m[0]) : Infinity
+  // Compare in US dollars: 1 BHD is pegged at $2.65.
+  return m ? parseFloat(m[0]) * (/^BHD/i.test(pricing) ? 2.65 : 1) : Infinity
 }
 
 async function getCheapestDestinations(passportCountry: string) {
