@@ -100,7 +100,7 @@ const PAIRS: Record<string, PairData> = {
   'Pakistan|Malaysia': { visaType: 'visa_free', costUSD: null, maxStayDays: 30, processingDays: 'No visa needed', leadTimeDays: 0 },
   'Pakistan|Thailand': { visaType: 'visa_on_arrival', costUSD: 35, maxStayDays: 15, processingDays: 'On arrival', leadTimeDays: 0 },
   'Pakistan|Maldives': { visaType: 'visa_on_arrival', costUSD: null, maxStayDays: 30, processingDays: 'On arrival (free)', leadTimeDays: 0 },
-  'Pakistan|Sri Lanka': { visaType: 'evisa', costUSD: 20, maxStayDays: 30, processingDays: '2-3 business days', applyUrl: 'https://www.eta.gov.lk', leadTimeDays: 7 },
+  'Pakistan|Sri Lanka': { visaType: 'evisa', costUSD: null, maxStayDays: 30, processingDays: '2-3 business days', applyUrl: 'https://www.eta.gov.lk', leadTimeDays: 7 },
   'Pakistan|Egypt': { visaType: 'visa_on_arrival', costUSD: 25, maxStayDays: 30, processingDays: 'On arrival', leadTimeDays: 0 },
   'Pakistan|Jordan': { visaType: 'visa_on_arrival', costUSD: 40, maxStayDays: 30, processingDays: 'On arrival', leadTimeDays: 0 },
   'Pakistan|China': { visaType: 'visa_free', costUSD: null, maxStayDays: 15, processingDays: 'No visa (15-day policy)', leadTimeDays: 0, notes: 'Pakistan is included in China\'s 15-day visa-free pilot' },
@@ -132,7 +132,7 @@ const PAIRS: Record<string, PairData> = {
   'India|Malaysia': Date.now() < Date.UTC(2027, 0, 1)
     ? { visaType: 'visa_free', costUSD: null, maxStayDays: 30, processingDays: 'No visa needed', leadTimeDays: 0 }
     : { visaType: 'evisa', costUSD: null, maxStayDays: 30, processingDays: 'Check MyVISA', leadTimeDays: 7 },
-  'India|Sri Lanka': { visaType: 'evisa', costUSD: 20, maxStayDays: 30, processingDays: '2-3 business days', applyUrl: 'https://www.eta.gov.lk', leadTimeDays: 7 },
+  'India|Sri Lanka': { visaType: 'evisa', costUSD: null, maxStayDays: 30, processingDays: '2-3 business days', applyUrl: 'https://www.eta.gov.lk', leadTimeDays: 7 },
   'India|Maldives': { visaType: 'visa_on_arrival', costUSD: null, maxStayDays: 30, processingDays: 'On arrival (free)', leadTimeDays: 0 },
   'India|Turkey': { visaType: 'evisa', costUSD: 55, maxStayDays: 90, processingDays: '3-5 business days', applyUrl: 'https://www.evisa.gov.tr', leadTimeDays: 14 },
   'India|United Kingdom': { visaType: 'visa_required', costUSD: 145, maxStayDays: 180, processingDays: '15-20 business days', applyUrl: 'https://www.gov.uk/apply-uk-visa', leadTimeDays: 30 },
@@ -207,7 +207,7 @@ const PAIRS: Record<string, PairData> = {
   'United States|India': { visaType: 'evisa', costUSD: 25, maxStayDays: 60, processingDays: '3-5 business days', applyUrl: 'https://indianvisaonline.gov.in', leadTimeDays: 7 },
   'United States|Turkey': { visaType: 'evisa', costUSD: 55, maxStayDays: 90, processingDays: '3-5 business days', applyUrl: 'https://www.evisa.gov.tr', leadTimeDays: 7 },
   'United States|Vietnam': { visaType: 'evisa', costUSD: 25, maxStayDays: 90, processingDays: '3-5 business days', applyUrl: 'https://evisa.xuatnhapcanh.gov.vn', leadTimeDays: 7 },
-  'United States|Sri Lanka': { visaType: 'evisa', costUSD: 20, maxStayDays: 30, processingDays: '2-3 business days', applyUrl: 'https://www.eta.gov.lk', leadTimeDays: 7 },
+  'United States|Sri Lanka': { visaType: 'evisa', costUSD: null, maxStayDays: 30, processingDays: '2-3 business days', applyUrl: 'https://www.eta.gov.lk', leadTimeDays: 7 },
   'United States|Mexico': { visaType: 'visa_free', costUSD: null, maxStayDays: 180, processingDays: 'No visa needed', leadTimeDays: 0 },
   'United States|South Korea': { visaType: 'visa_free', costUSD: null, maxStayDays: 90, processingDays: 'No visa needed', leadTimeDays: 0 },
   'United States|Singapore': { visaType: 'visa_free', costUSD: null, maxStayDays: 90, processingDays: 'No visa needed', leadTimeDays: 0 },
