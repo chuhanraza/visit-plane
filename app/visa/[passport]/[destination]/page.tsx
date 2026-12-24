@@ -39,13 +39,14 @@ async function fetchIvisaChoice(passportName: string, destinationName: string) {
 function withVerified(rows: VisaRecord[], v: Awaited<ReturnType<typeof fetchIvisaChoice>>): VisaRecord[] {
   if (!v) return rows
   const usd = /^USD (.+)$/.exec(v.fee)
-  const price = v.fee.startsWith('the fee') ? null : usd ? `$${usd[1]}` : v.fee
+  // No sourced fee: never show the unverified number next to an apply button.
+  const price = v.fee.startsWith('the fee') ? 'See official portal' : usd ? `$${usd[1]}` : v.fee
   return rows.map((r) => {
     const type = String(r.visa_type ?? r.type ?? '')
     if (/work|student|study|residen|diplomat|business/i.test(type)) return r
     return {
       ...r,
-      ...(price ? { price, fee: price, cost: price } : {}),
+      price, fee: price, cost: price,
       ...(v.online && !/evisa|e-visa|electronic/i.test(type) ? { visa_type: 'eVisa: apply online before travel' } : {}),
     }
   })
@@ -284,7 +285,7 @@ export async function generateMetadata({
   const primary = withVerified(data, await fetchIvisaChoice(passportName, destinationName))[0]
   const visaType   = primary?.visa_type ?? primary?.type ?? 'visa'
   const fee        = (primary?.price ?? primary?.fee ?? primary?.cost ?? '').toString().trim()
-  const feeText    = fee && !/n\/a|contact/i.test(fee) ? ` · Fee: ${/^\d/.test(fee) ? `$${fee}` : fee}` : ''
+  const feeText    = fee && !/n\/a|contact|official/i.test(fee) ? ` · Fee: ${/^\d/.test(fee) ? `$${fee}` : fee}` : ''
   const processing = (primary?.processing_time ?? '').toString().trim()
   const procText   = processing ? ` · Processing: ${processing}` : ''
 
@@ -458,7 +459,7 @@ export default async function VisaResultPage({
     name: `How to Apply for a ${destinationName} Visa as a ${passportName} Passport Holder`,
     description: `Step-by-step guide for ${passportName} citizens to obtain a ${destinationName} visa`,
     totalTime: primaryVisa?.processing_time ? `P${primaryVisa.processing_time.match(/\d+/)?.[0] ?? 7}D` : 'P7D',
-    estimatedCost: primaryVisa?.price ?? primaryVisa?.fee ?? primaryVisa?.cost
+    estimatedCost: /\d/.test(String(primaryVisa?.price ?? primaryVisa?.fee ?? primaryVisa?.cost ?? ''))
       ? {
           '@type': 'MonetaryAmount',
           currency: /^[A-Z]{3}\b/.exec(String(primaryVisa.price ?? primaryVisa.fee ?? primaryVisa.cost))?.[0] ?? 'USD',
@@ -513,7 +514,7 @@ export default async function VisaResultPage({
         name: `What is the ${destinationName} visa fee for ${passportName} passport holders?`,
         acceptedAnswer: {
           '@type': 'Answer',
-          text: (primaryVisa?.price ?? primaryVisa?.fee ?? primaryVisa?.cost)
+          text: /\d|free/i.test(String(primaryVisa?.price ?? primaryVisa?.fee ?? primaryVisa?.cost ?? ''))
             ? `The visa fee for ${passportName} citizens visiting ${destinationName} is approximately ${primaryVisa.price ?? primaryVisa.fee ?? primaryVisa.cost}. Additional service fees may apply.`
             : `Visa fees vary. Check the official embassy or immigration authority of ${destinationName} for the current fee schedule.`,
         },
