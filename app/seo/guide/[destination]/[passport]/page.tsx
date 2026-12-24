@@ -721,7 +721,7 @@ export default async function Template4Page({
               <div className="space-y-1.5">
                 {[
                   { href: `/visa-requirements-for-${passportCountry.nationality}-citizens-to-${destinationSlug}`, label: '📋 Full Requirements' },
-                  { href: `/${passportCountry.nationality}-to-${destinationSlug}-visa-requirements`, label: '🔍 Quick Visa Check' },
+                  { href: `/${passportCountry.slug}-to-${destinationSlug}-visa-requirements`, label: '🔍 Quick Visa Check' },
                   { href: `/visa-free-countries-for-${passportCountry.nationality}-passport`, label: `🌍 Visa-Free Countries` },
                   { href: `/cheapest-visas-from-${passportCountry.nationality}-passport`, label: '💰 Cheapest Visas' },
                   { href: '/checklist', label: '✅ Document Checklist' },
