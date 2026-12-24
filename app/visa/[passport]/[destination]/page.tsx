@@ -22,7 +22,9 @@ async function fetchIvisaChoice(passportName: string, destinationName: string) {
       .eq('passport_iso', p.iso3).eq('destination_iso', d.iso3).eq('purpose', 'tourist')
       .maybeSingle()
     if (!data || !(data.official_sources?.length > 0)) return null
-    const portalUrl = data.application_url ?? OFFICIAL_VISA_PORTALS[d.iso3]?.url
+    // evisa.zambiaimmigration.gov.zm no longer resolves (checked 25 Dec 2026).
+    const portalUrl = (data.application_url ?? OFFICIAL_VISA_PORTALS[d.iso3]?.url)
+      ?.replace('//evisa.zambiaimmigration.gov.zm', '//eservices.zambiaimmigration.gov.zm')
     if (!portalUrl) return null
     const fee = data.fee_is_free ? 'Free'
       : data.fee_amount && data.fee_currency ? `${data.fee_currency} ${data.fee_amount}`
