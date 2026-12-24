@@ -164,7 +164,7 @@ Alternatively, do a "visa run" — exit Turkey briefly (e.g., to Greece or Georg
 ## Related Visa Resources
 
 - [Pakistan to Turkey Visa Requirements — Full Details](/visa/Pakistan/Turkey)
-- [Pakistan to UAE Visa Requirements](/visa/Pakistan/United%20Arab%20Emirates)
+- [Pakistan to UAE Visa Requirements](/visa/Pakistan/UAE)
 - [All Visa Requirements for Pakistani Citizens](/visa-requirements-for-pakistani-citizens)
 - [Cheapest Visa Destinations from Pakistan](/cheapest-visa-from-pakistani-passport)
 
