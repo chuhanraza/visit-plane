@@ -34,15 +34,15 @@ const PORTALS: Record<string, OfficialPortal> = {
   // ── Schengen / wider Europe ────────────────────────────────────────────────
   'germany':     { url: 'https://www.auswaertiges-amt.de/en/visa-service', label: 'German Federal Foreign Office — Visa Service' },
   'france':      { url: 'https://france-visas.gouv.fr/en/', label: 'France-Visas — Official Visa Website' },
-  'italy':       { url: 'https://vistoperitalia.esteri.it/home/en', label: 'Italy — Ministry of Foreign Affairs Visa Portal' },
-  'spain':       { url: 'https://www.exteriores.gob.es/en/ServiciosAlCiudadano/Paginas/Visados.aspx', label: 'Spain — Ministry of Foreign Affairs (Visas)' },
+  'italy':       { url: 'https://vistoperitalia.esteri.it/', label: 'Italy — Ministry of Foreign Affairs Visa Portal' },
+  'spain':       { url: 'https://www.exteriores.gob.es/en/ServiciosAlCiudadano/Paginas/Servicios-consulares.aspx', label: 'Spain — Ministry of Foreign Affairs (Visas)' },
   'netherlands': { url: 'https://www.netherlandsworldwide.nl/visa-the-netherlands', label: 'Government of the Netherlands — Visa Information' },
-  'switzerland': { url: 'https://www.sem.admin.ch/sem/en/home/themen/einreise.html', label: 'State Secretariat for Migration (SEM) — Entry to Switzerland' },
+  'switzerland': { url: 'https://www.sem.admin.ch/en/entering-switzerland', label: 'State Secretariat for Migration (SEM) — Entry to Switzerland' },
   'sweden':      { url: 'https://www.migrationsverket.se/English.html', label: 'Swedish Migration Agency' },
   'norway':      { url: 'https://www.udi.no/en/', label: 'Norwegian Directorate of Immigration (UDI)' },
   'denmark':     { url: 'https://www.nyidanmark.dk/en-GB', label: 'New to Denmark — Danish Immigration Service' },
   'finland':     { url: 'https://migri.fi/en/home', label: 'Finnish Immigration Service (Migri)' },
-  'austria':     { url: 'https://www.bmeia.gv.at/en/travel-stay/entry-and-residence-in-austria', label: 'Austria — Federal Ministry for European & International Affairs' },
+  'austria':     { url: 'https://www.bmeia.gv.at/en/travel-stay/entrance-and-residence-in-austria/', label: 'Austria — Federal Ministry for European & International Affairs' },
   'portugal':    { url: 'https://vistos.mne.gov.pt/en/', label: 'Portugal — Ministry of Foreign Affairs Visa Portal' },
 
   // ── Middle East / Gulf ─────────────────────────────────────────────────────
