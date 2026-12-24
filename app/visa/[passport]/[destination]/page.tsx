@@ -461,7 +461,7 @@ export default async function VisaResultPage({
     estimatedCost: primaryVisa?.price ?? primaryVisa?.fee ?? primaryVisa?.cost
       ? {
           '@type': 'MonetaryAmount',
-          currency: 'USD',
+          currency: /^[A-Z]{3}\b/.exec(String(primaryVisa.price ?? primaryVisa.fee ?? primaryVisa.cost))?.[0] ?? 'USD',
           value: (primaryVisa.price ?? primaryVisa.fee ?? primaryVisa.cost ?? '').toString().replace(/[^0-9.]/g, ''),
         }
       : undefined,

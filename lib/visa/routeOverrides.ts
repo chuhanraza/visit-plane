@@ -20,15 +20,23 @@ const FEE_FREE: Record<string, string> = Object.fromEntries(
   LKA_FREE_ETA.map((p) => [`${p}|Sri Lanka`.toLowerCase(), 'eVisa (ETA) required: apply online before travel']),
 )
 
+// bahrain.bh service page (two-week single-entry eVisa: 9 BD visa + 4 BD
+// application), checked 25 Dec 2026.
+const BAHRAIN_FEE: Record<string, string> = Object.fromEntries(
+  ['Pakistan', 'India', 'Bangladesh', 'Philippines'].map((p) => [`${p}|Bahrain`.toLowerCase(), 'BHD 13']),
+)
+
 const NON_TOURIST = /work|student|study|residen|official|diplomat|business/i
 
 export function applyRouteOverride<T extends Row>(passport: string, destination: string, rows: T[]): T[] {
   const key = `${passport}|${destination}`.toLowerCase()
   const visaType = OVERRIDES[key]
   const freeType = FEE_FREE[key]
-  if (!visaType && !freeType) return rows
+  const fixedFee = BAHRAIN_FEE[key]
+  if (!visaType && !freeType && !fixedFee) return rows
   return rows.map((r) => {
     if (NON_TOURIST.test(`${r.visa_type ?? r.type ?? ''}`)) return r
+    if (fixedFee) return { ...r, price: fixedFee, fee: fixedFee, cost: fixedFee, pricing: fixedFee }
     if (freeType) return { ...r, visa_type: freeType, price: 'Free', fee: 'Free', cost: 'Free', pricing: 'Free' }
     return { ...r, visa_type: visaType, price: undefined, fee: undefined, cost: undefined, processing_time: undefined }
   })
