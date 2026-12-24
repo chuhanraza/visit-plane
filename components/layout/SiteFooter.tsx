@@ -29,6 +29,16 @@ const PRODUCT_LINKS = [
   { label: 'Sponsorship Letter', href: '/support-letter/sponsorship-letter' },
 ]
 
+const GUIDE_LINKS = [
+  { label: 'Cheapest countries to visit from Pakistan', href: '/blog/15-cheapest-countries-to-visit-from-pakistan-in-2026' },
+  { label: 'Cheapest countries to visit from Nigeria', href: '/blog/15-cheapest-countries-to-visit-from-nigeria-in-2026' },
+  { label: 'Cheapest countries to visit from the Philippines', href: '/blog/15-cheapest-countries-to-visit-from-philippines-in-2026' },
+  { label: 'Cheapest countries to visit from Sri Lanka', href: '/blog/15-cheapest-countries-to-visit-from-sri-lanka-in-2026' },
+  { label: 'Italy visa processing time from India', href: '/blog/italy-visa-processing-time-from-india-2026' },
+  { label: 'UK visa fee from Pakistan', href: '/blog/how-much-uk-visa-cost-from-pakistan-2026' },
+  { label: 'US visa fee from Pakistan', href: '/blog/how-much-us-visa-cost-from-pakistan-2026' },
+]
+
 const TRUST_LINKS = [
   { label: 'About',                 href: '/about'                         },
   { label: 'Editorial Standards',   href: '/editorial-standards'           },
@@ -168,6 +178,22 @@ export default function SiteFooter() {
               ))}
             </ul>
           </div>
+        </div>
+
+        {/* Guides matching the searches that used to bring the most visitors */}
+        <div className="mt-10 border-t border-white/5 pt-8">
+          <p className="mb-3 text-[10px] font-bold uppercase tracking-widest text-white/50">
+            Popular Guides
+          </p>
+          <ul className="flex flex-wrap gap-x-5 gap-y-2">
+            {GUIDE_LINKS.map((link) => (
+              <li key={link.href}>
+                <Link href={link.href} className="inline-block py-1.5 text-sm text-white/60 transition hover:text-white">
+                  {link.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
 
         {/* Recommended partners strip */}
