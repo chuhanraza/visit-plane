@@ -52,6 +52,6 @@ You need a sponsor, but it can be your airline or hotel — you do not have to u
 
 ## Related
 
-- [India → United Arab Emirates visa requirements (quick facts)](/visa/India/United%20Arab%20Emirates)
+- [India → United Arab Emirates visa requirements (quick facts)](/visa/India/UAE)
 
 *Sources: GDRFA Dubai, single-entry tourist visa ([gdrfad.gov.ae](https://gdrfad.gov.ae/en/node/13896)); GDRFA Dubai, visa on arrival for Indian citizens ([gdrfad.gov.ae](https://gdrfad.gov.ae/en/node/13973)); Business Standard, 1 July 2026 (UK residence change, reported); The National, 9 June 2026 (48-hour processing, reported totals). Checked 10 December 2026.*
