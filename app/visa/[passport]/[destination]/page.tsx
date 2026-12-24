@@ -1,6 +1,6 @@
 import { getPublicClient } from '@/lib/supabase/public'
 import { isIndexableVisaRoute } from '@/lib/seo/indexTier'
-import { clampTitle, clampDesc } from '@/lib/seo/clamp'
+import { clampDesc } from '@/lib/seo/clamp'
 import type { Metadata } from 'next'
 import { notFound, permanentRedirect } from 'next/navigation'
 import { hasConflictingStatus } from '@/lib/visa/detectConflict'
@@ -269,7 +269,15 @@ export async function generateMetadata({
 
   // ≤60 chars: no "| VisitPlane" suffix (it truncated ~90% of these titles in
   // SERPs) and short names for long countries. Keyword phrase kept intact.
-  const title       = clampTitle(`${titleName(destinationName)} Visa Requirements for ${titleName(passportName)} Citizens (2026)`)
+  const d = titleName(destinationName)
+  const p = titleName(passportName)
+  // Long names get a shorter wording instead of a title cut off mid-phrase.
+  const titles = [
+    `${d} Visa Requirements for ${p} Citizens (2026)`,
+    `${d} Visa for ${p} Citizens (2026)`,
+    `${d} Visa for ${p} Citizens`,
+  ]
+  const title = titles.find((t) => t.length <= 60) ?? titles[2]
   const description = clampDesc(`${passportName} passport holders visiting ${destinationName}: ${visaType}${feeText}${procText}. Complete document checklist, step-by-step application guide, and official sources. Updated June 2026.`)
   const canonical   = `https://www.visitplane.com/visa/${encodeURIComponent(passportSlug)}/${encodeURIComponent(destinationSlug)}`
 
