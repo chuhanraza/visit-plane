@@ -9,6 +9,7 @@
  *
  * ISR: revalidated every 30 days
  */
+import { demonym } from '@/lib/seo/searchTitle'
 import { visaHref } from '@/lib/seo/visaHref'
 import Link from 'next/link'
 import { clampTitle, clampDesc } from '@/lib/seo/clamp'
@@ -155,7 +156,9 @@ export async function generateMetadata({
   if (!destinationCountry || !passportCountry) return { title: 'Visa Guide | VisitPlane' }
 
   const year = new Date().getFullYear()
-  const title = clampTitle(`${destinationCountry.name} Visa Guide for ${passportCountry.nounPlural} (${year})`)
+  const base = `${destinationCountry.name} Visa for ${demonym(passportCountry.name)} Citizens`
+  const long = `${base}: Fee & Guide (${year})`
+  const title = clampTitle(long.length <= 60 ? long : `${base} (${year})`)
   const description = clampDesc(`Everything ${passportCountry.nounPlural} need to know about getting a ${destinationCountry.name} visa in ${year}: types, fees, documents, application walkthrough, real timelines, and what to do if rejected.`)
   // Canonicalise to the RESOLVED forms (the sitemap emits destination slug +
   // nationality adjective) — the lookup also accepts plural noun slugs
