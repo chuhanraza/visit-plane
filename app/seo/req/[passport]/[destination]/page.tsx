@@ -9,6 +9,7 @@
  *
  * ISR: revalidated every 30 days
  */
+import { demonym } from '@/lib/seo/searchTitle'
 import { visaHref } from '@/lib/seo/visaHref'
 import Link from 'next/link'
 import { clampTitle, clampDesc } from '@/lib/seo/clamp'
@@ -174,7 +175,7 @@ export async function generateMetadata({
   const destinationName = destinationCountry?.name ?? destinationSlug.replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase())
   const year = new Date().getFullYear()
 
-  const title = clampTitle(`${passportName} to ${destinationName} Visa Requirements (${year})`)
+  const title = clampTitle(`${destinationName} Visa Requirements for ${demonym(passportName)} Citizens`)
   const description = clampDesc(`Complete ${year} visa guide for ${passportName} passport holders visiting ${destinationName}. Fees, processing times, required documents, application steps, and links to official sources. Updated ${new Date().toLocaleString('en', { month: 'long', year: 'numeric' })}.`)
   // Canonicalise to the RESOLVED forms (nationality + destination slug — the
   // exact forms the sitemap emits), not the raw slug echo: the lookups accept
@@ -491,8 +492,8 @@ export default async function Template1Page({
           </div>
 
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-tight">
-            Visa Requirements for {passportName} Citizens
-            <span className="block text-[#34d399]">Traveling to {destinationName}</span>
+            {destinationName} Visa Requirements
+            <span className="block text-[#34d399]">for {demonym(passportName)} Citizens</span>
           </h1>
           <p className="mt-4 text-base sm:text-lg text-white/75 max-w-2xl leading-relaxed">
             {confidence === 'high'

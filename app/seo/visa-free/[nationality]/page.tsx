@@ -250,7 +250,7 @@ export default async function VisaFreeCountriesPage({
 
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-tight">
             Visa-Free Countries for
-            <span className="block text-[#34d399]">{country.name} Passport Holders ({year})</span>
+            <span className="block text-[#34d399]">{demonym(country.name)} Passport Holders ({year})</span>
           </h1>
 
           {/* Stats bar */}

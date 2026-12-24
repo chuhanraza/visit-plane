@@ -1,5 +1,6 @@
 'use client'
 
+import { demonym } from '@/lib/seo/searchTitle'
 import { useState, useEffect } from 'react'
 import type { VisaRecord } from '@/app/visa/[passport]/[destination]/VisaPageClient'
 import { getCuratedDestinationFee } from '@/lib/data/destinationFees'
@@ -192,12 +193,12 @@ export default function VisaHeroCard({
   // snippets — e.g. Sherpa's "You need a visa for Türkiye if you have a
   // Pakistani passport"). This is the page's ONLY h1.
   const verdictH1 = isFree
-    ? `${passportName} citizens can visit ${destinationName} visa-free`
+    ? `${destinationName} visa for ${demonym(passportName)} citizens: visa-free`
     : isArrival
-      ? `${passportName} citizens get a visa on arrival in ${destinationName}`
+      ? `${destinationName} visa on arrival for ${demonym(passportName)} citizens`
       : /e-?visa/i.test(visaType)
-        ? `${passportName} citizens need an eVisa for ${destinationName}`
-        : `${passportName} citizens need a visa for ${destinationName}`
+        ? `${destinationName} eVisa for ${demonym(passportName)} citizens`
+        : `${destinationName} visa for ${demonym(passportName)} citizens`
 
   const stats = [
     { label: 'How to apply', value: applyLabel, sub: null as string | null, Icon: IGlobe },

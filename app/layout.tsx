@@ -45,7 +45,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.visitplane.com"),
 
   title: {
-    default: "VisitPlane - Visa Requirements for 197 Countries",
+    default: "Visa Requirements & Visa-Free Countries (2026) | VisitPlane",
     // Page titles across the site already end in "| VisitPlane", so the template
     // must NOT append a second suffix. Using "%s" renders each page title verbatim
     // (single suffix), while the `default` above keeps branding on untitled pages.
@@ -112,7 +112,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://www.visitplane.com",
     siteName: "VisitPlane",
-    title: "VisitPlane - Visa Requirements for 197 Countries",
+    title: "Visa Requirements & Visa-Free Countries (2026) | VisitPlane",
     description:
       "Free visa requirements, passport strength checker, document checklists and embassy finder for 197 countries. Instant visa information. No signup required.",
     images: [
@@ -120,7 +120,7 @@ export const metadata: Metadata = {
         url: "/og-default.png",
         width: 1200,
         height: 630,
-        alt: "VisitPlane - Visa Requirements for 197 Countries",
+        alt: "Visa Requirements & Visa-Free Countries (2026) | VisitPlane",
       },
     ],
   },
@@ -129,7 +129,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@visitplane",
     creator: "@visitplane",
-    title: "VisitPlane - Visa Requirements for 197 Countries",
+    title: "Visa Requirements & Visa-Free Countries (2026) | VisitPlane",
     description:
       "Free visa requirements for 197 countries. Passport strength checker, embassy finder and more.",
     images: ["/og-default.png"],
