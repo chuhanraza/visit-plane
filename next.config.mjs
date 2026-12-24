@@ -9,7 +9,7 @@ import net from 'node:net';
 // "Failed to fetch Geist from Google Fonts" (24 Dec 2026) and runtime fetches stall.
 // Force IPv4 here (also for build workers via NODE_OPTIONS).
 dns.setDefaultResultOrder('ipv4first');
-net.setDefaultAutoSelectionFamily(false);
+if (typeof net.setDefaultAutoSelectFamily === 'function') net.setDefaultAutoSelectFamily(false);
 {
   const flags = ['--dns-result-order=ipv4first', '--no-network-family-autoselection'];
   const cur = process.env.NODE_OPTIONS || '';
