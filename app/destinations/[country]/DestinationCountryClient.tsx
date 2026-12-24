@@ -209,7 +209,7 @@ export default function DestinationCountryClient({
               {filtered.map((p) => (
                 <Link
                   key={p.name}
-                  href={p.name === countryName ? `/destinations/${encodeURIComponent(countryName)}` : `/visa/${encodeURIComponent(routeName(p.name))}/${encodeURIComponent(routeName(countryName))}`}
+                  href={routeName(p.name) === routeName(countryName) ? `/destinations/${encodeURIComponent(countryName)}` : `/visa/${encodeURIComponent(routeName(p.name))}/${encodeURIComponent(routeName(countryName))}`}
                   role="listitem"
                   onClick={() => {
                     try { localStorage.setItem('visitplane_passport', p.name) } catch { /* ignore */ }
