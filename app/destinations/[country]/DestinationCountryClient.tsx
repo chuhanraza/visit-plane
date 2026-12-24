@@ -3,6 +3,13 @@
 import { useState, useMemo, useCallback, useRef, useEffect } from 'react'
 import Link from 'next/link'
 import { PASSPORT_LIST } from '@/components/PassportSwitcher'
+
+// Picker names that the visa pages store under another spelling.
+const ROUTE_NAMES: Record<string, string> = {
+  'DR Congo': 'Democratic Republic of the Congo',
+  Eswatini: 'Swaziland',
+}
+const routeName = (name: string) => ROUTE_NAMES[name] ?? name
 import OfficialSourceLink from '@/components/visa/OfficialSourceLink'
 import VisaDataDisclaimer from '@/components/VisaDataDisclaimer'
 
@@ -118,7 +125,7 @@ export default function DestinationCountryClient({
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 py-6 text-center">
           <p className="text-sm text-gray-500 mb-3">Check exact requirements for your passport:</p>
           <Link
-            href={`/visa/${encodeURIComponent(myPassport)}/${encodeURIComponent(countryName)}`}
+            href={`/visa/${encodeURIComponent(routeName(myPassport))}/${encodeURIComponent(routeName(countryName))}`}
             className="inline-flex items-center gap-2.5 rounded-full bg-teal-500 px-6 py-3 text-sm font-bold text-white shadow-lg shadow-teal-500/25 transition hover:bg-teal-600 hover:-translate-y-px"
           >
             <span className="text-xl">{myPassportEntry.flag}</span>
@@ -202,7 +209,7 @@ export default function DestinationCountryClient({
               {filtered.map((p) => (
                 <Link
                   key={p.name}
-                  href={`/visa/${encodeURIComponent(p.name)}/${encodeURIComponent(countryName)}`}
+                  href={p.name === countryName ? `/destinations/${encodeURIComponent(countryName)}` : `/visa/${encodeURIComponent(routeName(p.name))}/${encodeURIComponent(routeName(countryName))}`}
                   role="listitem"
                   onClick={() => {
                     try { localStorage.setItem('visitplane_passport', p.name) } catch { /* ignore */ }

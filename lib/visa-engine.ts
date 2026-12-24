@@ -128,7 +128,10 @@ const PAIRS: Record<string, PairData> = {
   'India|United Arab Emirates': { visaType: 'evisa', costUSD: 90, maxStayDays: 30, processingDays: '3-5 business days', applyUrl: 'https://smartservices.icp.gov.ae', leadTimeDays: 14 },
   'India|Saudi Arabia': { visaType: 'evisa', costUSD: 100, maxStayDays: 90, processingDays: '3-7 business days', applyUrl: 'https://visa.mofa.gov.sa', leadTimeDays: 21 },
   'India|Thailand': { visaType: 'visa_free', costUSD: null, maxStayDays: 30, processingDays: 'No visa needed', leadTimeDays: 0 },
-  'India|Malaysia': { visaType: 'visa_free', costUSD: null, maxStayDays: 30, processingDays: 'No visa needed', leadTimeDays: 0 },
+  // Visa exemption for Indians ends 31 Dec 2026 (malaysiavisa.imi.gov.my).
+  'India|Malaysia': Date.now() < Date.UTC(2027, 0, 1)
+    ? { visaType: 'visa_free', costUSD: null, maxStayDays: 30, processingDays: 'No visa needed', leadTimeDays: 0 }
+    : { visaType: 'evisa', costUSD: null, maxStayDays: 30, processingDays: 'Check MyVISA', leadTimeDays: 7 },
   'India|Sri Lanka': { visaType: 'evisa', costUSD: 20, maxStayDays: 30, processingDays: '2-3 business days', applyUrl: 'https://www.eta.gov.lk', leadTimeDays: 7 },
   'India|Maldives': { visaType: 'visa_on_arrival', costUSD: null, maxStayDays: 30, processingDays: 'On arrival (free)', leadTimeDays: 0 },
   'India|Turkey': { visaType: 'evisa', costUSD: 55, maxStayDays: 90, processingDays: '3-5 business days', applyUrl: 'https://www.evisa.gov.tr', leadTimeDays: 14 },

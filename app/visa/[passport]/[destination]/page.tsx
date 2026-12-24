@@ -8,6 +8,7 @@ import VisaPageClient, { type VisaRecord } from './VisaPageClient'
 import IvisaChoiceBox from '@/components/affiliate/IvisaChoiceBox'
 import { ivisaOffersRoute } from '@/src/lib/ivisa-routes'
 import { BY_NAME, BY_SLUG, OFFICIAL_VISA_PORTALS } from '@/lib/seo/countries'
+import { applyRouteOverride } from '@/lib/visa/routeOverrides'
 
 // Sourced row for the iVisa choice box (allowlisted routes only).
 async function fetchIvisaChoice(passportName: string, destinationName: string) {
@@ -212,7 +213,7 @@ async function fetchAllVisaTypes(passportName: string, destinationName: string):
     .order('id', { ascending: true })
     .limit(20)
   if (error) { console.error('Supabase error:', error); return [] }
-  return (data ?? []) as VisaRecord[]
+  return applyRouteOverride(passportName, destinationName, (data ?? []) as VisaRecord[])
 }
 
 // Soft-404 guard fetch. Same query as fetchAllVisaTypes, but it tells the caller
@@ -240,7 +241,7 @@ async function fetchVisaTypesResult(
     console.error('[fetchVisaTypesResult] Supabase error:', error)
     return { ok: false, rows: [] } // transient — caller must NOT 404 on this
   }
-  return { ok: true, rows: (data ?? []) as VisaRecord[] }
+  return { ok: true, rows: applyRouteOverride(passportName, destinationName, (data ?? []) as VisaRecord[]) }
 }
 
 // ─── Metadata ─────────────────────────────────────────────────────────────────
