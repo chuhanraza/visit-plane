@@ -1,6 +1,7 @@
 /** Builds the paid Premium Visa Report content from EXISTING visa data (no new/invented facts). */
 import { getVisaData } from '@/lib/visa-engine'
-import { getOfficialRequirements, type ReqGroup } from '@/lib/data/officialRequirements'
+import { getOfficialRequirements } from '@/lib/data/requirements'
+import { type ReqGroup } from '@/lib/data/officialRequirements'
 import { getOfficialPortal } from '@/lib/data/officialPortals'
 import { getCuratedDestinationFee } from '@/lib/data/destinationFees'
 
