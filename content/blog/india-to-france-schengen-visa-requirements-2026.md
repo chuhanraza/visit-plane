@@ -150,6 +150,6 @@ See the FAQ section below for quick answers on the €90 fee, processing time, i
 
 - France-Visas — Official French visa website: https://france-visas.gouv.fr/en/
 - VFS Global — France visa applications, India: https://visa.vfsglobal.com/ind/en/fra
-- European Union — Schengen visa & short-stay rules: https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa/visa-policy_en
+- European Union — Schengen visa & short-stay rules: https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/eu-visa-policy_en
 
 *VisitPlane — visa requirements, decoded in seconds. Free, accurate, always updated. Fees and processing times can change; always confirm with France-Visas or VFS Global before applying.*

@@ -283,7 +283,7 @@ export const OFFICIAL_VISA_PORTALS: Record<string, { url: string; name: string }
   'IND': { url: 'https://indianvisaonline.gov.in',  name: 'India eVisa Portal' },
   'CHN': { url: 'https://www.visaforchina.cn',      name: 'China Visa Portal' },
   'JPN': { url: 'https://www.mofa.go.jp',           name: 'Japan MOFA' },
-  'KOR': { url: 'https://www.evisa.go.kr',          name: 'Korea eVisa' },
+  'KOR': { url: 'https://www.visa.go.kr',          name: 'Korea eVisa' },
   'AUS': { url: 'https://immi.homeaffairs.gov.au',  name: 'Australia IMMI' },
   'NZL': { url: 'https://www.immigration.govt.nz',  name: 'New Zealand Immigration' },
   'GBR': { url: 'https://www.gov.uk/apply-to-come-to-the-uk', name: 'UK Visa & Immigration' },

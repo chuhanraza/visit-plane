@@ -9,11 +9,11 @@ coverEmoji: "🇿🇲"
 
 ## The short answer
 
-Indian passport holders need a visa for Zambia. Apply for the **eVisa** online on Zambia's official immigration portal, **evisa.zambiaimmigration.gov.zm**, before you travel.
+Indian passport holders need a visa for Zambia. Apply for the **eVisa** online on Zambia's official immigration portal, **eservices.zambiaimmigration.gov.zm**, before you travel.
 
 | | Zambia eVisa for Indians |
 |---|---|
-| Official portal | [evisa.zambiaimmigration.gov.zm](https://evisa.zambiaimmigration.gov.zm) |
+| Official portal | [eservices.zambiaimmigration.gov.zm](https://eservices.zambiaimmigration.gov.zm) |
 | Single entry | About **USD 50** (reported; confirm on the portal) |
 | Double / multiple entry | About **USD 80** (reported) |
 | Processing | Usually 3–5 working days |

@@ -113,7 +113,7 @@ const OFFICIAL_DOMAINS = [
   'mom.gov.sg', 'ica.gov.sg',
   'indianvisaonline.gov.in', 'mha.gov.in',
   'mofa.go.jp',
-  'evisa.go.kr', 'mofa.go.kr',
+  'evisa.go.kr', 'visa.go.kr', 'mofa.go.kr',
   'immi.homeaffairs.gov.au',
   'immigration.govt.nz',
   'gov.uk',
