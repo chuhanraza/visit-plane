@@ -18,7 +18,7 @@ async function fetchIvisaChoice(passportName: string, destinationName: string) {
   try {
     const { data } = await getPublicClient()
       .from('visa_requirements')
-      .select('fee_is_free, fee_amount, fee_currency, application_url, official_sources')
+      .select('visa_category, fee_is_free, fee_amount, fee_currency, application_url, official_sources')
       .eq('passport_iso', p.iso3).eq('destination_iso', d.iso3).eq('purpose', 'tourist')
       .maybeSingle()
     if (!data || !(data.official_sources?.length > 0)) return null
@@ -27,8 +27,26 @@ async function fetchIvisaChoice(passportName: string, destinationName: string) {
     const fee = data.fee_is_free ? 'Free'
       : data.fee_amount && data.fee_currency ? `${data.fee_currency} ${data.fee_amount}`
       : 'the fee shown on the official portal'
-    return { passportIso: p.iso3, destIso: d.iso3, portalUrl, fee }
+    const online = data.visa_category === 'evisa' || data.visa_category === 'eta'
+    return { passportIso: p.iso3, destIso: d.iso3, portalUrl, fee, online }
   } catch { return null }
+}
+
+// The `destinations` rows often carry an old fee or status. Where we hold an
+// officially sourced record, the rest of the page must agree with it.
+function withVerified(rows: VisaRecord[], v: Awaited<ReturnType<typeof fetchIvisaChoice>>): VisaRecord[] {
+  if (!v) return rows
+  const usd = /^USD (.+)$/.exec(v.fee)
+  const price = v.fee.startsWith('the fee') ? null : usd ? `$${usd[1]}` : v.fee
+  return rows.map((r) => {
+    const type = String(r.visa_type ?? r.type ?? '')
+    if (/work|student|study|residen|diplomat|business/i.test(type)) return r
+    return {
+      ...r,
+      ...(price ? { price, fee: price, cost: price } : {}),
+      ...(v.online && !/evisa|e-visa|electronic/i.test(type) ? { visa_type: 'eVisa: apply online before travel' } : {}),
+    }
+  })
 }
 
 // ISR: cache each rendered pair for 30 days at the edge (was 24h — the large
@@ -261,10 +279,10 @@ export async function generateMetadata({
   } catch (err) {
     console.error('[generateMetadata] fetchAllVisaTypes error:', err)
   }
-  const primary = data[0]
+  const primary = withVerified(data, await fetchIvisaChoice(passportName, destinationName))[0]
   const visaType   = primary?.visa_type ?? primary?.type ?? 'visa'
   const fee        = (primary?.price ?? primary?.fee ?? primary?.cost ?? '').toString().trim()
-  const feeText    = fee && !/n\/a|contact/i.test(fee) ? ` · Fee: ${/^\$/.test(fee) ? fee : `$${fee}`}` : ''
+  const feeText    = fee && !/n\/a|contact/i.test(fee) ? ` · Fee: ${/^\d/.test(fee) ? `$${fee}` : fee}` : ''
   const processing = (primary?.processing_time ?? '').toString().trim()
   const procText   = processing ? ` · Processing: ${processing}` : ''
 
@@ -373,7 +391,7 @@ export default async function VisaResultPage({
   if (visaResult.ok && visaResult.rows.length === 0) {
     notFound() // real 404 — invalid pair / no visa record exists for this route
   }
-  const allVisaData: VisaRecord[] = visaResult.rows
+  const allVisaData: VisaRecord[] = withVerified(visaResult.rows, ivisaChoice)
 
   // ── Case-canonicalisation guard ─────────────────────────────────────────────
   // The ilike lookup above is case-INsensitive, so /visa/pakistan/turkey and
@@ -539,7 +557,7 @@ export default async function VisaResultPage({
       </nav>
 
       {ivisaChoice && (
-        <IvisaChoiceBox passportName={passportName} destinationName={destinationName} {...ivisaChoice} />
+        <IvisaChoiceBox passportName={passportName} destinationName={destinationName} passportIso={ivisaChoice.passportIso} destIso={ivisaChoice.destIso} portalUrl={ivisaChoice.portalUrl} fee={ivisaChoice.fee} />
       )}
 
       {/* Client component — all 6 sections */}
