@@ -306,10 +306,16 @@ export async function generateMetadata({
 // lowercase hyphenated slugs ("south-africa", "north-macedonia") or double-encoded
 // names ("San%2520Marino"). Those never match the `destinations` rows, so they
 // 404ed. Resolve them to the canonical country name; the page then 308s to it.
+// Other common spellings of names the visa data stores differently (old links, Google).
+const NAME_ALIASES: Record<string, string> = {
+  'united arab emirates': 'UAE',
+  'dr congo': 'Democratic Republic of the Congo',
+  eswatini: 'Swaziland',
+}
 function cleanName(raw: string): string {
   let n = raw
   try { if (n.includes('%')) n = decodeURIComponent(n) } catch { /* keep as is */ }
-  return n
+  return NAME_ALIASES[n.toLowerCase()] ?? n
 }
 function canonicalCountryName(name: string): string | null {
   const key = name.trim().toLowerCase()
