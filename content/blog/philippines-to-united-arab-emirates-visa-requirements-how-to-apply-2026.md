@@ -54,6 +54,6 @@ You need a sponsor, but it can be your airline or hotel — you do not have to u
 
 ## Related
 
-- [Philippines → United Arab Emirates visa requirements (quick facts)](/visa/Philippines/United%20Arab%20Emirates)
+- [Philippines → United Arab Emirates visa requirements (quick facts)](/visa/Philippines/UAE)
 
 *Sources: GDRFA Dubai, single-entry tourist visa ([gdrfad.gov.ae](https://gdrfad.gov.ae/en/node/13896)); Khaleej Times, 24 June and 18 August 2026 (visa on arrival rules and fees, reported); The National, 9 June 2026 (48-hour processing, reported totals). Checked 10 December 2026.*

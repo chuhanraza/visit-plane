@@ -21,9 +21,9 @@ Citizens of 49 countries get **visa-free entry** to the UAE — including the US
 
 If you hold a passport from **Pakistan, India, Bangladesh, Nigeria, Egypt, Kenya**, or most other countries, you need to apply for a visit visa before or on arrival. Check your specific requirements:
 
-- [Pakistan to UAE Visa Requirements](/visa/Pakistan/United%20Arab%20Emirates)
-- [India to UAE Visa Requirements](/visa/India/United%20Arab%20Emirates)
-- [Bangladesh to UAE Visa Requirements](/visa/Bangladesh/United%20Arab%20Emirates)
+- [Pakistan to UAE Visa Requirements](/visa/Pakistan/UAE)
+- [India to UAE Visa Requirements](/visa/India/UAE)
+- [Bangladesh to UAE Visa Requirements](/visa/Bangladesh/UAE)
 
 ---
 
@@ -174,8 +174,8 @@ UAE carriers (Etisalat/e&, du) offer prepaid SIMs at the airport. Or get an eSIM
 
 ## Related Visa Guides
 
-- [Pakistan to UAE Visa Requirements — Full Details](/visa/Pakistan/United%20Arab%20Emirates)
-- [India to UAE Visa Requirements](/visa/India/United%20Arab%20Emirates)
+- [Pakistan to UAE Visa Requirements — Full Details](/visa/Pakistan/UAE)
+- [India to UAE Visa Requirements](/visa/India/UAE)
 - [UAE Residence Visa Complete Guide](/blog/uae-residence-visa-complete-requirements-guide)
 - [Cheapest Visa Destinations from Pakistan](/cheapest-visa-from-pakistani-passport)
 

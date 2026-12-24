@@ -215,7 +215,7 @@ Rejection rates vary by embassy but historically range between 25–40% for Paki
 
 ### Do I need a dummy ticket to apply for a Schengen visa from Pakistan?
 
-A confirmed or dummy flight booking is required to show your intended travel dates. However, embassies do not expect you to have purchased a non-refundable ticket before visa approval. Most applicants use a dummy ticket (a temporary hold booking) for the application — this is standard practice and not considered deceptive. See our full guide: [What is a dummy ticket and is it legal?](/blog/dummy-ticket-visa-application)
+A confirmed or dummy flight booking is required to show your intended travel dates. However, embassies do not expect you to have purchased a non-refundable ticket before visa approval. Most applicants use a dummy ticket (a temporary hold booking) for the application — this is standard practice and not considered deceptive. Confirm with the embassy which kind of booking it accepts.
 
 ### How much money do I need in my bank account for a Schengen visa?
 

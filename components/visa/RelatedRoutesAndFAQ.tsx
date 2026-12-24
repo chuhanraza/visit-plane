@@ -1,5 +1,6 @@
 'use client'
 
+import { BY_NAME } from '@/lib/seo/countries'
 import { useState } from 'react'
 import Link from 'next/link'
 import { blogPosts } from '@/src/lib/posts'
@@ -175,12 +176,14 @@ export default function RelatedRoutesAndFAQ({
                   </li>
                 ))}
               </ul>
-              <Link
-                href={`/visa-requirements-for-${passportName.toLowerCase().replace(/\s+/g, '-')}-citizens`}
-                className="mt-3 inline-block text-xs font-semibold text-[#14B8A6] hover:underline"
-              >
-                All {passportName} visa requirements →
-              </Link>
+              {BY_NAME[passportName.toLowerCase()] && (
+                <Link
+                  href={`/visa-requirements-for-${BY_NAME[passportName.toLowerCase()].nationality}-citizens`}
+                  className="mt-3 inline-block text-xs font-semibold text-[#14B8A6] hover:underline"
+                >
+                  All {passportName} visa requirements →
+                </Link>
+              )}
             </div>
           )}
 
@@ -204,7 +207,7 @@ export default function RelatedRoutesAndFAQ({
                 ))}
               </ul>
               <Link
-                href={`/${destinationSlug.toLowerCase().replace(/\s+/g, '-')}-visa-requirements`}
+                href={`/destinations/${encodeURIComponent(destinationName)}`}
                 className="mt-3 inline-block text-xs font-semibold text-[#14B8A6] hover:underline"
               >
                 All passports visiting {destinationName} →

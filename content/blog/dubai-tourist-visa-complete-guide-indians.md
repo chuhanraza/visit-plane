@@ -145,7 +145,7 @@ A 30-day tourist visa can usually be **extended for a further 30 days** from ins
 
 ## Plan in the Right Order
 
-The single best habit for hassle-free travel is sequencing: **decide, confirm the visa, then book.** Settle your dates, confirm the current India → UAE requirement with our [Visa Wizard](/wizard) or the [full India to UAE requirements page](/visa/India/United%20Arab%20Emirates), and only then commit to flights and accommodation — keeping them refundable until the visa is in hand. Travellers who book first and check later are the ones who risk losing deposits to a refusal or a slow approval.
+The single best habit for hassle-free travel is sequencing: **decide, confirm the visa, then book.** Settle your dates, confirm the current India → UAE requirement with our [Visa Wizard](/wizard) or the [full India to UAE requirements page](/visa/India/UAE), and only then commit to flights and accommodation — keeping them refundable until the visa is in hand. Travellers who book first and check later are the ones who risk losing deposits to a refusal or a slow approval.
 
 If your trip includes a stopover, our guide to the [Dubai transit visa requirements](/blog/transit-visa-dubai-requirements) explains when a layover needs its own visa and how Emirates' free transit option works.
 

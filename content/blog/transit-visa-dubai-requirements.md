@@ -164,7 +164,7 @@ If you hold a **valid US visa, US green card, or a UK/EU residence permit**, you
 
 ## Plan in the Right Order
 
-Before you book a flight with a long Dubai layover, confirm the transit rule for your exact nationality and airline, then prepare your file with our [document checklist](/checklist). Check the full [Pakistan → UAE requirements](/visa/Pakistan/United%20Arab%20Emirates) or [India → UAE requirements](/visa/India/United%20Arab%20Emirates) so you know whether you can exit the airport, and keep bookings refundable until your transit route is confirmed.
+Before you book a flight with a long Dubai layover, confirm the transit rule for your exact nationality and airline, then prepare your file with our [document checklist](/checklist). Check the full [Pakistan → UAE requirements](/visa/Pakistan/UAE) or [India → UAE requirements](/visa/India/UAE) so you know whether you can exit the airport, and keep bookings refundable until your transit route is confirmed.
 
 ## Frequently Asked Questions
 
@@ -173,8 +173,8 @@ See the FAQ section below for quick answers on short layovers, the free Emirates
 ## Related Resources
 
 - [Dubai Tourist Visa: Complete Guide for Indians](/blog/dubai-tourist-visa-complete-guide-indians)
-- [Check Pakistan to UAE Visa Requirements](/visa/Pakistan/United%20Arab%20Emirates)
-- [Check India to UAE Visa Requirements](/visa/India/United%20Arab%20Emirates)
+- [Check Pakistan to UAE Visa Requirements](/visa/Pakistan/UAE)
+- [Check India to UAE Visa Requirements](/visa/India/UAE)
 - [Turkey eVisa for Pakistanis](/blog/turkey-evisa-for-pakistanis)
 
 ## Sources
