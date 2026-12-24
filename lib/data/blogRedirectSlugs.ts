@@ -29,6 +29,11 @@ export const redirectedSlugs: string[] = [
   "united-kingdom-vs-canada-visa-for-pakistan-which-is-easier-to-get-2026",
   "united-states-vs-canada-visa-for-bangladesh-which-is-easier-to-get-2026",
   "united-states-vs-canada-visa-for-nigeria-which-is-easier-to-get-2026",
+  "pakistan-to-thailand-visa-requirements-2026",
+  "bangladesh-to-thailand-visa-requirements-2026",
+  "nigeria-to-thailand-visa-requirements-2026",
+  "pakistan-to-south-korea-visa-requirements-2026",
+  "pakistan-to-spain-schengen-visa-requirements-2026",
 ]
 
 export const redirectedSlugSet = new Set(redirectedSlugs)
