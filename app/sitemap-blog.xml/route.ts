@@ -4,6 +4,7 @@ import {
   getAllTags,
   toSlug,
 } from '@/src/lib/posts'
+import { searchTitle } from '@/lib/seo/searchTitle'
 import { noindexedPostSet } from '@/lib/data/noindexedPosts'
 import { redirectedSlugSet } from '@/lib/data/blogRedirectSlugs'
 
@@ -11,6 +12,7 @@ export const dynamic = 'force-static'
 export const revalidate = 3600
 
 const BASE = 'https://www.visitplane.com'
+const TITLES_REWRITTEN = '2026-12-25T00:00:00.000Z'
 
 function urlEntry(
   loc: string,
@@ -37,7 +39,15 @@ export async function GET() {
   const posts = blogPosts
     .filter((p) => !noindexedPostSet.has(p.slug) && !redirectedSlugSet.has(p.slug))
     .map((p) =>
-      urlEntry(`${BASE}/blog/${p.slug}`, new Date(p.date).toISOString(), 'monthly', '0.7'),
+      urlEntry(
+        `${BASE}/blog/${p.slug}`,
+        // Real change date: posts whose search title was rewritten on 25 Dec 2026.
+        searchTitle(p.slug, p.title) === p.title
+          ? new Date(p.date).toISOString()
+          : TITLES_REWRITTEN,
+        'monthly',
+        '0.7',
+      ),
     )
   const categories = getAllCategories().map((c) =>
     urlEntry(`${BASE}/blog/category/${toSlug(c)}`, now, 'weekly', '0.6'),
