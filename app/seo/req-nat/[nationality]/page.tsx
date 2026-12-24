@@ -2,8 +2,8 @@ import Link from 'next/link'
 import { clampTitle, clampDesc } from '@/lib/seo/clamp'
 import { getPublicClient } from '@/lib/supabase/public'
 import type { Metadata } from 'next'
-import { notFound } from 'next/navigation'
-import { BY_NATIONALITY } from '@/lib/seo/countries'
+import { notFound, permanentRedirect } from 'next/navigation'
+import { BY_NATIONALITY, BY_NAME } from '@/lib/seo/countries'
 import { getRelatedPassportLinks } from '@/lib/seo/internalLinks'
 import TripEssentials from '@/components/affiliate/TripEssentials'
 
@@ -105,7 +105,12 @@ export default async function VisaRequirementsForNationalityPage({
 }) {
   const { nationality } = await params
   const country = NATIONALITY_TO_COUNTRY[nationality.toLowerCase()]
-  if (!country) notFound()
+  if (!country) {
+    // Old links used the country name (…-for-india-citizens) instead of the nationality.
+    const byName = BY_NAME[nationality.toLowerCase().replace(/-/g, ' ')]
+    if (byName) permanentRedirect(`/visa-requirements-for-${byName.nationality}-citizens`)
+    notFound()
+  }
 
   let destinations: Awaited<ReturnType<typeof getAllRequirements>> = []
   try {

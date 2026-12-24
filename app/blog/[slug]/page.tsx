@@ -31,6 +31,7 @@ import { redirectedSlugSet } from '@/lib/data/blogRedirectSlugs'
 import Byline from '@/components/eeat/Byline'
 import { getAuthor, authorPersonSchema } from '@/lib/data/authors'
 import { clampDesc } from '@/lib/seo/clamp'
+import { BY_NAME } from '@/lib/seo/countries'
 
 // High-intent pages where the mid-article capture offers the visa-checklist
 // lead magnet (download on submit) instead of the generic newsletter signup.
@@ -595,7 +596,7 @@ export default async function BlogPostPage({
                   All Visa-Free for {post.passportCountry} →
                 </Link>
                 <Link
-                  href={`/visa-requirements-for-${post.passportCountry.toLowerCase().replace(/\s+/g, '-')}-citizens`}
+                  href={`/visa-requirements-for-${BY_NAME[post.passportCountry.toLowerCase()]?.nationality ?? post.passportCountry.toLowerCase().replace(/\s+/g, '-')}-citizens`}
                   className="inline-flex items-center gap-1.5 rounded-full border bg-white px-4 py-2 text-sm font-semibold transition"
                   style={{ borderColor: 'var(--vp-hairline)', color: 'var(--vp-body)' }}
                 >

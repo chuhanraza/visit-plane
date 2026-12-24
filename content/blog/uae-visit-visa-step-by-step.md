@@ -189,7 +189,7 @@ Most UAE visit visas issued through the ICP eVisa portal are processed within 24
 
 ### Can I get a UAE visa on arrival?
 
-Citizens of 49 countries — including the US, UK, EU member states, Australia, Japan, and several others — receive a visa on arrival or visa-free entry to the UAE. Most South Asian, African, and Southeast Asian passport holders must apply in advance. Check the [UAE visa requirements for your passport](/visa-requirements-for-your-nationality) to confirm.
+Citizens of 49 countries — including the US, UK, EU member states, Australia, Japan, and several others — receive a visa on arrival or visa-free entry to the UAE. Most South Asian, African, and Southeast Asian passport holders must apply in advance. Check the [UAE visa requirements for your passport](/passport-strength) to confirm.
 
 ### What is the maximum stay in the UAE on a tourist visa?
 
