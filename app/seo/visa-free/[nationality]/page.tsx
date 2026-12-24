@@ -6,6 +6,7 @@
  * ISR: revalidated every 7 days
  * Count: 197 pages
  */
+import { visaHref } from '@/lib/seo/visaHref'
 import Link from 'next/link'
 import { clampTitle, clampDesc } from '@/lib/seo/clamp'
 import { getPublicClient } from '@/lib/supabase/public'
@@ -299,7 +300,7 @@ export default async function VisaFreeCountriesPage({
                         <span className="text-sm font-medium text-[#1F2937]">{d.country_name}</span>
                       </div>
                       <span className="text-xs text-gray-400 text-right pr-8">{d.processing_time ?? 'Instant'}</span>
-                      <Link href={`/visa-requirements-for-${nationality}-citizens-to-${dSlug}`}
+                      <Link href={visaHref(country.name, d.country_name)}
                         className="text-xs text-teal-600 hover:text-teal-800 font-medium whitespace-nowrap">
                         Details →
                       </Link>
@@ -340,7 +341,7 @@ export default async function VisaFreeCountriesPage({
                       </div>
                       <span className="text-xs text-gray-600 font-semibold text-right pr-4">{d.pricing ?? '—'}</span>
                       <span className="text-xs text-gray-400 text-right pr-8">{d.processing_time ?? 'On arrival'}</span>
-                      <Link href={`/visa-requirements-for-${nationality}-citizens-to-${dSlug}`}
+                      <Link href={visaHref(country.name, d.country_name)}
                         className="text-xs text-teal-600 hover:text-teal-800 font-medium">
                         →
                       </Link>
@@ -381,7 +382,7 @@ export default async function VisaFreeCountriesPage({
                       </div>
                       <span className="text-xs text-gray-600 font-semibold text-right pr-4">{d.pricing ?? '—'}</span>
                       <span className="text-xs text-gray-400 text-right pr-8">{d.processing_time ?? 'Varies'}</span>
-                      <Link href={`/${dSlug}-visa-guide-for-${nationality}s`}
+                      <Link href={visaHref(country.name, d.country_name)}
                         className="text-xs text-teal-600 hover:text-teal-800 font-medium">
                         →
                       </Link>
@@ -526,9 +527,9 @@ export default async function VisaFreeCountriesPage({
           <div className="flex flex-wrap gap-2">
             {[
               { href: `/cheapest-visas-from-${nationality}-passport`, label: '💰 Cheapest Visas' },
-              { href: `/visa-requirements-for-${nationality}-citizens-to-uae`, label: '🇦🇪 UAE Visa' },
-              { href: `/visa-requirements-for-${nationality}-citizens-to-turkey`, label: '🇹🇷 Turkey Visa' },
-              { href: `/visa-requirements-for-${nationality}-citizens-to-thailand`, label: '🇹🇭 Thailand Visa' },
+              { href: visaHref(country.name, 'UAE'), label: '🇦🇪 UAE Visa' },
+              { href: visaHref(country.name, 'Turkey'), label: '🇹🇷 Turkey Visa' },
+              { href: visaHref(country.name, 'Thailand'), label: '🇹🇭 Thailand Visa' },
               { href: '/passport-strength', label: '💪 Passport Strength' },
               { href: '/compare', label: '⚖️ Compare Passports' },
               { href: '/visa-free-map', label: '🗺️ Interactive Map' },
