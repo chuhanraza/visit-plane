@@ -6,6 +6,7 @@
  * ISR: revalidated every 7 days
  * Count: 197 pages
  */
+import { onePerCountry } from '@/lib/visa/onePerCountry'
 import { visaHref } from '@/lib/seo/visaHref'
 import Link from 'next/link'
 import { clampTitle, clampDesc } from '@/lib/seo/clamp'
@@ -43,12 +44,13 @@ async function getDestinations(passportCountry: string): Promise<DestRow[]> {
     .select('country_name, visa_type, processing_time, pricing')
     .ilike('passport_country', passportCountry)
     .order('country_name')
+    .order('id')
   // Throw on a Supabase ERROR so the caller can 5xx instead of 404ing the page
   // ("no rows" and "outage" must stay distinguishable).
   if (error) throw new Error(`[seo/visa-free] destinations query failed: ${error.message}`)
   // Drop rows with a missing country_name — a null here crashed the build when
   // downstream code called d.country_name.toLowerCase() during prerender.
-  return ((data ?? []) as DestRow[]).filter(d => !!d.country_name)
+  return onePerCountry(passportCountry, (data ?? []) as DestRow[])
 }
 
 async function getSeoIntro(nationality: string): Promise<string | null> {
