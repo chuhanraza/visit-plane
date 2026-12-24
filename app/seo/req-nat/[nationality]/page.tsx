@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { onePerCountry } from '@/lib/visa/onePerCountry'
 import { clampTitle, clampDesc } from '@/lib/seo/clamp'
 import { getPublicClient } from '@/lib/supabase/public'
 import type { Metadata } from 'next'
@@ -72,7 +73,8 @@ async function getAllRequirements(passportCountry: string) {
     .select('country_name, visa_type, processing_time, pricing')
     .ilike('passport_country', passportCountry)
     .order('country_name')
-  return data ?? []
+    .order('id')
+  return onePerCountry(passportCountry, data ?? [])
 }
 
 export async function generateMetadata({
