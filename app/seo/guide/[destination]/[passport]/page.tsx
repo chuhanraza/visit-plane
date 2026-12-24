@@ -9,6 +9,7 @@
  *
  * ISR: revalidated every 30 days
  */
+import { visaHref } from '@/lib/seo/visaHref'
 import Link from 'next/link'
 import { clampTitle, clampDesc } from '@/lib/seo/clamp'
 import { getPublicClient } from '@/lib/supabase/public'
@@ -31,97 +32,10 @@ export const revalidate = 2592000
 // routes below skip the on-demand ISR write.
 export const dynamicParams = true
 
-// Pre-render the curated top-routes list (below) so these highest-traffic
-// pairs are static at build time — zero ISR write on every subsequent hit.
-// This was previously abandoned because a Supabase error for ANY one route
-// would throw and fail the WHOLE build (fetchLegacy threw on error; the page
-// itself threw 'Visa data temporarily unavailable' below). Fixed here two
-// ways: (1) below, each route's data is checked with its own try/catch — a
-// route that errors or has no data is silently skipped, not thrown; (2) in
-// the page component, the request-time throw is now build-phase-gated (see
-// `PHASE_PRODUCTION_BUILD` below) so even a route that slips past this check
-// can never crash the build — it just soft-404s for that one route instead.
+// No build-time prerender: one slow query during `next build` made this page call
+// notFound(), and that 404 was then cached for 30 days. Pages render on demand.
 export async function generateStaticParams() {
-  const routes = topRoutesReference()
-  const validParams: Array<{ destination: string; passport: string }> = []
-
-  for (const route of routes) {
-    try {
-      const destinationCountry = BY_SLUG[route.destination.toLowerCase()]
-      const passportCountry = resolvePassportFromNounSlug(route.passport.toLowerCase())
-      if (!destinationCountry || !passportCountry) continue
-
-      const [req, legacy] = await Promise.all([
-        fetchVisaRequirement(passportCountry.iso3, destinationCountry.iso3),
-        fetchLegacy(passportCountry.name, destinationCountry.name),
-      ])
-      if (!req && legacy.length === 0) continue // no renderable data — skip, don't prerender a dud
-
-      validParams.push({ destination: route.destination, passport: route.passport })
-    } catch (err) {
-      // A single route's Supabase hiccup must never take out the others —
-      // log and move on, this route just falls back to on-demand rendering.
-      console.error(`[seo/guide] generateStaticParams: skipping ${route.destination}/${route.passport}`, err)
-    }
-  }
-
-  return validParams
-}
-
-// Top routes list — the curated set generateStaticParams above prerenders.
-function topRoutesReference() {
-  return [
-    { destination: 'uae',           passport: 'pakistanis' },
-    { destination: 'uae',           passport: 'indians' },
-    { destination: 'uae',           passport: 'bangladeshis' },
-    { destination: 'uae',           passport: 'nigerians' },
-    { destination: 'uae',           passport: 'kenyans' },
-    { destination: 'uae',           passport: 'ethiopians' },
-    { destination: 'uae',           passport: 'south-africans' },
-    { destination: 'uae',           passport: 'americans' },
-    { destination: 'uae',           passport: 'british' },
-    { destination: 'uae',           passport: 'germans' },
-    { destination: 'uae',           passport: 'canadians' },
-    { destination: 'saudi-arabia',  passport: 'pakistanis' },
-    { destination: 'saudi-arabia',  passport: 'indians' },
-    { destination: 'saudi-arabia',  passport: 'bangladeshis' },
-    { destination: 'saudi-arabia',  passport: 'indonesians' },
-    { destination: 'saudi-arabia',  passport: 'egyptians' },
-    { destination: 'turkey',        passport: 'pakistanis' },
-    { destination: 'turkey',        passport: 'indians' },
-    { destination: 'turkey',        passport: 'nigerians' },
-    { destination: 'thailand',      passport: 'pakistanis' },
-    { destination: 'thailand',      passport: 'indians' },
-    { destination: 'malaysia',      passport: 'pakistanis' },
-    { destination: 'malaysia',      passport: 'bangladeshis' },
-    { destination: 'united-kingdom',passport: 'pakistanis' },
-    { destination: 'united-kingdom',passport: 'indians' },
-    { destination: 'united-kingdom',passport: 'nigerians' },
-    { destination: 'germany',       passport: 'pakistanis' },
-    { destination: 'germany',       passport: 'indians' },
-    { destination: 'germany',       passport: 'nigerians' },
-    { destination: 'united-states', passport: 'pakistanis' },
-    { destination: 'united-states', passport: 'indians' },
-    { destination: 'canada',        passport: 'indians' },
-    { destination: 'canada',        passport: 'pakistanis' },
-    { destination: 'australia',     passport: 'indians' },
-    { destination: 'australia',     passport: 'pakistanis' },
-    { destination: 'singapore',     passport: 'indians' },
-    { destination: 'japan',         passport: 'indians' },
-    { destination: 'japan',         passport: 'filipinos' },
-    { destination: 'japan',         passport: 'indonesians' },
-    { destination: 'south-korea',   passport: 'filipinos' },
-    { destination: 'maldives',      passport: 'indians' },
-    { destination: 'maldives',      passport: 'pakistanis' },
-    { destination: 'china',         passport: 'pakistanis' },
-    { destination: 'oman',          passport: 'pakistanis' },
-    { destination: 'qatar',         passport: 'pakistanis' },
-    { destination: 'bahrain',       passport: 'pakistanis' },
-    { destination: 'azerbaijan',    passport: 'pakistanis' },
-    { destination: 'georgia',       passport: 'pakistanis' },
-    { destination: 'nepal',         passport: 'pakistanis' },
-    { destination: 'indonesia',     passport: 'pakistanis' },
-  ]
+  return []
 }
 
 // ── Supabase ───────────────────────────────────────────────────────────────────
@@ -809,7 +723,7 @@ export default async function Template4Page({
                   { href: `/visa-requirements-for-${passportCountry.nationality}-citizens-to-${destinationSlug}`, label: '📋 Full Requirements' },
                   { href: `/${passportCountry.nationality}-to-${destinationSlug}-visa-requirements`, label: '🔍 Quick Visa Check' },
                   { href: `/visa-free-countries-for-${passportCountry.nationality}-passport`, label: `🌍 Visa-Free Countries` },
-                  { href: `/cheapest-visa-from-${passportCountry.nationality}-passport`, label: '💰 Cheapest Visas' },
+                  { href: `/cheapest-visas-from-${passportCountry.nationality}-passport`, label: '💰 Cheapest Visas' },
                   { href: '/checklist', label: '✅ Document Checklist' },
                   { href: '/embassy-finder', label: '🏛️ Embassy Finder' },
                   { href: '/interview-prep', label: '🎤 Interview Prep' },
@@ -825,16 +739,15 @@ export default async function Template4Page({
             {/* More destinations from same passport */}
             {related.length > 0 && (
               <div className="rounded-2xl border border-gray-200 bg-white p-5">
-                <h3 className="font-bold text-[#1F2937] text-sm mb-3">{passFlag} More {passName} guides</h3>
+                <h3 className="font-bold text-[#1F2937] text-sm mb-3">{passFlag} More {passName} visa pages</h3>
                 <div className="space-y-1.5">
                   {related.map(dest => {
                     const dCountry = COUNTRIES.find(c => c.name.toLowerCase() === dest.toLowerCase())
-                    const dSlug    = dCountry?.slug ?? dest.toLowerCase().replace(/\s+/g, '-')
                     return (
-                      <Link key={dest} href={`/${dSlug}-visa-guide-for-${passportNounSlug}`}
+                      <Link key={dest} href={visaHref(passName, dest)}
                         className="flex items-center gap-2 text-sm text-gray-600 hover:text-teal-600 hover:bg-teal-50 rounded-lg px-2 py-1.5 transition-colors">
                         <span>{dCountry?.flag ?? '🌍'}</span>
-                        <span>{dest} Guide</span>
+                        <span>{dest} visa</span>
                       </Link>
                     )
                   })}
