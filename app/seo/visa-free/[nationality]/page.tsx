@@ -6,6 +6,7 @@
  * ISR: revalidated every 7 days
  * Count: 197 pages
  */
+import { demonym } from '@/lib/seo/searchTitle'
 import { onePerCountry } from '@/lib/visa/onePerCountry'
 import { visaHref } from '@/lib/seo/visaHref'
 import Link from 'next/link'
@@ -115,7 +116,7 @@ export async function generateMetadata({
   if (!country) return { title: 'Visa-Free Countries | VisitPlane' }
 
   const year = new Date().getFullYear()
-  const title = clampTitle(`Visa-Free Countries for ${country.name} Passport Holders (${year})`)
+  const title = clampTitle(`${demonym(country.name)} Passport Visa-Free Countries (${year} List)`)
   const description = clampDesc(`Complete ${year} list: all countries ${country.name} passport holders can visit visa-free, visa on arrival, and with eVisa. Sortable by region, fee, and entry type. Updated ${new Date().toLocaleString('en', { month: 'long', year: 'numeric' })}.`)
   // Resolved nationality = the form the sitemap emits; the lookup also accepts
   // country-name slugs, which would otherwise self-canonicalise as duplicates.

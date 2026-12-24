@@ -14,6 +14,8 @@ import { getPublicClient } from '@/lib/supabase/public'
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { BY_NATIONALITY, BY_SLUG, COUNTRIES } from '@/lib/seo/countries'
+import { getPostBySlug } from '@/src/lib/posts'
+import { noindexedPostSet } from '@/lib/data/noindexedPosts'
 import TripEssentials from '@/components/affiliate/TripEssentials'
 
 // ISR: 24h edge cache per page. Empty generateStaticParams = nothing prerenders
@@ -133,6 +135,8 @@ export default async function CheapestVisasPage({
   if (allDests.length === 0) notFound()
 
   const top30   = allDests.slice(0, 30)
+  const guideSlug = `15-cheapest-countries-to-visit-from-${country.slug}-in-2026`
+  const cheapestGuide = noindexedPostSet.has(guideSlug) ? undefined : getPostBySlug(guideSlug)
   const freeOnes = top30.filter(d => d.parsedPrice === 0)
   const paidOnes = top30.filter(d => d.parsedPrice > 0 && d.parsedPrice !== Infinity)
   const cheapestPaid = paidOnes[0]
@@ -241,6 +245,13 @@ export default async function CheapestVisasPage({
 
         {/* Intro */}
         <p className="text-gray-600 leading-relaxed mb-8 max-w-3xl">{intro}</p>
+        {cheapestGuide && (
+          <p className="mb-8">
+            <Link href={`/blog/${cheapestGuide.slug}`} className="font-semibold text-emerald-700 underline">
+              {cheapestGuide.title}
+            </Link>
+          </p>
+        )}
 
         {/* Main sorted table */}
         <section className="mb-12">

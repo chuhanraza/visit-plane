@@ -32,6 +32,7 @@ import Byline from '@/components/eeat/Byline'
 import { getAuthor, authorPersonSchema } from '@/lib/data/authors'
 import { clampDesc } from '@/lib/seo/clamp'
 import { BY_NAME } from '@/lib/seo/countries'
+import { fixArticles, searchTitle } from '@/lib/seo/searchTitle'
 
 // High-intent pages where the mid-article capture offers the visa-checklist
 // lead magnet (download on submit) instead of the generic newsletter signup.
@@ -57,13 +58,19 @@ export function generateStaticParams() {
 }
 
 // ── Metadata ──────────────────────────────────────────────────────────────────
+/** The post with its title worded the way people search for it. */
+function getSearchPost(slug: string) {
+  const post = getPostBySlug(slug)
+  return post && { ...post, title: searchTitle(slug, post.title), excerpt: fixArticles(post.excerpt) }
+}
+
 export async function generateMetadata({
   params,
 }: {
   params: Promise<{ slug: string }>
 }): Promise<Metadata> {
   const { slug } = await params
-  const post = getPostBySlug(slug)
+  const post = getSearchPost(slug)
   if (!post) return { title: 'Post Not Found' }
 
   const ogUrl = `https://www.visitplane.com/api/og?title=${encodeURIComponent(post.title)}&category=${encodeURIComponent(post.category)}&emoji=${encodeURIComponent(post.coverEmoji)}`
@@ -143,7 +150,7 @@ async function getPostContent(slug: string): Promise<string> {
     // (see .blog-table-scroll in globals.css) so wide tables never read as
     // silently truncated.
     html = html.replace(/<table>/g, '<div class="blog-table-scroll"><table>').replace(/<\/table>/g, '</table></div>')
-    return html
+    return fixArticles(html)
   } catch {
     return '<p>Content not available.</p>'
   }
@@ -229,7 +236,7 @@ export default async function BlogPostPage({
   params: Promise<{ slug: string }>
 }) {
   const { slug } = await params
-  const post = getPostBySlug(slug)
+  const post = getSearchPost(slug)
   if (!post) notFound()
 
   const contentHtml = await getPostContent(slug)

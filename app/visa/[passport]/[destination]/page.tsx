@@ -8,6 +8,7 @@ import VisaPageClient, { type VisaRecord } from './VisaPageClient'
 import IvisaChoiceBox from '@/components/affiliate/IvisaChoiceBox'
 import { ivisaOffersRoute } from '@/src/lib/ivisa-routes'
 import { BY_NAME, BY_SLUG, OFFICIAL_VISA_PORTALS } from '@/lib/seo/countries'
+import { demonym } from '@/lib/seo/searchTitle'
 import { applyRouteOverride } from '@/lib/visa/routeOverrides'
 
 // Sourced row for the iVisa choice box (allowlisted routes only).
@@ -292,15 +293,14 @@ export async function generateMetadata({
   // ≤60 chars: no "| VisitPlane" suffix (it truncated ~90% of these titles in
   // SERPs) and short names for long countries. Keyword phrase kept intact.
   const d = titleName(destinationName)
-  const p = titleName(passportName)
   // Long names get a shorter wording instead of a title cut off mid-phrase.
   const titles = [
-    `${d} Visa Requirements for ${p} Citizens (2026)`,
-    `${d} Visa for ${p} Citizens (2026)`,
-    `${d} Visa for ${p} Citizens`,
+    `${d} Visa for ${demonym(passportName)} Citizens (2026): Fee & Rules`,
+    `${d} Visa for ${demonym(passportName)} Citizens (2026)`,
+    `${d} Visa for ${demonym(passportName)} Citizens`,
   ]
   const title = titles.find((t) => t.length <= 60) ?? titles[2]
-  const description = clampDesc(`${passportName} passport holders visiting ${destinationName}: ${visaType}${feeText}${procText}. Complete document checklist, step-by-step application guide, and official sources. Updated June 2026.`)
+  const description = clampDesc(`${destinationName} visa for ${demonym(passportName)} citizens: ${visaType}${feeText}${procText}. Requirements, documents, how to apply and official sources.`)
   const canonical   = `https://www.visitplane.com/visa/${encodeURIComponent(passportSlug)}/${encodeURIComponent(destinationSlug)}`
 
   return {
