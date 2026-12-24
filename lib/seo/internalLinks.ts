@@ -97,7 +97,7 @@ export function getRelatedPassportLinks(
   const popularDests = POPULAR_BY_REGION[passportContinent] ?? POPULAR_BY_REGION['AS']
 
   return popularDests
-    .filter(slug => slug !== excludeDestinationSlug)
+    .filter(slug => slug !== excludeDestinationSlug && slug !== COUNTRIES.find(c => c.nationality === passportNationality)?.slug)
     .slice(0, count)
     .map((destSlug, i) => {
       const destCountry = COUNTRIES.find(c => c.slug === destSlug)
@@ -119,7 +119,7 @@ export function getRelatedDestinationLinks(
   topNationalities: string[] = ['pakistani', 'indian', 'bangladeshi', 'nigerian', 'british', 'american'],
 ): InternalLink[] {
   return topNationalities
-    .filter(nat => nat !== excludePassportNationality)
+    .filter(nat => nat !== excludePassportNationality && COUNTRIES.find(c => c.nationality === nat)?.slug !== destinationSlug)
     .slice(0, 5)
     .map((nat, i) => {
       const ppCountry = COUNTRIES.find(c => c.nationality === nat)
