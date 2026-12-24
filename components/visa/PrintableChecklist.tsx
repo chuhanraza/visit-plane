@@ -1,6 +1,6 @@
 import type { VisaRecord } from '@/app/visa/[passport]/[destination]/VisaPageClient'
 import { resolveDocumentGroups } from '@/components/visa/DocumentChecklist'
-import { getOfficialRequirements } from '@/lib/data/officialRequirements'
+import { getOfficialRequirements } from '@/lib/data/requirements'
 
 // ─────────────────────────────────────────────────────────────────────────────
 // Print-only checklist. Hidden on screen (`hidden print:block`); when the user
