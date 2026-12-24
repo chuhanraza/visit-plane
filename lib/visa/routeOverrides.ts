@@ -20,10 +20,13 @@ const FEE_FREE: Record<string, string> = Object.fromEntries(
   LKA_FREE_ETA.map((p) => [`${p}|Sri Lanka`.toLowerCase(), 'eVisa (ETA) required: apply online before travel']),
 )
 
-// bahrain.bh service page (two-week single-entry eVisa: 9 BD visa + 4 BD
-// application), checked 25 Dec 2026.
-const BAHRAIN_FEE: Record<string, string> = Object.fromEntries(
-  ['Pakistan', 'India', 'Bangladesh', 'Philippines'].map((p) => [`${p}|Bahrain`.toLowerCase(), 'BHD 13']),
+// Official government fees for the four passports we check:
+// bahrain.bh (two-week eVisa: 9 BD + 4 BD application), checked 25 Dec 2026.
+// mfa.tj (single-entry e-Visa: 30 USD), checked 25 Dec 2026.
+const FIXED_FEE: Record<string, string> = Object.fromEntries(
+  Object.entries({ Bahrain: 'BHD 13', Tajikistan: '$30' }).flatMap(([dest, fee]) =>
+    ['Pakistan', 'India', 'Bangladesh', 'Philippines'].map((p) => [`${p}|${dest}`.toLowerCase(), fee]),
+  ),
 )
 
 const NON_TOURIST = /work|student|study|residen|official|diplomat|business/i
@@ -32,7 +35,7 @@ export function applyRouteOverride<T extends Row>(passport: string, destination:
   const key = `${passport}|${destination}`.toLowerCase()
   const visaType = OVERRIDES[key]
   const freeType = FEE_FREE[key]
-  const fixedFee = BAHRAIN_FEE[key]
+  const fixedFee = FIXED_FEE[key]
   if (!visaType && !freeType && !fixedFee) return rows
   return rows.map((r) => {
     if (NON_TOURIST.test(`${r.visa_type ?? r.type ?? ''}`)) return r
