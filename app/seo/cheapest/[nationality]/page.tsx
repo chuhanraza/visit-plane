@@ -6,6 +6,7 @@
  * ISR: revalidated every 7 days
  * Count: 197 pages
  */
+import { visaHref } from '@/lib/seo/visaHref'
 import Link from 'next/link'
 import { clampTitle, clampDesc } from '@/lib/seo/clamp'
 import { getPublicClient } from '@/lib/supabase/public'
@@ -285,7 +286,7 @@ export default async function CheapestVisasPage({
                       {priceDisplay}
                     </span>
                     <Link
-                      href={`/visa-requirements-for-${nationality}-citizens-to-${dSlug}`}
+                      href={visaHref(country.name, d.country_name)}
                       className="text-xs text-teal-600 hover:text-teal-800 font-medium shrink-0"
                     >
                       →
@@ -388,9 +389,9 @@ export default async function CheapestVisasPage({
           <div className="flex flex-wrap gap-2">
             {[
               { href: `/visa-free-countries-for-${nationality}-passport`, label: '🌍 All Visa-Free Countries' },
-              { href: `/visa-requirements-for-${nationality}-citizens-to-uae`, label: '🇦🇪 UAE Visa' },
-              { href: `/visa-requirements-for-${nationality}-citizens-to-turkey`, label: '🇹🇷 Turkey Visa' },
-              { href: `/visa-requirements-for-${nationality}-citizens-to-thailand`, label: '🇹🇭 Thailand Visa' },
+              { href: visaHref(country.name, 'UAE'), label: '🇦🇪 UAE Visa' },
+              { href: visaHref(country.name, 'Turkey'), label: '🇹🇷 Turkey Visa' },
+              { href: visaHref(country.name, 'Thailand'), label: '🇹🇭 Thailand Visa' },
               { href: '/cost-calculator', label: '🧮 Cost Calculator' },
               { href: '/checklist', label: '✅ Document Checklist' },
               { href: '/travel-insurance', label: '🛡️ Travel Insurance' },
