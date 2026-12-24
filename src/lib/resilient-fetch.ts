@@ -6,7 +6,7 @@
  * unavailable" (about 109k errors in 24 h on 3-4 Dec 2026).
  *
  * What it does (GET/HEAD only — reads, never writes):
- *  1. 5 s timeout per try, 2 tries (a hung page must fail fast, never hang for a minute).
+ *  1. 2 tries: 5 s, then 10 s (a busy database gets one longer chance; still never a minute).
  *  2. Remembers the last good response per URL in memory.
  *  3. If every try fails, serves that last good response (up to 7 days old)
  *     so the page still renders with the last known data.
@@ -51,7 +51,7 @@ export async function resilientFetch(input: RequestInfo | URL, init?: RequestIni
 
   for (let i = 0; i < TRIES; i++) {
     try {
-      const res = await fetch(input, { ...init, signal: AbortSignal.timeout(TIMEOUT_MS) })
+      const res = await fetch(input, { ...init, signal: AbortSignal.timeout(TIMEOUT_MS * (i + 1)) })
       // Read the body ONCE (no res.clone(): cloning tees the stream and keeps
       // native buffers alive) and hand the caller a fresh Response.
       const body = await res.text()
