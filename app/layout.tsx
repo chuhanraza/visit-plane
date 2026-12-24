@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { GoogleTagManager } from "@next/third-parties/google";
 import { NextIntlClientProvider } from "next-intl";
@@ -34,6 +34,13 @@ const geistMono = Geist_Mono({
 });
 
 // ─── 1. Metadata ──────────────────────────────────────────────────────────────
+export const viewport: Viewport = {
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#10B981" },
+    { media: "(prefers-color-scheme: dark)",  color: "#10B981" },
+  ],
+};
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.visitplane.com"),
 
@@ -74,10 +81,6 @@ export const metadata: Metadata = {
 
   // ── PWA manifest + theme ──────────────────────────────────────────────────
   manifest: "/manifest.json",
-  themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#10B981" },
-    { media: "(prefers-color-scheme: dark)",  color: "#10B981" },
-  ],
   appleWebApp: {
     capable:         true,
     statusBarStyle:  "default",

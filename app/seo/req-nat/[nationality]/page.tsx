@@ -81,7 +81,7 @@ export async function generateMetadata({
   params: Promise<{ nationality: string }>
 }): Promise<Metadata> {
   const { nationality } = await params
-  const country = NATIONALITY_TO_COUNTRY[nationality.toLowerCase()]
+  const country = NATIONALITY_TO_COUNTRY[nationality.toLowerCase()] ?? BY_NATIONALITY[nationality.toLowerCase()]?.name
   if (!country) return { title: 'Visa Requirements | VisitPlane' }
 
   const title       = clampTitle(`${country} Citizens Visa Requirements: 197 Countries (2026)`)
@@ -104,7 +104,7 @@ export default async function VisaRequirementsForNationalityPage({
   params: Promise<{ nationality: string }>
 }) {
   const { nationality } = await params
-  const country = NATIONALITY_TO_COUNTRY[nationality.toLowerCase()]
+  const country = NATIONALITY_TO_COUNTRY[nationality.toLowerCase()] ?? BY_NATIONALITY[nationality.toLowerCase()]?.name
   if (!country) {
     // Old links used the country name (…-for-india-citizens) instead of the nationality.
     const byName = BY_NAME[nationality.toLowerCase().replace(/-/g, ' ')]
