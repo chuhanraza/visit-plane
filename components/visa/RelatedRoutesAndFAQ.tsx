@@ -4,6 +4,7 @@ import { BY_NAME } from '@/lib/seo/countries'
 import { useState } from 'react'
 import Link from 'next/link'
 import { blogPosts } from '@/src/lib/posts'
+import { redirectedSlugSet } from '@/lib/data/blogRedirectSlugs'
 import { getDemonym } from '@/lib/data/demonyms'
 
 // ─── Dedupe a list of country names by normalized slug (case/whitespace safe) ──
@@ -142,6 +143,7 @@ export default function RelatedRoutesAndFAQ({
 
   // Auto-match blog posts
   const relatedBlogs = blogPosts
+    .filter(p => !redirectedSlugSet.has(p.slug))
     .filter(p =>
       p.passportCountry?.toLowerCase() === passportName.toLowerCase() ||
       p.destinationCountry?.toLowerCase() === destinationName.toLowerCase() ||
