@@ -269,17 +269,29 @@ export default async function Template4Page({
   })()
 
   // Documents
-  const baseDocuments = documents.length > 0 ? documents : [
+  // Default checklist only when we hold no per-route documents. Embassy-only items
+  // (forms, employment letter, tax returns) are not listed for simpler entry types.
+  const embassyDocuments = [
     { name: 'Valid Passport', detail: `Minimum 6 months validity beyond your stay. At least 2 blank pages for ${destName} stamps.`, mandatory: true },
     { name: 'Visa Application Form', detail: `Download from the official ${destName} embassy website. Complete in block capitals.`, mandatory: true },
     { name: '2 Passport Photos', detail: 'White background, taken in the last 6 months. 3.5 × 4.5 cm standard.', mandatory: true },
-    { name: 'Return / Onward Flight Ticket', detail: 'Confirmed booking showing you will leave ${destName} before visa expiry.', mandatory: true },
+    { name: 'Return / Onward Flight Ticket', detail: `Confirmed booking showing you will leave ${destName} before visa expiry.`, mandatory: true },
     { name: 'Proof of Accommodation', detail: 'Hotel confirmation for entire stay, or host invitation letter.', mandatory: true },
-    { name: 'Bank Statement (3–6 months)', detail: 'Shows sufficient funds — minimum ~$50–100/day depending on ${destName} cost of living.', mandatory: true },
+    { name: 'Bank Statement (3–6 months)', detail: `Shows sufficient funds — minimum ~$50–100/day depending on ${destName} cost of living.`, mandatory: true },
     { name: 'Travel Insurance', detail: 'Medical + repatriation coverage. Minimum USD 30,000 recommended.', mandatory: cat === 'visa_required' },
     { name: 'Employment Letter / NOC', detail: 'Confirms employment, salary, and leave approval for trip dates.', mandatory: false },
     { name: 'Income Tax Returns', detail: 'Last 2–3 years ITRs demonstrating financial stability.', mandatory: false },
   ]
+  const simpleDocuments = [
+    { name: 'Valid Passport', detail: `Usually at least 6 months validity beyond your stay, with a blank page for ${destName} stamps.`, mandatory: true },
+    ...(cat === 'evisa' ? [{ name: 'Online Application', detail: 'Passport scan and a recent photo, uploaded on the official portal.', mandatory: true }] : []),
+    ...(cat === 'visa_on_arrival' ? [{ name: 'Passport Photo and Fee', detail: 'Some counters ask for a photo. Carry the fee in cash.', mandatory: false }] : []),
+    { name: 'Return / Onward Ticket', detail: `Officers may ask to see that you will leave ${destName} on time.`, mandatory: false },
+    { name: 'Proof of Accommodation', detail: 'Hotel booking or host details.', mandatory: false },
+    { name: 'Proof of Funds', detail: 'A recent bank statement or cards, in case immigration asks.', mandatory: false },
+    { name: 'Travel Insurance', detail: 'Medical cover is recommended.', mandatory: false },
+  ]
+  const baseDocuments = documents.length > 0 ? documents : cat === 'visa_required' ? embassyDocuments : simpleDocuments
 
   // Application steps
   const steps = (() => {
@@ -291,7 +303,7 @@ export default async function Template4Page({
     ]
     if (cat === 'visa_on_arrival') return [
       { n: 1, title: 'Prepare documents',         detail: `Bring: passport (6+ months validity), return ticket, hotel booking, ${fee !== 'Check official source' ? `${fee} in cash` : 'visa fee in cash'}, and any required photos.` },
-      { n: 2, title: 'Land in ${destName}',       detail: 'Follow signs to "Visa on Arrival" counter. This is separate from the main immigration queue.' },
+      { n: 2, title: `Land in ${destName}`,       detail: 'Follow signs to "Visa on Arrival" counter. This is separate from the main immigration queue.' },
       { n: 3, title: 'Fill in application',       detail: 'Complete the arrival form. Write exactly as it appears in your passport.' },
       { n: 4, title: 'Pay the fee',               detail: `Pay ${fee}. Some airports accept card; bring cash to be safe.` },
       { n: 5, title: 'Receive your visa',         detail: `Your passport will be stamped. Check the authorized stay dates immediately.` },
@@ -318,11 +330,15 @@ export default async function Template4Page({
   // Cost breakdown
   const costItems = [
     { item: 'Visa application fee', cost: fee },
-    { item: 'VAC service charge (if applicable)', cost: 'USD 15–50' },
-    { item: 'Biometric fee (if applicable)', cost: 'USD 10–20' },
+    ...(cat === 'visa_required' ? [
+      { item: 'VAC service charge (if applicable)', cost: 'USD 15–50' },
+      { item: 'Biometric fee (if applicable)', cost: 'USD 10–20' },
+    ] : []),
     { item: 'Travel insurance', cost: 'USD 20–60' },
-    { item: 'Document notarization', cost: 'Varies by country' },
-    { item: 'Courier delivery (optional)', cost: 'USD 10–30' },
+    ...(cat === 'visa_required' ? [
+      { item: 'Document notarization', cost: 'Varies by country' },
+      { item: 'Courier delivery (optional)', cost: 'USD 10–30' },
+    ] : []),
   ]
 
   // JSON-LD
@@ -351,7 +367,7 @@ export default async function Template4Page({
     { q: `How long can ${passNational} stay in ${destName}?`, a: `${passNational} can stay in ${destName} for up to ${maxStay} per visit. Overstays incur fines and can result in entry bans.` },
     { q: `What is the ${destName} visa fee for ${passNational}?`, a: `The visa fee is ${fee}. ${req?.fee_notes ?? 'Additional service charges from VACs may apply.'}` },
     { q: `How long does ${destName} visa processing take for ${passNational}?`, a: `Processing typically takes ${proc}. Apply at least 2–4 weeks before your travel date to avoid issues.` },
-    { q: `What documents do ${passNational} need for a ${destName} visa?`, a: `Essential documents: valid passport (6+ months), completed form, 2 passport photos, return ticket, accommodation proof, bank statement, and travel insurance.` },
+    { q: `What documents do ${passNational} need for a ${destName} visa?`, a: cat === 'visa_required' ? `Essential documents: valid passport (6+ months), completed form, 2 passport photos, return ticket, accommodation proof, bank statement, and travel insurance.` : `Usually a valid passport (6+ months)${cat === 'evisa' ? ', a passport scan and photo for the online application' : ''}. Carry a return ticket, accommodation details and proof of funds in case you are asked. Check the official source.` },
     { q: `Can ${passNational} get a ${destName} visa on arrival?`, a: cat === 'visa_on_arrival' ? `Yes. ${passNational} can get a ${destName} visa on arrival at the airport. Fee: ${fee}.` : cat === 'visa_free' ? `${passNational} don't need any visa for ${destName}.` : `No. ${passNational} must apply for a ${vLabel} before traveling to ${destName}.` },
     { q: `What happens if a ${destName} visa application is rejected for ${passNational}?`, a: `If rejected, you'll receive a refusal notice. You can: (1) appeal if grounds exist, (2) reapply with stronger supporting documents, or (3) apply with help from a licensed immigration consultant. Don't book travel until you have an approved visa.` },
     { q: `Where do ${passNational} apply for a ${destName} visa?`, a: cat === 'evisa' ? `Apply online at ${appUrl ?? 'the official eVisa portal'}. No embassy visit needed.` : cat === 'visa_on_arrival' ? `${passNational} apply at the ${destName} immigration counter on arrival.` : `Apply at the ${destName} embassy in ${passName}, or at an authorised VAC (VFS Global or BLS International).` },
