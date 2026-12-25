@@ -7,6 +7,7 @@
  *
  * Falls back gracefully when no DB record exists yet.
  */
+import { fixDeadLinks } from '@/lib/data/deadLinks'
 import { useState } from 'react'
 
 // ─── Types ────────────────────────────────────────────────────────────────────
@@ -467,7 +468,7 @@ export default function VisaRequirementsBlock({
                   <td className="px-4 py-3.5 sm:px-5 font-medium text-gray-500 bg-gray-50">Apply At</td>
                   <td className="px-4 py-3.5 sm:px-5">
                     <a
-                      href={req.application_url}
+                      href={fixDeadLinks(req.application_url)}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-teal-600 font-semibold hover:underline text-sm"
