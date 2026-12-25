@@ -14,7 +14,7 @@ import {
 const URL = 'https://www.visitplane.com/visa-data/document-requirements-index'
 
 export const metadata: Metadata = {
-  title: 'Visa Document Requirements Index — Curated from Official Sources | VisitPlane',
+  title: 'Visa Document Requirements by Country | VisitPlane',
   description:
     'How many documents each visa route actually requires, transcribed from official consulate, VAC and government requirement sheets. Sortable, fully cited, with a link to every route’s official source.',
   alternates: { canonical: URL },

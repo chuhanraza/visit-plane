@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Visa Vault — Save Your Visa Application Details Securely | VisitPlane',
+  title: 'Visa Vault: Save Your Visa Application Details | VisitPlane',
   description:
     'Visa Vault keeps your reusable visa application details — passport info, addresses, employment — in one place on your device, so you never re-type them per form.',
   alternates: { canonical: 'https://www.visitplane.com/visa-vault' },
