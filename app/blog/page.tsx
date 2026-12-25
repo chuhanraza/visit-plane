@@ -2,6 +2,7 @@ import Link from 'next/link'
 import type { Metadata } from 'next'
 import type { ReactNode } from 'react'
 import { blogPosts, getAllCategories, toSlug, type BlogPost } from '@/src/lib/posts'
+import { redirectedSlugSet } from '@/lib/data/blogRedirectSlugs'
 import { getBlogCardImage, CATEGORY_COLORS } from '@/utils/blogPhotos'
 import { searchTitle } from '@/lib/seo/searchTitle'
 import BlogBreadcrumb from '@/components/blog/BlogBreadcrumb'
@@ -163,7 +164,8 @@ function IndexPostCard({ post }: { post: BlogPost }) {
 }
 
 export default function BlogPage() {
-  const sorted = [...blogPosts].sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime())
+  const live = blogPosts.filter((p) => !redirectedSlugSet.has(p.slug))
+  const sorted = [...live].sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime())
   const [featured, ...rest] = sorted
   const grid = rest.slice(0, GRID_COUNT)
   const categories = getAllCategories()
@@ -187,7 +189,7 @@ export default function BlogPage() {
                 Know exactly what documents, fees, and processing times to expect — for 197 countries, with links to official sources.
               </p>
               <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs font-semibold uppercase tracking-wide" style={{ color: 'var(--vp-muted)' }}>
-                <span>{blogPosts.length}+ Guides</span>
+                <span>{live.length}+ Guides</span>
                 <span aria-hidden="true">·</span>
                 <span>197 Countries</span>
                 <span aria-hidden="true">·</span>

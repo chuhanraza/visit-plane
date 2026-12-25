@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
 import { searchPosts, blogPosts } from '@/src/lib/posts'
+import { redirectedSlugSet } from '@/lib/data/blogRedirectSlugs'
 import BlogBreadcrumb from '@/components/blog/BlogBreadcrumb'
 import PostGrid from '@/components/blog/PostGrid'
 import RouteSearchBar from '@/components/blog/RouteSearchBar'
@@ -29,7 +30,7 @@ export default async function SearchPage({
 }) {
   const { q } = await searchParams
   const query = (q ?? '').trim()
-  const results = query ? searchPosts(query) : []
+  const results = query ? searchPosts(query).filter((p) => !redirectedSlugSet.has(p.slug)) : []
 
   return (
     <div className="min-h-screen bg-white antialiased" style={{ color: 'var(--vp-ink)' }}>

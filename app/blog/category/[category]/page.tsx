@@ -8,6 +8,7 @@ import {
   toSlug,
   type BlogCategory,
 } from '@/src/lib/posts'
+import { redirectedSlugSet } from '@/lib/data/blogRedirectSlugs'
 import BlogBreadcrumb from '@/components/blog/BlogBreadcrumb'
 import BlogEmailCapture from '@/components/blog/BlogEmailCapture'
 import PostGrid from '@/components/blog/PostGrid'
@@ -74,7 +75,7 @@ export default async function CategoryPage({
   const name = categoryFromSlug(category)
   if (!name) notFound()
 
-  const posts = getPostsByCategory(name)
+  const posts = getPostsByCategory(name).filter((p) => !redirectedSlugSet.has(p.slug))
 
   return (
     <div className="min-h-screen bg-[#FAFAFA] text-[#1A1A1A] antialiased">

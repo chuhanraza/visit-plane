@@ -782,7 +782,8 @@ export default function VisaVaultPage() {
   }, [profile])
 
   if (!mounted) return (
-    <div className="min-h-screen bg-[#FAFAFA] flex items-center justify-center">
+    <div className="min-h-screen bg-[#FAFAFA] flex flex-col items-center justify-center gap-3">
+      <h1 className="text-2xl font-extrabold text-[#0f0c29]">Visa Vault</h1>
       <div className="flex items-center gap-2 text-teal-600">
         <svg className="h-5 w-5 animate-spin" fill="none" viewBox="0 0 24 24">
           <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4"/>

@@ -2,6 +2,7 @@ import Link from 'next/link'
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { getAllTags, tagFromSlug, getPostsByTag } from '@/src/lib/posts'
+import { redirectedSlugSet } from '@/lib/data/blogRedirectSlugs'
 import BlogBreadcrumb from '@/components/blog/BlogBreadcrumb'
 import BlogEmailCapture from '@/components/blog/BlogEmailCapture'
 import PostGrid from '@/components/blog/PostGrid'
@@ -56,7 +57,7 @@ export default async function TagPage({
   const name = tagFromSlug(tag)
   if (!name) notFound()
 
-  const posts = getPostsByTag(tag)
+  const posts = getPostsByTag(tag).filter((p) => !redirectedSlugSet.has(p.slug))
   const relatedTags = getAllTags().filter((t) => t.slug !== tag).slice(0, 12)
 
   return (
