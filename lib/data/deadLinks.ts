@@ -24,6 +24,7 @@ const DEAD_LINKS: [RegExp, string][] = [
   [/https:\/\/immigration\.gov\.ng\/wp-content\/uploads\/2026\/04\/SERVICE-LEVEL-AGREEMENT-2026_\.pdf(?![\w\-.\/?=%])/g, 'https://immigration.gov.ng/'],
   [/https:\/\/invest\.gov\.kg\/visa-free-regime\/(?![\w\-.\/?=%])/g, 'https://invest.gov.kg/'],
   [/https:\/\/www\.dha\.gov\.za\/index\.php\/immigration-services\/visas(?![\w\-.\/?=%])/g, 'https://www.dha.gov.za/'],
+  [/https:\/\/www\.imi\.gov\.my\/index\.php\/en\/main-services\/visa\/temporary-visit-pass-tvp\/visit\.html/g, 'https://malaysiavisa.imi.gov.my/'],
 ]
 
 export function fixDeadLinks(markdown: string): string {

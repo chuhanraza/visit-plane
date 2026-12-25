@@ -1,5 +1,6 @@
 'use client'
 
+import { fixDeadLinks } from '@/lib/data/deadLinks'
 import { useState, useMemo, useCallback, useEffect, useRef } from 'react'
 import dynamic from 'next/dynamic'
 import type { OfficialSource } from '@/data/officialSources'
@@ -227,7 +228,7 @@ export default function VisaPageClient({
 
   // Handle "Get My Visa" — open apply URL or scroll to how-to-apply
   const handleApply = useCallback(() => {
-    const url = ((primaryVisa?.apply_url ?? primaryVisa?.application_url ?? '') as string).toString()
+    const url = fixDeadLinks(((primaryVisa?.apply_url ?? primaryVisa?.application_url ?? '') as string).toString())
     if (url && url.startsWith('http')) {
       window.open(url, '_blank', 'noopener,noreferrer')
     } else {
