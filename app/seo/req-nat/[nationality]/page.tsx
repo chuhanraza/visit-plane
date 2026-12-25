@@ -160,7 +160,7 @@ export default async function VisaRequirementsForNationalityPage({
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.visitplane.com' },
-      { '@type': 'ListItem', position: 2, name: 'Visa Requirements', item: 'https://www.visitplane.com/visa-requirements' },
+      { '@type': 'ListItem', position: 2, name: 'Visa Requirements', item: 'https://www.visitplane.com/' },
       { '@type': 'ListItem', position: 3, name: `${country} Citizens`, item: `https://www.visitplane.com/visa-requirements-for-${nationality.toLowerCase()}-citizens` },
     ],
   }
@@ -176,7 +176,7 @@ export default async function VisaRequirementsForNationalityPage({
           <ol className="flex items-center gap-1.5 py-2.5 text-xs text-gray-400 flex-wrap">
             <li><Link href="/" className="hover:text-[#14B8A6] transition-colors">Home</Link></li>
             <li aria-hidden="true">›</li>
-            <li><Link href="/visa-requirements" className="hover:text-[#14B8A6] transition-colors">Visa Requirements</Link></li>
+            <li><Link href="/" className="hover:text-[#14B8A6] transition-colors">Visa Requirements</Link></li>
             <li aria-hidden="true">›</li>
             <li className="font-medium text-[#1F2937]" aria-current="page">{country} Citizens</li>
           </ol>
