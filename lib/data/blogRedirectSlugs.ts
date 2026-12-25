@@ -34,6 +34,23 @@ export const redirectedSlugs: string[] = [
   "nigeria-to-thailand-visa-requirements-2026",
   "pakistan-to-south-korea-visa-requirements-2026",
   "pakistan-to-spain-schengen-visa-requirements-2026",
+  "pakistan-to-qatar-visa-requirements-how-to-apply-2026",
+  "pakistan-to-china-visa-requirements-how-to-apply-2026",
+  "pakistan-to-saudi-arabia-visa-requirements-how-to-apply-2026",
+  "pakistan-to-malaysia-visa-requirements-how-to-apply-2026",
+  "pakistan-to-singapore-visa-requirements-how-to-apply-2026",
+  "pakistan-to-japan-visa-requirements-how-to-apply-2026",
+  "india-to-azerbaijan-visa-requirements-how-to-apply-2026",
+  "bangladesh-to-malaysia-visa-requirements-how-to-apply-2026",
+  "india-to-vietnam-visa-requirements-2026",
+  "pakistan-to-italy-schengen-visa-requirements-2026",
+  "australia-visa-processing-time-from-india-how-long-it-really-takes-2026",
+  "france-visa-processing-time-from-india-how-long-it-really-takes-2026",
+  "germany-visa-processing-time-from-india-how-long-it-really-takes-2026",
+  "italy-visa-processing-time-from-india-how-long-it-really-takes-2026",
+  "how-much-does-a-portugal-visa-cost-from-india-2026-fees-hidden-charges",
+  "how-much-maldives-visa-cost-from-india-2026",
+  "how-much-does-a-canada-visa-cost-from-india-2026-fees-hidden-charges",
 ]
 
 export const redirectedSlugSet = new Set(redirectedSlugs)

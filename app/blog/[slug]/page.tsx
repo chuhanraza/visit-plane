@@ -32,7 +32,7 @@ import Byline from '@/components/eeat/Byline'
 import { getAuthor, authorPersonSchema } from '@/lib/data/authors'
 import { clampDesc } from '@/lib/seo/clamp'
 import { BY_NAME } from '@/lib/seo/countries'
-import { fixArticles, searchTitle } from '@/lib/seo/searchTitle'
+import { fixArticles, searchTitle, shortTitle } from '@/lib/seo/searchTitle'
 
 // High-intent pages where the mid-article capture offers the visa-checklist
 // lead magnet (download on submit) instead of the generic newsletter signup.
@@ -81,7 +81,7 @@ export async function generateMetadata({
     // No brand suffix: post titles are written to the ~60-char SERP limit, and
     // even " | VisitPlane" (13 chars) truncated most of them. Google appends
     // the site name to SERP titles on its own.
-    title: post.title,
+    title: shortTitle(post.title),
     description: clampDesc(post.excerpt),
     alternates: { canonical },
     // Sprint 5 content prune: dead doorway clones are de-indexed (reversible —
