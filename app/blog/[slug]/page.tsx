@@ -28,6 +28,7 @@ import BlogBreadcrumb from '@/components/blog/BlogBreadcrumb'
 import { isInsuranceRequired, affiliateTrackingUrl } from '@/src/lib/affiliates'
 import { noindexedPostSet } from '@/lib/data/noindexedPosts'
 import { redirectedSlugSet } from '@/lib/data/blogRedirectSlugs'
+import { fixDeadLinks } from '@/lib/data/deadLinks'
 import Byline from '@/components/eeat/Byline'
 import { getAuthor, authorPersonSchema } from '@/lib/data/authors'
 import { clampDesc } from '@/lib/seo/clamp'
@@ -137,7 +138,7 @@ async function getPostContent(slug: string): Promise<string> {
   try {
     const raw = await readPostMarkdown(slug)
     const { content } = matter(raw)
-    const result = await remark().use(remarkGfm).use(remarkHtml).process(content)
+    const result = await remark().use(remarkGfm).use(remarkHtml).process(fixDeadLinks(content))
     // Inject sequential IDs into h2/h3 tags for TOC scroll-spy
     let idx = 0
     let html = result.toString().replace(/<(h[23])([^>]*)>/g, (_match, tag, rest) => {
