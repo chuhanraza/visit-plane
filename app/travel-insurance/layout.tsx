@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Travel Insurance for Visa Applications — Coverage Guide | VisitPlane',
+  title: 'Travel Insurance for Visa Applications (2026) | VisitPlane',
   description:
     'Understand the travel medical insurance many visas require (e.g. Schengen €30,000 cover), what to look for, and how to compare policies before you apply.',
   alternates: { canonical: 'https://www.visitplane.com/travel-insurance' },
