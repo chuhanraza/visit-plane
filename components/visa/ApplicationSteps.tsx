@@ -1,5 +1,6 @@
 'use client'
 
+import { fixDeadLinks } from '@/lib/data/deadLinks'
 import { useState } from 'react'
 import type { VisaRecord } from '@/app/visa/[passport]/[destination]/VisaPageClient'
 import { getCuratedDestinationFee } from '@/lib/data/destinationFees'
@@ -30,7 +31,7 @@ function resolveApplyInfo(destinationName: string, record: VisaRecord): {
   altUrl?: string
 } {
   const dest = destinationName.toLowerCase()
-  const stored = (record.apply_url ?? record.application_url ?? '').toString().trim()
+  const stored = fixDeadLinks((record.apply_url ?? record.application_url ?? '').toString().trim())
   if (stored.startsWith('http')) return { url: stored, label: 'Apply at official portal' }
 
   if (dest.includes('uae') || dest.includes('united arab')) return {
