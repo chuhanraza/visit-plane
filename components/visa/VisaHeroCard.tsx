@@ -1,5 +1,6 @@
 'use client'
 
+import { fixDeadLinks } from '@/lib/data/deadLinks'
 import { demonym } from '@/lib/seo/searchTitle'
 import { useState, useEffect } from 'react'
 import type { VisaRecord } from '@/app/visa/[passport]/[destination]/VisaPageClient'
@@ -77,7 +78,7 @@ function IBookmark({ filled }: { filled: boolean }) { return <svg className="h-[
 
 // ─── Data resolvers (unchanged logic) ───────────────────────────────────────
 function resolveApplyUrl(record: VisaRecord, destinationName: string): string {
-  const url = (record.apply_url ?? record.application_url ?? '').toString().trim()
+  const url = fixDeadLinks((record.apply_url ?? record.application_url ?? '').toString().trim())
   if (url && url.startsWith('http')) return url
   const dest = destinationName.toLowerCase()
   if (dest.includes('uae') || dest.includes('united arab'))  return 'https://smartservices.icp.gov.ae'
