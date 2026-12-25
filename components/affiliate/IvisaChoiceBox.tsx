@@ -4,9 +4,10 @@
  * row. Never claims iVisa is official or guarantees approval.
  */
 import { affiliateTrackingUrl } from '@/src/lib/affiliates'
+import { fixDeadLinks } from '@/lib/data/deadLinks'
 
 export default function IvisaChoiceBox({
-  passportName, destinationName, passportIso, destIso, portalUrl, fee,
+  passportName, destinationName, passportIso, destIso, portalUrl: rawPortalUrl, fee,
 }: {
   passportName: string
   destinationName: string
@@ -15,6 +16,7 @@ export default function IvisaChoiceBox({
   portalUrl: string
   fee: string // e.g. "USD 30", "Free", or "the fee shown on the official portal"
 }) {
+  const portalUrl = fixDeadLinks(rawPortalUrl)
   const host = portalUrl.replace(/^https?:\/\//, '').replace(/\/.*$/, '')
   const href = affiliateTrackingUrl('ivisa', {
     placement: 'visa_page', destIso, routePassport: passportIso,
