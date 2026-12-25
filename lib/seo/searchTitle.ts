@@ -14,7 +14,42 @@ const VOWEL_COUNTRIES =
 /** "a Australia visa" -> "an Australia visa" */
 export const fixArticles = (s: string): string => s.replace(VOWEL_COUNTRIES, '$1n ')
 
+/** "for India Students" -> "for Indian Students" */
+const demonymStudents = (t: string): string =>
+  t.replace(/ for (.+?) Students\b/, (_m, c: string) => ` for ${demonym(c)} Students`)
+
+const TRIMS: [RegExp, string][] = [
+  [/: Requirements & How to Apply/, ': How to Apply'],
+  [/: (?:e-Visa )?Requirements & How to Apply/, ': How to Apply'],
+  [/ Tourists? eVisa & How to Apply| Tourist eVisa & How to Apply/, ' How to Apply'],
+  [/: Complete Step-by-Step Guide/, ' Guide'],
+  [/: Top Reasons & How to Avoid Them| \(Top Reasons \+ How to Avoid Them\)/, ''],
+  [/: Which Is Easier to Get\?/, ': Which Is Easier?'],
+  [/: Which Should You Choose\?/, ''],
+  [/: Weather, Seasons & Cheapest Months/, ': Weather & Cheap Months'],
+  [/: Visa, Budget, Best Time & Itinerary/, ': Visa, Budget & Itinerary'],
+  [/: What Travelers Need to Know/, ''],
+  [/ Successfully \(Step-by-Step\)/, ''],
+  [/^How to Write a Winning SOP for /, 'SOP for '],
+  [/: Proof of Funds Explained/, ': Proof of Funds'],
+  [/ \(Schengen\)/, ''],
+]
+
+/** Browser/search title: drop filler until it fits (~60 chars). H1 keeps the full title. */
+export function shortTitle(title: string): string {
+  let t = title
+  for (const [re, to] of TRIMS) {
+    if (t.length <= 60) break
+    t = t.replace(re, to)
+  }
+  return t
+}
+
 export function searchTitle(slug: string, title: string): string {
+  return demonymStudents(rewordTitle(slug, title))
+}
+
+function rewordTitle(slug: string, title: string): string {
   if (/^how-much-.*visa-cost-from-/.test(slug)) {
     const m = /^(?:How Much Does an? )?(.+?) Visa Cost from (.+?)(?:\?| \(|:)/.exec(title)
     if (m) {
