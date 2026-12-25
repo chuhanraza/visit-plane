@@ -14,7 +14,7 @@ import {
 const URL = 'https://www.visitplane.com/visa-data/visa-cost-index'
 
 export const metadata: Metadata = {
-  title: 'Visa Cost Index 2026 — Tourist Visa Fees by Destination | VisitPlane',
+  title: 'Visa Cost Index 2026: Tourist Visa Fees | VisitPlane',
   description:
     'Sortable index of typical tourist-visa fees across 180+ destinations, with regional medians and free-entry counts. Verify each fee at the official source.',
   alternates: { canonical: URL },
