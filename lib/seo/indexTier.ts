@@ -5,6 +5,8 @@
  * of the sitemap. Widen these sets once clicks recover (~600/day).
  * Names match the destinations table (passport_country / country_name).
  */
+import { PROVEN_VISA_ROUTES } from './provenRoutes'
+
 // Core audience passports — every destination indexed.
 const CORE_PASSPORTS = new Set([
   'Pakistan', 'India', 'Bangladesh', 'Nigeria', 'Egypt', 'Philippines',
@@ -30,5 +32,6 @@ const POPULAR_DESTINATIONS = new Set([
 
 export function isIndexableVisaRoute(passport: string, destination: string): boolean {
   if (CORE_PASSPORTS.has(passport)) return true
+  if (PROVEN_VISA_ROUTES.has(`${passport}>${destination}`)) return true
   return MAJOR_PASSPORTS.has(passport) && POPULAR_DESTINATIONS.has(destination)
 }
