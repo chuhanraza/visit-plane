@@ -34,6 +34,10 @@ const withSerwist = (cfg) => cfg; // passthrough — PWA disabled, no functional
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // Next sends "stale-while-revalidate=one year" by default, and browsers obey it: visitors
+  // kept seeing old pages after a deploy. One hour keeps copies fresh.
+  expireTime: 3600,
+
   // Cap the in-memory ISR cache at 10 MB (default 50 MB). Pages still persist to
   // disk under .next/server/app, so this only trims RAM. (Memory-leak hunt, 5 Dec 2026.)
   cacheMaxMemorySize: 10 * 1024 * 1024,
