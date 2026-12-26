@@ -79,6 +79,17 @@ const CORRECTIONS: Record<string, Fix> = {
       validity: SEE_PORTAL, apply_url: 'https://www.thaievisa.go.th',
     }]),
   ),
+  // karachi-cg.mfa.gov.tr, checked 27 Dec 2026: e-Visa only with a valid Schengen,
+  // US, UK or Irish visa or residence permit; others apply at a visa centre.
+  'pakistan|turkey': {
+    visa_type: 'Visa Required: apply at a visa application centre', fee: SEE_PORTAL, validity: SEE_PORTAL,
+    apply_url: 'https://karachi-cg.mfa.gov.tr/Mission/ShowInfoNote/390232',
+  },
+  // geoconsul.gov.ge, checked 27 Dec 2026: the e-Visa is conditional for this passport.
+  'pakistan|georgia': {
+    visa_type: 'Visa Required: check your case before applying', fee: SEE_PORTAL, validity: SEE_PORTAL,
+    apply_url: 'https://www.geoconsul.gov.ge/',
+  },
   // zw.mofa.go.kr: single entry, under 90 days, USD 40
   'zimbabwe|south korea': {
     visa_type: 'Visa Required: apply at the Korean embassy', fee: '$40', validity: 'Under 90 days',
