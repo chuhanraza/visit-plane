@@ -1,135 +1,71 @@
 ---
-title: "15 Countries With e-Visa for Pakistan Passport Holders (2026)"
+title: "e-Visa Countries for Pakistani Passport Holders (2026): Checked List"
 date: "2026-06-15"
-excerpt: "Fifteen destinations that operate an e-visa system Pakistani passport holders can commonly use in 2026 — apply online, skip the embassy queue, and confirm your eligibility."
+excerpt: "Which countries let Pakistani passport holders apply online, which need another visa first, and which popular places are not e-visa at all. Checked December 2026."
 category: "Travel Tips"
-readTime: "11 min read"
+readTime: "4 min read"
 coverEmoji: "💻"
 ---
 
-## Overview
+## The short answer
 
-An e-visa lets you apply online and skip the embassy queue — a huge convenience for Pakistani passport holders. This 2026 guide highlights fifteen destinations that operate e-visa systems many travellers can use.
+Several countries let you apply for a visa online with a Pakistani passport. But many "e-visa lists" on the internet are wrong: some countries on them give visa on arrival, some only accept online applications if you already hold another visa, and some do not offer it to Pakistanis at all.
 
-Visa rules change often, so always confirm the current requirement on the official government portal. Visa rules differ by nationality and change often, so treat this list as inspiration and **confirm your exact requirement** for each country with our [Visa Wizard](/wizard) before you book.
+**Checked 27 December 2026.** Rules change without notice, so open the official link and confirm before you pay for flights.
 
-> **Key takeaway:** These fifteen destinations operate online e-visa systems that Pakistani passport holders can commonly use. Always verify the current visa rule for your Pakistani passport before booking — our [Visa Wizard](/wizard) does it in seconds.
+## Apply online: confirmed on a government or embassy page
 
-## The List
+| Country | What you apply for | Where to apply |
+| --- | --- | --- |
+| Sri Lanka | Tourist ETA | [eta.gov.lk](https://www.eta.gov.lk/slvisa/) |
+| Thailand | e-Visa | [thaievisa.go.th](https://www.thaievisa.go.th/) |
+| Malaysia | eVisa | [malaysiavisa.imi.gov.my](https://malaysiavisa.imi.gov.my/evisa/evisa.jsp) |
+| Vietnam | E-visa (open to all nationalities) | [evisa.gov.vn](https://evisa.gov.vn/) |
+| Azerbaijan | e-Visa | [evisa.gov.az](https://evisa.gov.az/en/) |
+| Indonesia | Visit visa online (no visa on arrival) | [evisa.imigrasi.go.id](https://evisa.imigrasi.go.id/) |
 
-### 1. Thailand
+Good to know:
 
-Thailand is a perennial favourite for value — cheap street food, inexpensive transport, and beaches, temples, and mountains for every budget.
+- **Sri Lanka:** when we checked, the official site listed the tourist ETA as free for Pakistan, for a 30-day stay. Look at the fee on the site before you apply.
+- **Thailand:** since 1 January 2025, applications in Pakistan are online. You must show proof that you are in Pakistan. For Islamabad, the embassy FAQ says the fee is paid in cash at the embassy after you apply.
+- **Malaysia:** the High Commission in Islamabad says tourist visa applications can be made online, with 2 to 10 working days processing.
+- **Indonesia:** Pakistan is **not** on Indonesia's official visa on arrival list. Get your visa before you fly.
 
-### 2. Malaysia
+## Online portal exists: check your case first
 
-Malaysia delivers modern cities, rainforests, and island beaches at gentle prices, with Kuala Lumpur an affordable, well-connected hub.
+These countries run online visa systems. Extra conditions can apply to Pakistani passports, so check the portal before you pay anyone.
 
-### 3. Indonesia
+| Country | Official portal | What to check |
+| --- | --- | --- |
+| Kenya | [etakenya.go.ke](https://etakenya.go.ke/) | Travel authorisation (eTA) before you fly |
+| Tajikistan | [evisa.tj](https://www.evisa.tj/) | Visa type and permitted stay |
+| Zimbabwe | [evisa.gov.zw](https://www.evisa.gov.zw/) | Visa category for your passport |
+| Bahrain | [evisa.gov.bh](https://www.evisa.gov.bh/) | Extra documents, such as bank statements or residency |
+| Kyrgyzstan | [evisa.e-gov.kg](https://www.evisa.e-gov.kg/) | Several sources say a Gulf residency may be needed |
+| Cambodia | [evisa.gov.kh](https://www.evisa.gov.kh/) | Sources disagree on whether Pakistani passports are accepted |
 
-Indonesia — Bali especially — is one of the best-value destinations anywhere, with affordable stays, low-cost food, and stunning landscapes.
+## e-Visa only if you already hold another visa
 
-### 4. Maldives
+- **Turkey:** the e-Visa needs a valid Schengen, US, UK or Ireland visa or residence permit. Without one, apply for a sticker visa. ([Turkish Consulate, Karachi](https://karachi-cg.mfa.gov.tr/Mission/ShowInfoNote/390232))
+- **Georgia:** the e-Visa needs a valid Schengen or OECD country visa or residence permit. Without one, apply at a Georgian embassy or consulate. ([Georgia e-Visa portal](https://www.evisa.gov.ge/geovisa/countries/index.html))
 
-The Maldives, once luxury-only, is now accessible via guesthouse stays on local islands — turquoise water without a five-star price.
+## Often listed as e-visa, but not
 
-### 5. Sri Lanka
+- **Maldives:** no e-visa needed. A free 30-day visa is given on arrival. You need to fill in the [IMUGA arrival form](https://imuga.immigration.gov.mv/) and meet entry conditions. ([Maldives mission](https://un.mdvmission.gov.mv/index.php/en/consular/for-foreigners/entry-to-maldives))
+- **Nepal:** Pakistani visitors, as SAARC nationals, are generally given a free visa on arrival for a first visit of up to 30 days in a year. Confirm with [Nepal Immigration](https://www.immigration.gov.np/).
+- **Egypt:** we did not find Pakistan open for Egypt's online e-Visa. Plan to apply through the Embassy of Egypt.
+- **UAE and Qatar:** we could not confirm a simple direct tourist application for Pakistani passports from an official page. Check with the official immigration site or your airline.
 
-Sri Lanka packs beaches, tea-country hills, ancient cities, and wildlife into a compact, very affordable island.
+## Before you apply
 
-### 6. Turkey
+1. Check your passport has at least 6 months validity.
+2. Use only the official link. Look-alike sites charge extra and some are scams.
+3. Keep your return ticket, hotel booking and bank statement ready.
+4. Apply early. Online does not always mean fast.
+5. An approved e-visa does not guarantee entry. The border officer makes the final decision.
 
-Turkey is superb value — Istanbul's bazaars, Cappadocia's balloons, and the Aegean coast for less than comparable European trips.
+## Want help with the application?
 
-### 7. Azerbaijan
+You can always apply yourself on the official site. Private services, including our partner iVisa on some routes, charge their own service fee on top of the government fee.
 
-Azerbaijan blends the striking capital Baku with mountains and ancient sites, all at modest prices.
-
-### 8. Georgia
-
-Georgia offers dramatic mountains, ancient wine country, and charming Tbilisi at very low cost, with famous hospitality.
-
-### 9. United Arab Emirates
-
-The UAE offers free beaches, striking architecture, and frequent flight deals as a stopover; with planning, even a luxury-feeling trip is affordable.
-
-### 10. Qatar
-
-Qatar's Doha offers striking museums, souqs, and waterfronts, with free attractions and stopover deals keeping a short visit affordable.
-
-### 11. Vietnam
-
-Vietnam offers extraordinary value, from street food and cheap transport to dramatic scenery in Halong Bay and beyond.
-
-### 12. Cambodia
-
-Cambodia pairs the awe of Angkor Wat with very low day-to-day costs and a warm welcome.
-
-### 13. Kenya
-
-Kenya brings world-famous safaris, beaches, and vibrant Nairobi, with budget safaris making an iconic African trip attainable.
-
-### 14. Egypt
-
-Egypt offers the pyramids, the Nile, and Red Sea resorts at low day-to-day cost — a great-value bucket-list destination.
-
-### 15. Nepal
-
-Nepal is a budget traveller's dream — the Himalayas, vibrant Kathmandu, and world-class trekking at low cost.
-
-
-## How to Choose the Right One for You
-
-With so many options, narrow the field by being honest about what you want. If it's **beaches and relaxation**, the tropical destinations win. If it's **culture and history**, the bazaars, temples, and ancient sites point the way. If it's **adventure and scenery**, the mountains and national parks call. Then weigh three practical filters: the **flight cost and time** from your city, the **visa route** for your Pakistani passport, and the **season** you can travel. The best destination is the one where interest, cost, ease of entry, and timing all line up — not simply the cheapest name on paper.
-
-## Visa Rules Change — Always Confirm
-
-An e-visa is still a visa — you'll usually need a passport photo, funds, and travel details to apply. Visa policies are updated frequently: what was visa-free last year can require an e-visa this year, or vice versa. For your Pakistani passport specifically, confirm the rule for each destination directly before booking, and never commit to non-refundable travel until you know your entry route. Our [Visa Wizard](/wizard) checks the latest rules for your nationality, and our [document checklist](/checklist) helps you prepare anything you need to apply.
-
-## A Money-Saving Booking Checklist
-
-Whichever destination you pick, these habits keep costs down: search flights in **incognito mode** and set **fare alerts**; be flexible with dates and fly **midweek**; travel in the **shoulder or low season**; book accommodation a little **outside the centre** with good transport links; and prefer places with a kitchen or included breakfast. On the ground, eat where locals eat, use public transport, and buy sensible multi-day passes. None of these require sacrifice — they simply shift money from overheads to experiences.
-
-## When Is the Best Time to Go?
-
-Timing shapes both the price and the experience of any of these destinations. As a rule, the **shoulder seasons** offer the best balance of decent weather, lighter crowds, and lower prices. The **low season** is cheapest of all, with the trade-off of more rain or heat depending on the region, while **peak season** brings the finest conditions but the highest costs. If your dates are flexible, aim for the shoulder weeks and book early; if they're fixed, set your expectations to match the season. Check each destination's climate before you commit.
-
-## Practical Tips for Pakistani Travellers
-
-A few habits make these trips smoother and cheaper. Keep a **clean, multi-month bank history** so any visa application you do need is straightforward, and hold copies of previous visas and stamps to show a good travel record. Build a **realistic daily budget** for each destination rather than assuming all are equally cheap. Consider **shoulder-season travel** and **midweek flights**, and look at multi-country trips where neighbours are close together. Finally, register any required **travel details** (arrival cards, e-visas) before you fly.
-
-## How to Verify Before You Book
-
-Because entry rules for a Pakistani passport can change between the time you plan and the time you travel, build verification into your routine. Check the **official immigration source** for each destination, or use our [Visa Wizard](/wizard), which pulls the current rule for your nationality and trip. Confirm not just whether you need a visa, but the **passport-validity** requirement, any **proof of funds** or onward-ticket rule, and whether travel **insurance** is mandatory. Doing this before you pay for flights is the single best way to avoid an expensive surprise.
-
-## Don't Forget Insurance and the Essentials
-
-Budget travel shouldn't mean skipping the basics. **Travel insurance** is inexpensive relative to the cost of a medical or cancellation problem abroad, and some destinations require it. Carry **copies of your passport, visa, and bookings** stored offline and in the cloud, sort out **mobile data** with a local SIM or eSIM, and keep a little **local currency** for small purchases.
-
-## Consider Combining Destinations
-
-Several of these countries sit close enough together to combine into a single, better-value trip. Pairing neighbouring destinations spreads your long-haul airfare across more than one stop, and regional budget airlines make the short hops cheap. The key is to check the **entry rule for each** country on your route in advance, and plan the visas together.
-
-## Plan in the Right Order
-
-The golden rule for hassle-free, affordable travel: **decide, verify, then book.** Decide where to go, verify the current **visa rule for your Pakistani passport** with our [Visa Wizard](/wizard), and only then book flights and accommodation — keeping them refundable until any visa is secured. Reverse the order and the whole trip gets cheaper and calmer.
-
-## Build Your Own Shortlist
-
-The best use of a list like this is as a launchpad, not a verdict. Take the two or three destinations that genuinely appeal to you, check the **current visa rule for your Pakistani passport** for each, compare flight prices across your possible dates, and weigh the season. Within an afternoon you'll have a realistic shortlist tailored to your budget, your interests, and your passport — which beats any generic ranking. Then book in the right order: confirm the visa, then the flights, keeping everything flexible until your entry route is certain.
-
-## The Bottom Line
-
-For Pakistani travellers, the world is more open and affordable than it often seems — these 15 destinations prove you don't need a huge budget to travel well. But the deciding factor is always the visa: confirm your exact requirement for each country before you book, plan in the right order, and travel off-peak to save. Do that, and any of these makes for a brilliant trip.
-
-## Frequently Asked Questions
-
-See the FAQ section below for quick answers on choosing a destination, checking visa rules, and travelling cheaply. The short version: pick a couple of these 15 destinations, confirm the current visa rule for your Pakistani passport with our [Visa Wizard](/wizard), book in the right order, and travel off-peak to keep costs down. Visa rules change often, so always verify before booking.
-
-## Sources
-
-- VisitPlane Visa Wizard: https://www.visitplane.com/wizard
-- VisitPlane document checklist: https://www.visitplane.com/checklist
-- Confirm current entry rules with each destination's official immigration authority before travel
-
-*VisitPlane — visa requirements, decoded in seconds. Free, accurate, always updated. Visa rules and prices change constantly; always confirm the current requirement for your passport before booking.*
+Check your exact route with the [Visa Wizard](/wizard) and get your papers ready with the [document checklist](/checklist).
