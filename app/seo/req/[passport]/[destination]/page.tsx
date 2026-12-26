@@ -9,6 +9,7 @@
  *
  * ISR: revalidated every 30 days
  */
+import { applyRouteOverride, hasCorrection } from '@/lib/visa/routeOverrides'
 import { demonym } from '@/lib/seo/searchTitle'
 import { visaHref } from '@/lib/seo/visaHref'
 import Link from 'next/link'
@@ -236,9 +237,9 @@ export default async function Template1Page({
     fetchSeoContent(passportCountry.iso3, destinationCountry.iso3),
   ])
   if (rq.status === 'fulfilled') verifiedReq = rq.value
-  if (rl.status === 'fulfilled') legacyData = rl.value
+  if (rl.status === 'fulfilled') legacyData = applyRouteOverride(passportName, destinationName, rl.value)
   if (rr.status === 'fulfilled') relatedRoutes = rr.value
-  if (rs.status === 'fulfilled') seoContent = rs.value
+  if (rs.status === 'fulfilled' && !hasCorrection(passportName, destinationName)) seoContent = rs.value
   for (const r of [rq, rl, rr, rs]) {
     if (r.status === 'rejected') {
       console.error('[Template1Page] data fetch error for', passportName, '→', destinationName, r.reason)
@@ -284,7 +285,7 @@ export default async function Template1Page({
       : confidence === 'medium'
       ? { dot: 'bg-amber-300', text: 'Based on sources that cite the official portal — confirm the fee there before you pay' }
       : { dot: 'bg-red-400', text: 'Not yet verified — confirm every detail on the official portal before you apply' }
-  const appUrl         = verifiedReq?.application_url ?? OFFICIAL_VISA_PORTALS[destinationCountry.iso3]?.url
+  const appUrl         = verifiedReq?.application_url ?? primary?.apply_url ?? OFFICIAL_VISA_PORTALS[destinationCountry.iso3]?.url
   const portalName     = OFFICIAL_VISA_PORTALS[destinationCountry.iso3]?.name ?? `${destinationName} Official Portal`
   // iVisa offer: ONLY where an online eVisa really exists AND our requirement
   // row is verified with at least one official source. Never on unverified or

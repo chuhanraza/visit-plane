@@ -83,11 +83,13 @@ function resolveSteps(record: VisaRecord, passportName: string, destinationName:
   const curatedFee = getCuratedDestinationFee(destinationName)
   const feeResolved: string | null = isFree
     ? 'Free'
+    // "See <portal>" means unconfirmed: never fall back to a curated number.
+    : /^see /i.test(rawFee) ? null
     : rawFee && !/n\/a|contact|check/i.test(rawFee)
       ? (/^\$/.test(rawFee) ? rawFee : /^\d/.test(rawFee) ? `$${rawFee}` : rawFee)
       : (curatedFee && curatedFee !== '—' ? curatedFee : null)
   const feeDisplay = feeResolved ?? 'check official portal'
-  const processing = (record.processing_time ?? '3–5 business days').toString()
+  const processing = (record.processing_time ?? '3–5 business days').toString().trim()
   const applyInfo  = resolveApplyInfo(destinationName, record)
   // No field in the source data records the application METHOD (online eVisa
   // portal vs. VFS centre vs. in-person embassy visit) — asserting "Apply
@@ -155,7 +157,7 @@ function resolveSteps(record: VisaRecord, passportName: string, destinationName:
     {
       num: 5,
       emoji: '⏳',
-      title: `Wait ${processing} for approval`,
+      title: processing ? `Wait ${processing} for approval` : 'Wait for approval',
       summary: 'Your application is being reviewed by immigration',
       detail: 'You will receive status updates by email. You can also check your application status on the portal. Apply at least 2 weeks before your travel date to be safe.',
     },

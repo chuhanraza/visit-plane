@@ -92,7 +92,7 @@ function StickyMobileCTA({
     ? ((visaRecord.price ?? visaRecord.fee ?? visaRecord.cost ?? '') as string).toString().trim()
     : ''
   const feeDisplay = fee && !/n\/a|contact|check/i.test(fee)
-    ? (/^\$/.test(fee) ? fee : `$${fee}`)
+    ? (/^\d/.test(fee) ? `$${fee}` : fee)
     : ''
   // Only show a processing time if THIS route actually has one — a hardcoded
   // "3–5 business days" would be a false claim for most routes.

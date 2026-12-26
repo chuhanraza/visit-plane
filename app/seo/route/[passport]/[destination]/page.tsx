@@ -10,6 +10,7 @@
  *   1. visa_requirements table (verified, route-specific)
  *   2. destinations table (legacy, for page existence check + SEO hero)
  */
+import { applyRouteOverride } from '@/lib/visa/routeOverrides'
 import Link from 'next/link'
 import { clampTitle, clampDesc } from '@/lib/seo/clamp'
 import { getPublicClient } from '@/lib/supabase/public'
@@ -173,7 +174,7 @@ export default async function LongFormVisaPage({
   // to the error boundary (5xx) — Google retries 5xx, but drops 404s.
   if (!visaResult.ok) throw new Error('Visa data temporarily unavailable')
   if (visaResult.rows.length === 0) notFound()
-  const visaData = visaResult.rows
+  const visaData = applyRouteOverride(passportName, destinationName, visaResult.rows)
 
   const primary = visaData[0]
 
@@ -184,7 +185,7 @@ export default async function LongFormVisaPage({
       ? `${verifiedReq.fee_currency} ${verifiedReq.fee_amount}${verifiedReq.fee_currency !== 'USD' && verifiedReq.fee_amount_usd ? ` (≈ USD ${verifiedReq.fee_amount_usd})` : ''}`
       : primary.pricing ?? 'Pending verification'
 
-  const processingText = verifiedReq?.processing_label ?? primary.processing_time ?? 'Varies'
+  const processingText = verifiedReq?.processing_label ?? (primary.processing_time || 'Varies')
 
   const faqSchema = {
     '@context': 'https://schema.org',
@@ -311,7 +312,7 @@ export default async function LongFormVisaPage({
                 },
                 {
                   label: 'Processing',
-                  value: verifiedReq?.processing_label ?? primary.processing_time ?? 'Varies',
+                  value: verifiedReq?.processing_label ?? (primary.processing_time || 'Varies'),
                 },
                 {
                   label: 'Fee',

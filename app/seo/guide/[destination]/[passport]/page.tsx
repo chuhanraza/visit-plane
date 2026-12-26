@@ -9,6 +9,7 @@
  *
  * ISR: revalidated every 30 days
  */
+import { applyRouteOverride, hasCorrection } from '@/lib/visa/routeOverrides'
 import { demonym } from '@/lib/seo/searchTitle'
 import { visaHref } from '@/lib/seo/visaHref'
 import Link from 'next/link'
@@ -215,6 +216,8 @@ export default async function Template4Page({
     fetchFailed = true
   }
 
+  legacy = applyRouteOverride(passName, destName, legacy)
+  if (hasCorrection(passName, destName)) seoContent = null
   const primary = legacy[0] ?? null
   // Transient fetch failure → 5xx (retried by Google), never a 404 (deindexed).
   // EXCEPT during `next build`'s static generation: this page runs for every
