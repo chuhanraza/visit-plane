@@ -2,6 +2,9 @@
 import createNextIntlPlugin from 'next-intl/plugin';
 import { blogRedirects } from './lib/data/blogRedirects.mjs';
 import dns from 'node:dns';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import net from 'node:net';
 
 // The mini PC has no working IPv6 route, but Google/Supabase hosts return AAAA
@@ -15,6 +18,22 @@ if (typeof net.setDefaultAutoSelectFamily === 'function') net.setDefaultAutoSele
   const cur = process.env.NODE_OPTIONS || '';
   const missing = flags.filter((f) => !cur.includes(f));
   if (missing.length) process.env.NODE_OPTIONS = (cur + ' ' + missing.join(' ')).trim();
+}
+
+// The live server writes cached pages into .next/server/app while `next build` deletes
+// .next, so the delete failed with ENOTEMPTY and the deploy died (worse with more traffic).
+// A rename cannot hit that race: move the folder aside before Next cleans, then delete it.
+// Build workers load this file too; the env flag stops them touching the new output.
+if (process.argv.includes('build') && !process.env.VP_OLD_APP_MOVED) {
+  process.env.VP_OLD_APP_MOVED = '1';
+  const root = path.dirname(fileURLToPath(import.meta.url));
+  const old = path.join(root, `.next-old-${Date.now()}`);
+  try {
+    fs.renameSync(path.join(root, '.next', 'server', 'app'), old);
+    fs.rmSync(old, { recursive: true, force: true, maxRetries: 5 });
+  } catch {
+    // First build (no folder yet) or a failed cleanup: the build carries on.
+  }
 }
 
 const withNextIntl = createNextIntlPlugin('./i18n.ts');

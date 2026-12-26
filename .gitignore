@@ -51,3 +51,6 @@ next-env.d.ts
 
 # claude code agent files
 .claude/
+
+# folder moved aside during build (next.config.mjs)
+.next-old-*/
