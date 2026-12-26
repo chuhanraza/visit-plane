@@ -21,6 +21,7 @@ interface ApplicationStepsProps {
   visaRecord: VisaRecord | null
   passportName: string
   destinationName: string
+  ivisaHref?: string
 }
 
 // ─── Route-specific apply URL resolver ───────────────────────────────────────
@@ -66,7 +67,7 @@ function resolveApplyInfo(destinationName: string, record: VisaRecord): {
   return { url: '', label: 'Apply at the official embassy or immigration portal' }
 }
 
-function resolveSteps(record: VisaRecord, passportName: string, destinationName: string): Step[] {
+function resolveSteps(record: VisaRecord, passportName: string, destinationName: string, ivisaHref = ''): Step[] {
   const visaType = (record.visa_type ?? record.type ?? '').toString().toLowerCase()
   const isFree     = /free|no visa/i.test(visaType)
   const isArrival  = /arrival/i.test(visaType)
@@ -137,22 +138,30 @@ function resolveSteps(record: VisaRecord, passportName: string, destinationName:
       num: 3,
       emoji: '📝',
       title: 'Submit your application',
-      summary: hasKnownPortal
+      summary: ivisaHref
+        ? 'Apply online with iVisa, or directly with the government'
+        : hasKnownPortal
         ? applyInfo.label
         : 'Requirements and application steps vary — confirm the process (online, VFS centre, or in-person embassy visit) with the destination\'s embassy or VFS site',
-      detail: `Follow the official process for this visa — it may be an online portal, a VFS/visa centre appointment, or an in-person embassy visit depending on the destination. ${applyInfo.altLabel ?? ''} Double-check every requirement before submitting — errors or the wrong process can delay your application.`,
-      link: hasKnownPortal ? { href: applyInfo.url, label: `Open application portal →` } : undefined,
+      detail: ivisaHref
+        ? 'iVisa checks your photo and documents and submits the application. Check every detail before you pay.'
+        : `Follow the official process for this visa — it may be an online portal, a VFS/visa centre appointment, or an in-person embassy visit depending on the destination. ${applyInfo.altLabel ?? ''} Double-check every requirement before submitting — errors or the wrong process can delay your application.`,
+      link: ivisaHref ? { href: ivisaHref, label: 'Apply with iVisa' } : hasKnownPortal ? { href: applyInfo.url, label: `Open application portal →` } : undefined,
     },
     {
       num: 4,
       emoji: '💳',
       title: feeResolved === 'Free' ? 'No government visa fee' : feeResolved ? `Pay ${feeDisplay} visa fee` : 'Pay visa fee',
-      summary: feeResolved === 'Free'
+      summary: ivisaHref
+        ? (feeResolved === 'Free' ? 'No government fee; iVisa charges a service fee' : 'Government fee plus the iVisa service fee')
+        : feeResolved === 'Free'
         ? 'The official application is free of charge'
         : feeResolved
         ? `Pay ${feeDisplay} by credit or debit card through the official portal`
         : 'Pay the required fee by credit or debit card through the official portal (see fee at portal)',
-      detail: 'Only pay through the official government portal. Third-party services may charge extra fees. Save your payment receipt.',
+      detail: ivisaHref
+        ? 'iVisa is a private company and adds its own service fee. Save your payment receipt.'
+        : 'Only pay through the official government portal. Third-party services may charge extra fees. Save your payment receipt.',
     },
     {
       num: 5,
@@ -253,12 +262,13 @@ export default function ApplicationSteps({
   visaRecord,
   passportName,
   destinationName,
+  ivisaHref = '',
 }: ApplicationStepsProps) {
   const [expandedIndex, setExpandedIndex] = useState<number | null>(null)
 
   if (!visaRecord) return null
 
-  const steps = resolveSteps(visaRecord, passportName, destinationName)
+  const steps = resolveSteps(visaRecord, passportName, destinationName, ivisaHref)
   const visaType = (visaRecord.visa_type ?? visaRecord.type ?? 'Tourist Visa').toString()
 
   return (

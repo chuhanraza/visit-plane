@@ -52,7 +52,7 @@ export default function EvisaByPassport({ defaultPassport }: { defaultPassport?:
           </h2>
           <p className="mx-auto mt-3 max-w-2xl text-base text-emerald-50/80">
             Pick your passport and see every country you can apply for from your phone.
-            Apply yourself on the official portal — or let iVisa check your documents and file it for you.
+            Check the requirements, then let iVisa check your documents and file it for you.
           </p>
         </div>
 
@@ -91,7 +91,7 @@ export default function EvisaByPassport({ defaultPassport }: { defaultPassport?:
 
         <p className="mt-8 text-center text-xs text-emerald-50/60">
           {dests.length} countries for {pass.label} passport holders. iVisa is a private company that adds its own service fee;
-          the government fee is the same either way. VisitPlane may earn a commission.
+          on top of any government fee. VisitPlane may earn a commission.
         </p>
       </div>
     </section>

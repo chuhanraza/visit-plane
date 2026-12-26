@@ -10,6 +10,8 @@
  *   1. visa_requirements table (verified, route-specific)
  *   2. destinations table (legacy, for page existence check + SEO hero)
  */
+import IvisaApplyBox from '@/components/affiliate/IvisaApplyBox'
+import { ivisaHref } from '@/lib/affiliate/ivisaFirst'
 import { applyRouteOverride } from '@/lib/visa/routeOverrides'
 import Link from 'next/link'
 import { clampTitle, clampDesc } from '@/lib/seo/clamp'
@@ -332,6 +334,10 @@ export default async function LongFormVisaPage({
           )}
         </div>
       </div>
+
+      {ivisaHref(passportName, destinationName) && (
+        <IvisaApplyBox passportName={passportName} destinationName={destinationName} href={ivisaHref(passportName, destinationName, 'route_page')} />
+      )}
 
       <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 py-12">
 

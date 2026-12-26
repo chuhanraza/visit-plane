@@ -22,6 +22,8 @@ interface VisaDataDisclaimerProps {
   homeCountry?: string
   /** Render-time, read-only flag: the route's own rows disagree about visa status. */
   conflicting?: boolean
+  /** iVisa routes: keep the warning, drop the outbound official link. */
+  hideSource?: boolean
   /** Visual density. `compact` for dense tool surfaces, `full` (default) elsewhere. */
   variant?: 'full' | 'compact'
   className?: string
@@ -31,6 +33,7 @@ export default function VisaDataDisclaimer({
   destinationName,
   homeCountry,
   conflicting = false,
+  hideSource = false,
   variant = 'full',
   className = '',
 }: VisaDataDisclaimerProps) {
@@ -55,11 +58,11 @@ export default function VisaDataDisclaimer({
           <p className={`${compact ? 'text-xs' : 'text-sm'} text-[#134e4a] leading-relaxed`}>
             <span className="font-bold">This is a free guide to help you prepare.</span>{' '}
             Visa rules change frequently and depend on your exact situation. Always confirm current
-            requirements with the official source or the destination&apos;s embassy before booking travel.
+            requirements before booking travel.
           </p>
 
           {/* Prominent inline "verify at the official source" link */}
-          {destinationName && (
+          {destinationName && !hideSource && (
             portal ? (
               <a
                 href={portal.url}
@@ -90,8 +93,8 @@ export default function VisaDataDisclaimer({
                 <span className="font-bold">
                   ⚠️ Requirements for this route may have changed or vary by situation
                 </span>{' '}
-                — please confirm directly with the official source
-                {destinationName ? ' above' : ''} before relying on this.
+                — please confirm
+                {destinationName && !hideSource ? ' with the official source above' : ''} before relying on this.
               </p>
             </div>
           )}

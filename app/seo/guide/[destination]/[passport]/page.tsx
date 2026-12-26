@@ -9,6 +9,8 @@
  *
  * ISR: revalidated every 30 days
  */
+import IvisaApplyBox from '@/components/affiliate/IvisaApplyBox'
+import { ivisaHref } from '@/lib/affiliate/ivisaFirst'
 import { applyRouteOverride, hasCorrection, quotesGeneratedValues } from '@/lib/visa/routeOverrides'
 import { demonym } from '@/lib/seo/searchTitle'
 import { visaHref } from '@/lib/seo/visaHref'
@@ -236,7 +238,8 @@ export default async function Template4Page({
   const fee        = feeStr(req, primary)
   const proc       = procStr(req, primary)
   const maxStay    = req?.max_stay_days ? `${req.max_stay_days} days` : 'Per visa stamp'
-  const appUrl     = req?.application_url ?? OFFICIAL_VISA_PORTALS[destinationCountry.iso3]?.url
+  const applyHref  = ivisaHref(passName, destName, 'guide_page')
+  const appUrl     = applyHref ? undefined : req?.application_url ?? OFFICIAL_VISA_PORTALS[destinationCountry.iso3]?.url
   const portalName = OFFICIAL_VISA_PORTALS[destinationCountry.iso3]?.name ?? `${destName} Official Portal`
   const documents  = req?.required_documents ?? []
 
@@ -312,7 +315,7 @@ export default async function Template4Page({
       { n: 5, title: 'Receive your visa',         detail: `Your passport will be stamped. Check the authorized stay dates immediately.` },
     ]
     if (cat === 'evisa') return [
-      { n: 1, title: 'Visit the official portal', detail: `Go to ${appUrl ?? `the official ${destName} eVisa portal`}. Create an account with a valid email.` },
+      { n: 1, title: applyHref ? 'Start your application' : 'Visit the official portal', detail: applyHref ? 'Use the Apply with iVisa button above, or apply directly with the government.' : `Go to ${appUrl ?? `the official ${destName} eVisa portal`}. Create an account with a valid email.` },
       { n: 2, title: 'Fill in the application',  detail: 'Enter your personal information exactly as it appears in your passport. Any mismatch causes rejection.' },
       { n: 3, title: 'Upload documents',         detail: `Upload clear scans of: passport photo page, recent passport photo (white background), and any other required files.` },
       { n: 4, title: 'Pay the visa fee',         detail: `Pay ${fee} via credit/debit card. Keep your payment reference number.` },
@@ -373,7 +376,7 @@ export default async function Template4Page({
     { q: `What documents do ${passNational} need for a ${destName} visa?`, a: cat === 'visa_required' ? `Essential documents: valid passport (6+ months), completed form, 2 passport photos, return ticket, accommodation proof, bank statement, and travel insurance.` : `Usually a valid passport (6+ months)${cat === 'evisa' ? ', a passport scan and photo for the online application' : ''}. Carry a return ticket, accommodation details and proof of funds in case you are asked. Check the official source.` },
     { q: `Can ${passNational} get a ${destName} visa on arrival?`, a: cat === 'visa_on_arrival' ? `Yes. ${passNational} can get a ${destName} visa on arrival at the airport. Fee: ${fee}.` : cat === 'visa_free' ? `${passNational} don't need any visa for ${destName}.` : `No. ${passNational} must apply for a ${vLabel} before traveling to ${destName}.` },
     { q: `What happens if a ${destName} visa application is rejected for ${passNational}?`, a: `If rejected, you'll receive a refusal notice. You can: (1) appeal if grounds exist, (2) reapply with stronger supporting documents, or (3) apply with help from a licensed immigration consultant. Don't book travel until you have an approved visa.` },
-    { q: `Where do ${passNational} apply for a ${destName} visa?`, a: cat === 'evisa' ? `Apply online at ${appUrl ?? 'the official eVisa portal'}. No embassy visit needed.` : cat === 'visa_on_arrival' ? `${passNational} apply at the ${destName} immigration counter on arrival.` : `Apply at the ${destName} embassy in ${passName}, or at an authorised VAC (VFS Global or BLS International).` },
+    { q: `Where do ${passNational} apply for a ${destName} visa?`, a: applyHref ? `${passNational} can apply online with a private service such as iVisa, or directly with the government.` : cat === 'evisa' ? `Apply online at ${appUrl ?? 'the official eVisa portal'}. No embassy visit needed.` : cat === 'visa_on_arrival' ? `${passNational} apply at the ${destName} immigration counter on arrival.` : `Apply at the ${destName} embassy in ${passName}, or at an authorised VAC (VFS Global or BLS International).` },
     { q: `Is travel insurance required for ${passNational} visiting ${destName}?`, a: cat === 'visa_required' ? `Travel insurance is strongly recommended and may be required for visa application. Minimum coverage: medical emergencies + repatriation.` : `Not strictly required but strongly recommended for any international travel.` },
     { q: `What are the common mistakes ${passNational} make when applying for a ${destName} visa?`, a: 'Common mistakes: incorrect application form, submitting old bank statements, using unclear passport photo scans, not disclosing prior rejections, applying too late before travel, and not double-checking passport validity dates.' },
   ]
@@ -456,6 +459,8 @@ export default async function Template4Page({
           </div>
         </div>
       </header>
+
+      {applyHref && <IvisaApplyBox passportName={passName} destinationName={destName} href={applyHref} />}
 
       {/* Disclaimer */}
       <div className="bg-amber-50 border-b border-amber-100">
@@ -658,7 +663,7 @@ export default async function Template4Page({
             </section>
 
             {/* Official sources */}
-            {(req?.official_sources?.length ?? 0) > 0 && (
+            {!applyHref && (req?.official_sources?.length ?? 0) > 0 && (
               <section>
                 <h2 className="text-2xl font-bold text-[#1F2937] mb-4">Official Sources</h2>
                 <div className="space-y-2">
