@@ -139,10 +139,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // distrust. Blog posts (post.date) and published rows (updated_at) keep their
   // own real dates below.
   const LASTMOD = new Date('2026-06-27T00:00:00.000Z')
+  // Home page and route templates were last changed on this date. Bump it only
+  // when what those pages show really changes.
+  const ROUTES_UPDATED = new Date('2026-12-26T00:00:00.000Z')
 
   // ── Static pages ────────────────────────────────────────────────────────────
   const staticPages: MetadataRoute.Sitemap = [
-    { url: base,                              lastModified: LASTMOD },
+    { url: base,                              lastModified: ROUTES_UPDATED },
     { url: `${base}/about`,                   lastModified: LASTMOD },
     { url: `${base}/blog`,                    lastModified: LASTMOD },
     { url: `${base}/passport-strength`,       lastModified: LASTMOD },
@@ -197,7 +200,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     // Legacy visa pages: /visa/{passport}/{destination}
     const visaPages: MetadataRoute.Sitemap = data.filter((row) => isIndexableVisaRoute(row.passport_country, row.country_name)).map((row) => ({
       url: `${base}/visa/${encodeURIComponent(row.passport_country)}/${encodeURIComponent(row.country_name)}`,
-      lastModified: LASTMOD,
+      lastModified: ROUTES_UPDATED,
     }))
 
     // Unique passport countries from legacy data (for old templates)
@@ -220,7 +223,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       .filter((c) => passportsWithData.has(c.name.toLowerCase()))
       .map((c) => ({
         url:             `${base}/visa-free-countries-for-${c.nationality}-passport`,
-        lastModified:    LASTMOD,
+        lastModified:    ROUTES_UPDATED,
       }))
 
     // Template 3 (/cheapest-visas-from-…) is left out on purpose: those pages are
@@ -235,7 +238,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       if (!pp || !dest) return []
       return [{
         url:             `${base}/${dest.slug}-visa-guide-for-${pp.nationality}`,
-        lastModified:    LASTMOD,
+        lastModified:    ROUTES_UPDATED,
       }]
     })
 
@@ -250,7 +253,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
     const template4Full: MetadataRoute.Sitemap = (publishedT4 ?? []).map((row) => ({
       url:             `${base}/${row.url_slug}`,
-      lastModified:    new Date(row.updated_at),
+      lastModified:    new Date(Math.max(Date.parse(row.updated_at) || 0, ROUTES_UPDATED.getTime())),
     }))
 
     // Legacy old templates (kept for backwards compat)
@@ -261,12 +264,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       .filter((passport) => NATIONALITY_MAP[passport.toLowerCase()] !== undefined)
       .map((passport) => ({
         url: `${base}/visa-requirements-for-${getNationality(passport)}-citizens`,
-        lastModified: LASTMOD,
+        lastModified: ROUTES_UPDATED,
       }))
 
     const destinationHubPages: MetadataRoute.Sitemap = legacyDests.map((dest) => ({
       url: `${base}/destinations/${encodeURIComponent(dest)}`,
-      lastModified: LASTMOD,
+      lastModified: ROUTES_UPDATED,
     }))
 
     // Deduplicate by URL
