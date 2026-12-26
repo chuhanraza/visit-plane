@@ -460,13 +460,13 @@ export default function HomePage() {
       {/* Apply list sits directly under the search box (Hamad, 26 Dec 2026). */}
       <IvisaStrip defaultPassport={passport} />
 
+      <IvisaPartner />
+
       <div className="bg-white py-4 empty:hidden [&:not(:has(a,button))]:hidden">
           <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.4 }} className="flex justify-center empty:hidden">
             <InstallButton />
           </motion.div>
       </div>
-
-      <IvisaPartner />
 
       {/* ─────────── 2. NO VISA REQUIRED (desire hook — reacts to passport) ─────── */}
       {/* Lead below the hero with the aspirational, personalised payoff: where the
