@@ -1,6 +1,7 @@
 'use client'
 
 import IvisaStrip from '@/components/home/IvisaStrip'
+import IvisaPartner from '@/components/home/IvisaPartner'
 import { useState, useEffect } from 'react'
 import { useRouter } from 'next/navigation'
 import Link from 'next/link'
@@ -461,6 +462,8 @@ export default function HomePage() {
 
         <div className="mt-3 h-3" style={{ background: 'linear-gradient(to bottom, transparent, #FFFFFF)' }} />
       </section>
+
+      <IvisaPartner />
 
       {/* ─────────── 2. NO VISA REQUIRED (desire hook — reacts to passport) ─────── */}
       {/* Lead below the hero with the aspirational, personalised payoff: where the
