@@ -63,8 +63,7 @@ Azerbaijan blends striking Baku with mountains and ancient sites at modest price
 
 ### 12. Turkey
 
-Turkey is excellent value — Istanbul, Cappadocia, and the Aegean coast for less than comparable European trips.
-
+**Turkey is not visa on arrival for Pakistani passport holders.** You need a visa before you travel. The e-Visa is only for holders of a valid Schengen, US, UK or Irish visa or residence permit. See our [Turkey guide](/blog/turkey-evisa-for-pakistanis).
 
 ## How to Choose the Right One for You
 

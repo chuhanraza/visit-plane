@@ -39,7 +39,7 @@ Sri Lanka packs beaches, tea-country hills, ancient cities, and wildlife into a 
 
 ### 6. Turkey
 
-Turkey is superb value — Istanbul's bazaars, Cappadocia's balloons, and the Aegean coast for less than comparable European trips.
+**You need a visa before you travel.** The e-Visa is only for holders of a valid Schengen, US, UK or Irish visa or residence permit. See our [Turkey guide](/blog/turkey-evisa-for-pakistanis).
 
 ### 7. Azerbaijan
 
