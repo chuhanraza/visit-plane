@@ -1,4 +1,5 @@
 import { getOfficialPortal } from '@/lib/data/officialPortals'
+import { correctedPortal } from '@/lib/visa/routeOverrides'
 
 // ─────────────────────────────────────────────────────────────────────────────
 // Prominent, honestly-framed "Verify at the official source" block.
@@ -14,7 +15,7 @@ interface OfficialSourceLinkProps {
 }
 
 export default function OfficialSourceLink({ destinationName, homeCountry, className = '' }: OfficialSourceLinkProps) {
-  const portal = getOfficialPortal(destinationName)
+  const portal = correctedPortal(homeCountry, destinationName) ?? getOfficialPortal(destinationName)
   const searchQuery = encodeURIComponent(`${destinationName} official visa${homeCountry ? ` from ${homeCountry}` : ''}`)
   const searchUrl = `https://www.google.com/search?q=${searchQuery}`
 

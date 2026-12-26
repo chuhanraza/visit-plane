@@ -82,6 +82,12 @@ function correctionFor(passport: string, destination: string): Fix | undefined {
     ?? (destination.toLowerCase() === 'nigeria' ? NIGERIA_NO_VOA : undefined)
 }
 
+// The government page a correction was checked against, so source links match it.
+export function correctedPortal(passport: string | undefined, destination: string): { url: string; label: string } | null {
+  const fix = passport ? CORRECTIONS[`${passport}|${destination}`.toLowerCase()] : undefined
+  return fix ? { url: fix.apply_url, label: `${destination}: official government page` } : null
+}
+
 // True when stored page text (intros) for this route may contradict the fix.
 export function hasCorrection(passport: string, destination: string): boolean {
   return CORRECTIONS[`${passport}|${destination}`.toLowerCase()] !== undefined
