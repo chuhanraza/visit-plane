@@ -369,8 +369,6 @@ export default function HomePage() {
   return (
     <div className="min-h-screen bg-[#FAFAF7] text-[#0F1419] antialiased overflow-x-hidden">
 
-      <IvisaStrip defaultPassport={passport} />
-
       {/* ────────────────────── 1. HERO ──────────────────────────── */}
       {/* No overflow-hidden on the section itself — it would clip the open country
           dropdown. The decorative background below is clipped by its own
@@ -454,14 +452,19 @@ export default function HomePage() {
             </div>
           </motion.div>
 
-          <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.4 }} className="flex justify-center empty:hidden [&:has(>*)]:mt-4">
-            <InstallButton />
-          </motion.div>
-
         </div>
 
         <div className="mt-3 h-3" style={{ background: 'linear-gradient(to bottom, transparent, #FFFFFF)' }} />
       </section>
+
+      {/* Apply list sits directly under the search box (Hamad, 26 Dec 2026). */}
+      <IvisaStrip defaultPassport={passport} />
+
+      <div className="bg-white py-4 empty:hidden [&:not(:has(a,button))]:hidden">
+          <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.4 }} className="flex justify-center empty:hidden">
+            <InstallButton />
+          </motion.div>
+      </div>
 
       <IvisaPartner />
 

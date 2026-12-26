@@ -1,6 +1,6 @@
 'use client'
 
-/** First thing on the home page: countries you can apply for now, one tap each. */
+/** Sits under the home page search box: countries you can apply for now, one tap each. */
 import { useState } from 'react'
 import { IVISA_OFFERED_ROUTES } from '@/src/lib/ivisa-routes'
 import { affiliateTrackingUrl } from '@/src/lib/affiliates'
@@ -19,6 +19,12 @@ const FREE_FROM_GOVERNMENT = new Set(['PAK>LKA'])
 
 export default function IvisaStrip({ defaultPassport }: { defaultPassport?: string }) {
   const [picked, setPicked] = useState('')
+  // A new passport in the search box above wins over an earlier pick here.
+  const [seen, setSeen] = useState(defaultPassport)
+  if (seen !== defaultPassport) {
+    setSeen(defaultPassport)
+    setPicked('')
+  }
   const iso = picked || PASSPORTS.find(p => p.name === defaultPassport)?.iso || 'PAK'
   const dests = [...IVISA_OFFERED_ROUTES]
     .filter(r => r.startsWith(iso + '>'))
@@ -27,7 +33,7 @@ export default function IvisaStrip({ defaultPassport }: { defaultPassport?: stri
     .sort((a, b) => a!.name.localeCompare(b!.name))
 
   return (
-    <section className="border-b border-emerald-100 bg-emerald-50 py-4" aria-labelledby="apply-now">
+    <section className="border-y border-emerald-100 bg-emerald-50 py-4" aria-labelledby="apply-now">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <h2 id="apply-now" className="text-lg sm:text-xl font-extrabold text-gray-900">Apply for your visa online</h2>
