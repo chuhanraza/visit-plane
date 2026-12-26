@@ -1,4 +1,5 @@
 import { getOfficialPortal } from '@/lib/data/officialPortals'
+import { correctedPortal } from '@/lib/visa/routeOverrides'
 
 // ─────────────────────────────────────────────────────────────────────────────
 // Site-wide YMYL honesty band — "guidance, not guarantee".
@@ -33,7 +34,7 @@ export default function VisaDataDisclaimer({
   variant = 'full',
   className = '',
 }: VisaDataDisclaimerProps) {
-  const portal = destinationName ? getOfficialPortal(destinationName) : null
+  const portal = correctedPortal(homeCountry, destinationName ?? '') ?? (destinationName ? getOfficialPortal(destinationName) : null)
   const searchUrl = destinationName
     ? `https://www.google.com/search?q=${encodeURIComponent(
         `${destinationName} official visa${homeCountry ? ` from ${homeCountry}` : ''}`,
