@@ -559,14 +559,14 @@ const IN_DE: OfficialRequirements = {
   ],
 }
 
-// ── India → Thailand (visa exemption, 60 days) — Royal Thai Embassy New Delhi, 2026-06 ──
+// ── India → Thailand (visa exemption, 30 days since 15 Sep 2026) — Royal Thai Embassy lists, 2026-12 ──
 const IN_TH: OfficialRequirements = {
-  visaType: 'Visa exemption (visa-free, up to 60 days)',
+  visaType: 'Visa exemption (visa-free, up to 30 days)',
   processNote:
-    'Indian ordinary passport holders can enter Thailand visa-free for up to 60 days for tourism — no visa or fee. Complete the Thailand Digital Arrival Card (TDAC) online before arrival. A Tourist e-Visa (thaievisa.go.th) is optional only if you want a longer/pre-issued stay. (Thai visa policy for India is under review — reconfirm at the official source close to travel.)',
-  sourceLabel: 'Royal Thai Embassy, New Delhi — Visa (visa exemption)',
-  sourceUrl: 'https://newdelhi.thaiembassy.org/en/page/visa',
-  lastVerified: '2026-06',
+    'Indian ordinary passport holders can enter Thailand visa-free for up to 30 days for tourism (since 15 September 2026; it was 60 days before) — no visa or fee. Complete the Thailand Digital Arrival Card (TDAC) online before arrival. A Tourist e-Visa (thaievisa.go.th) is optional only if you want a longer/pre-issued stay. Reconfirm at the official source close to travel.',
+  sourceLabel: 'Royal Thai Embassy — visa exemption lists',
+  sourceUrl: 'https://doha.thaiembassy.org/en/publicservice/tourist-visa-exemption-visa-on-arrival',
+  lastVerified: '2026-12',
   groups: [
     { tier: 'mandatory', label: 'Carry at the border (visa-free entry)', items: [
       { name: 'Valid passport', description: 'Ordinary Indian passport (at least 6 months’ validity, 2 blank pages).' },
