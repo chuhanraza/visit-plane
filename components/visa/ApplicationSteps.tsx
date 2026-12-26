@@ -118,6 +118,11 @@ function resolveSteps(record: VisaRecord, passportName: string, destinationName:
     ]
   }
 
+  // Only say "eVisa by email" when the status really is electronic. Embassy and
+  // visa-centre routes end with a sticker or a collected passport instead.
+  // iVisa products are all online.
+  const isElectronic = !!ivisaHref || /e-?visa|\beta\b|electronic|online/i.test(visaType)
+
   return [
     {
       num: '✅',
@@ -156,11 +161,15 @@ function resolveSteps(record: VisaRecord, passportName: string, destinationName:
         ? (feeResolved === 'Free' ? 'No government fee; iVisa charges a service fee' : 'Government fee plus the iVisa service fee')
         : feeResolved === 'Free'
         ? 'The official application is free of charge'
+        : !isElectronic
+        ? 'Pay the fee the way the embassy or visa centre asks'
         : feeResolved
         ? `Pay ${feeDisplay} by credit or debit card through the official portal`
         : 'Pay the required fee by credit or debit card through the official portal (see fee at portal)',
       detail: ivisaHref
         ? 'iVisa is a private company and adds its own service fee. Save your payment receipt.'
+        : !isElectronic
+        ? 'Pay only the embassy, its official visa centre or the government portal. Save your payment receipt.'
         : 'Only pay through the official government portal. Third-party services may charge extra fees. Save your payment receipt.',
     },
     {
@@ -168,21 +177,27 @@ function resolveSteps(record: VisaRecord, passportName: string, destinationName:
       emoji: '⏳',
       title: processing ? `Wait ${processing} for approval` : 'Wait for approval',
       summary: 'Your application is being reviewed by immigration',
-      detail: 'You will receive status updates by email. You can also check your application status on the portal. Apply at least 2 weeks before your travel date to be safe.',
+      detail: isElectronic
+        ? 'You will receive status updates by email. You can also check your application status on the portal. Apply at least 2 weeks before your travel date to be safe.'
+        : 'Track the application with the embassy or visa centre where you applied. Apply early, and do not book non-refundable travel before you have the visa.',
     },
     {
       num: 6,
       emoji: '📧',
-      title: 'Receive eVisa by email',
-      summary: 'Download and save the approval email with your eVisa PDF',
-      detail: 'Check your spam folder if you do not receive it within the stated processing time. Save the PDF to your phone and a cloud backup.',
+      title: isElectronic ? 'Receive eVisa by email' : 'Collect your passport and visa',
+      summary: isElectronic ? 'Download and save the approval email with your eVisa PDF' : 'Check the name, dates and number of entries on your visa',
+      detail: isElectronic
+        ? 'Check your spam folder if you do not receive it within the stated processing time. Save the PDF to your phone and a cloud backup.'
+        : 'If anything on the visa is wrong, tell the embassy or visa centre before you travel.',
     },
     {
       num: 7,
       emoji: '🛂',
-      title: 'Present eVisa on arrival',
-      summary: 'Print or show on phone at immigration — you\'re good to go',
-      detail: 'Print a copy just in case. Have a digital copy on your phone as backup. Some airlines may also ask to see your visa before boarding.',
+      title: isElectronic ? 'Present eVisa on arrival' : 'Show your visa at immigration',
+      summary: isElectronic ? 'Print or show on phone at immigration' : 'Carry your passport with the visa, plus your tickets and booking',
+      detail: isElectronic
+        ? 'Print a copy just in case. Have a digital copy on your phone as backup. Some airlines may also ask to see your visa before boarding.'
+        : 'Airlines may check your visa before boarding. The border officer makes the final decision on entry.',
     },
   ]
 }
