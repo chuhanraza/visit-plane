@@ -125,8 +125,8 @@ export const AFFILIATE_PARTNERS: Record<AffiliatePartner, AffiliatePartnerConfig
   },
   // Monetizes the "apply for X visa" intent we can't serve ourselves (we don't
   // process visas). APPROVED 1 Dec 2026 (20% of service fees; only on routes
-  // listed in src/lib/ivisa-routes.ts). Partner link: ivisa.com/?utm_source=visitplane. Always show the official government
-  // channel + fee alongside any iVisa CTA (honesty layer).
+  // listed in src/lib/ivisa-routes.ts). Partner link: ivisa.com/?utm_source=visitplane. Since 26 Dec 2026 (Hamad) iVisa routes do not
+  // link to official portals; keep the private-company / service-fee disclosure.
   ivisa: {
     id: 'ivisa',
     name: 'iVisa',

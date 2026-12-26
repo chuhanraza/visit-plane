@@ -71,6 +71,7 @@ interface Props {
   otherPassports?: string[]
   conflictingStatus?: boolean
   heroPhoto?: HeroPhoto | null
+  ivisaHref?: string
 }
 
 // ─── Sticky CTA bar (mobile, appears after hero scroll) ────────────────────
@@ -139,6 +140,7 @@ export default function VisaPageClient({
   otherPassports = [],
   conflictingStatus = false,
   heroPhoto = null,
+  ivisaHref = '',
 }: Props) {
   const [showChecker, setShowChecker] = useState(false)
   const [stickyVisible, setStickyVisible] = useState(false)
@@ -228,13 +230,15 @@ export default function VisaPageClient({
 
   // Handle "Get My Visa" — open apply URL or scroll to how-to-apply
   const handleApply = useCallback(() => {
+    // no 'noreferrer': /go/ivisa needs the referrer to redirect straight away
+    if (ivisaHref) { window.open(ivisaHref, '_blank', 'noopener'); return }
     const url = fixDeadLinks(((primaryVisa?.apply_url ?? primaryVisa?.application_url ?? '') as string).toString())
     if (url && url.startsWith('http')) {
       window.open(url, '_blank', 'noopener,noreferrer')
     } else {
       document.getElementById('how-to-apply')?.scrollIntoView({ behavior: 'smooth' })
     }
-  }, [primaryVisa])
+  }, [primaryVisa, ivisaHref])
 
   // ── No data state ──────────────────────────────────────────────────────────
   if (allVisaData.length === 0) {
@@ -284,6 +288,7 @@ export default function VisaPageClient({
           destinationFlag={destinationFlag}
           heroPhoto={heroPhoto}
           onApplyClick={handleApply}
+          ivisaHref={ivisaHref}
           onDownloadChecklist={handleDownloadChecklist}
         />
       </div>
@@ -296,6 +301,7 @@ export default function VisaPageClient({
           destinationName={destinationName}
           homeCountry={passportName}
           conflicting={conflictingStatus}
+          hideSource={!!ivisaHref}
         />
 
         {/* ── Section 2: REQUIREMENTS ───────────────────────────────────────── */}
@@ -308,6 +314,7 @@ export default function VisaPageClient({
 
         {/* ── Section 3: HOW TO APPLY ───────────────────────────────────────── */}
         <ApplicationSteps
+          ivisaHref={ivisaHref}
           visaRecord={primaryVisa}
           passportName={passportName}
           destinationName={destinationName}
@@ -321,10 +328,12 @@ export default function VisaPageClient({
         />
 
         {/* ── Section 5: SOURCES & TRUST ───────────────────────────────────── */}
-        <SourcesAndTrust
-          passportName={passportName}
-          destinationName={destinationName}
-        />
+        {!ivisaHref && (
+          <SourcesAndTrust
+            passportName={passportName}
+            destinationName={destinationName}
+          />
+        )}
 
         {/* ── Section 6: RELATED ROUTES & FAQ ──────────────────────────────── */}
         <RelatedRoutesAndFAQ

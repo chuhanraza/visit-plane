@@ -1,5 +1,6 @@
 'use client'
 
+import IvisaStrip from '@/components/home/IvisaStrip'
 import { useState, useEffect } from 'react'
 import { useRouter } from 'next/navigation'
 import Link from 'next/link'
@@ -367,6 +368,8 @@ export default function HomePage() {
   return (
     <div className="min-h-screen bg-[#FAFAF7] text-[#0F1419] antialiased overflow-x-hidden">
 
+      <IvisaStrip defaultPassport={passport} />
+
       {/* ────────────────────── 1. HERO ──────────────────────────── */}
       {/* No overflow-hidden on the section itself — it would clip the open country
           dropdown. The decorative background below is clipped by its own
@@ -380,14 +383,6 @@ export default function HomePage() {
         </div>
 
         <div className="relative mx-auto max-w-5xl px-4 text-center sm:px-6 lg:px-8">
-          {/* Small, smart trust badge — top-right, not centered */}
-          <motion.div initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }} className="flex justify-end" style={{ marginBottom: '16px' }}>
-            <div className="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/25 bg-emerald-50 px-2.5 py-1 text-[11px] font-semibold text-emerald-700">
-              <CheckIcon className="h-3 w-3 text-emerald-500" />
-              Sources linked on every page
-            </div>
-          </motion.div>
-
           <motion.h1 initial={false} className="font-extrabold leading-[1.06]" style={{ fontSize: 'clamp(40px, 5vw, 64px)', color: '#0F1419', letterSpacing: '-0.02em' }}>
             The{' '}
             <RotatingWord />{' '}

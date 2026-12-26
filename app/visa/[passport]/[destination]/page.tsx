@@ -5,7 +5,8 @@ import type { Metadata } from 'next'
 import { notFound, permanentRedirect } from 'next/navigation'
 import { hasConflictingStatus } from '@/lib/visa/detectConflict'
 import VisaPageClient, { type VisaRecord } from './VisaPageClient'
-import IvisaChoiceBox from '@/components/affiliate/IvisaChoiceBox'
+import IvisaApplyBox from '@/components/affiliate/IvisaApplyBox'
+import { ivisaHref } from '@/lib/affiliate/ivisaFirst'
 import { ivisaOffersRoute } from '@/src/lib/ivisa-routes'
 import { BY_NAME, BY_SLUG, OFFICIAL_VISA_PORTALS } from '@/lib/seo/countries'
 import { demonym } from '@/lib/seo/searchTitle'
@@ -300,7 +301,7 @@ export async function generateMetadata({
     `${d} Visa for ${demonym(passportName)} Citizens`,
   ]
   const title = titles.find((t) => t.length <= 60) ?? titles[2]
-  const description = clampDesc(`${destinationName} visa for ${demonym(passportName)} citizens: ${visaType}${feeText}${procText}. Requirements, documents, how to apply and official sources.`)
+  const description = clampDesc(`${destinationName} visa for ${demonym(passportName)} citizens: ${visaType}${feeText}${procText}. Requirements, documents${ivisaHref(passportName, destinationName) ? ' and how to apply' : ', how to apply and official sources'}.`)
   const canonical   = `https://www.visitplane.com/visa/${encodeURIComponent(passportSlug)}/${encodeURIComponent(destinationSlug)}`
 
   return {
@@ -365,6 +366,7 @@ export default async function VisaResultPage({
     permanentRedirect(`/visa/${encodeURIComponent(fixedPassport ?? passportName)}/${encodeURIComponent(fixedDestination ?? destinationName)}`)
   }
   const ivisaChoice = await fetchIvisaChoice(passportName, destinationName)
+  const applyHref = ivisaHref(passportName, destinationName)
 
   // ── Soft-404 guard ───────────────────────────────────────────────────────────
   // Validate the pair against the canonical source of truth (the `destinations`
@@ -559,8 +561,8 @@ export default async function VisaResultPage({
         </div>
       </nav>
 
-      {ivisaChoice && (
-        <IvisaChoiceBox passportName={passportName} destinationName={destinationName} passportIso={ivisaChoice.passportIso} destIso={ivisaChoice.destIso} portalUrl={ivisaChoice.portalUrl} fee={ivisaChoice.fee} />
+      {applyHref && (
+        <IvisaApplyBox passportName={passportName} destinationName={destinationName} href={applyHref} govFee={ivisaChoice?.fee} />
       )}
 
       {/* Client component — all 6 sections */}
@@ -576,6 +578,7 @@ export default async function VisaResultPage({
         otherPassports={otherPassports}
         conflictingStatus={conflictingStatus}
         heroPhoto={heroPhoto}
+        ivisaHref={applyHref}
       />
 
     </div>

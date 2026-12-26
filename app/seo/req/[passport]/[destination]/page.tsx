@@ -9,6 +9,8 @@
  *
  * ISR: revalidated every 30 days
  */
+import IvisaApplyBox from '@/components/affiliate/IvisaApplyBox'
+import { ivisaHref } from '@/lib/affiliate/ivisaFirst'
 import { applyRouteOverride, hasCorrection, quotesGeneratedValues } from '@/lib/visa/routeOverrides'
 import { demonym } from '@/lib/seo/searchTitle'
 import { visaHref } from '@/lib/seo/visaHref'
@@ -177,7 +179,7 @@ export async function generateMetadata({
   const year = new Date().getFullYear()
 
   const title = clampTitle(`${destinationName} Visa Requirements for ${demonym(passportName)} Citizens`)
-  const description = clampDesc(`Complete ${year} visa guide for ${passportName} passport holders visiting ${destinationName}. Fees, processing times, required documents, application steps, and links to official sources. Updated ${new Date().toLocaleString('en', { month: 'long', year: 'numeric' })}.`)
+  const description = clampDesc(`Complete ${year} visa guide for ${passportName} passport holders visiting ${destinationName}. Fees, processing times, required documents${ivisaHref(passportName, destinationName) ? ' and application steps' : ', application steps, and links to official sources'}. Updated ${new Date().toLocaleString('en', { month: 'long', year: 'numeric' })}.`)
   // Canonicalise to the RESOLVED forms (nationality + destination slug — the
   // exact forms the sitemap emits), not the raw slug echo: the lookups accept
   // several slug variants (country-name slugs, case variants), and echoing them
@@ -285,7 +287,8 @@ export default async function Template1Page({
       : confidence === 'medium'
       ? { dot: 'bg-amber-300', text: 'Based on sources that cite the official portal — confirm the fee there before you pay' }
       : { dot: 'bg-red-400', text: 'Not yet verified — confirm every detail on the official portal before you apply' }
-  const appUrl         = verifiedReq?.application_url ?? primary?.apply_url ?? OFFICIAL_VISA_PORTALS[destinationCountry.iso3]?.url
+  const applyHref      = ivisaHref(passportName, destinationName, 'req_page')
+  const appUrl         = applyHref ? undefined : verifiedReq?.application_url ?? primary?.apply_url ?? OFFICIAL_VISA_PORTALS[destinationCountry.iso3]?.url
   const portalName     = OFFICIAL_VISA_PORTALS[destinationCountry.iso3]?.name ?? `${destinationName} Official Portal`
   // iVisa offer: ONLY where an online eVisa really exists AND our requirement
   // row is verified with at least one official source. Never on unverified or
@@ -372,7 +375,7 @@ export default async function Template1Page({
     {
       q: `Where can ${passportName} citizens apply for a ${destinationName} visa?`,
       a: visaCategory === 'evisa'
-        ? `${passportName} citizens apply online at ${appUrl ?? `the official ${destinationName} eVisa portal`}. No embassy visit required.`
+        ? applyHref ? `${passportName} citizens can apply online, either with the government or through a private service such as iVisa.` : `${passportName} citizens apply online at ${appUrl ?? `the official ${destinationName} eVisa portal`}. No embassy visit required.`
         : visaCategory === 'visa_on_arrival'
         ? `${passportName} citizens apply at the ${destinationName} immigration counter on arrival. No advance application needed.`
         : `${passportName} citizens apply at the ${destinationName} embassy or consulate in their country, or at an authorised Visa Application Centre (VFS Global / BLS International).`,
@@ -405,7 +408,7 @@ export default async function Template1Page({
       { n: 5, title: 'Receive your visa stamp',    desc: `Your visa is stamped in your passport. Check the dates carefully before leaving the counter. You're authorized to stay ${maxStay}.` },
     ]
     if (visaCategory === 'evisa') return [
-      { n: 1, title: 'Create your account',        desc: `Visit ${appUrl ?? 'the official eVisa portal'} and create an applicant account using your email. Use an email you check regularly — approvals arrive there.` },
+      { n: 1, title: 'Create your account',        desc: applyHref ? 'Start your application with the Apply with iVisa button above. Use an email you check regularly: approvals arrive there.' : `Visit ${appUrl ?? 'the official eVisa portal'} and create an applicant account using your email. Use an email you check regularly — approvals arrive there.` },
       { n: 2, title: 'Fill in application form',   desc: `Complete the online form with your personal details, travel dates, and purpose. Match every field exactly with your passport.` },
       { n: 3, title: 'Upload documents',           desc: `Upload scanned copies of: passport data page (clear, no glare), recent passport photo (white background), and any additional required documents.` },
       { n: 4, title: feeIsFree ? 'No fee to pay' : 'Pay the visa fee', desc: feeIsFree ? 'There is no visa fee. You still have to submit the application online before you travel. Keep your application reference number.' : `Pay ${feeText} online using a credit or debit card. Keep the payment reference number.` },
@@ -536,6 +539,10 @@ export default async function Template1Page({
           )}
         </div>
       </header>
+
+      {applyHref && (
+        <IvisaApplyBox passportName={passportName} destinationName={destinationName} href={applyHref} govFee={feeIsFree ? 'Free' : feeKnown && verifiedReq ? fee : undefined} />
+      )}
 
       {/* Disclaimer */}
       <div className="bg-amber-50 border-b border-amber-100">
@@ -718,7 +725,7 @@ export default async function Template1Page({
             </section>
 
             {/* Official sources */}
-            {(verifiedReq?.official_sources?.length ?? 0) > 0 && (
+            {!applyHref && (verifiedReq?.official_sources?.length ?? 0) > 0 && (
               <section>
                 <h2 className="text-xl sm:text-2xl font-bold text-[#1F2937] mb-4">Official Sources</h2>
                 <div className="space-y-2">
@@ -754,7 +761,7 @@ export default async function Template1Page({
               passportIso={passportCountry.iso3.toLowerCase()}
               show={showIvisa ? ['ivisa', 'insurance', 'flights'] : ['insurance', 'flights']}
               ivisaNote={showIvisa
-                ? `Applying for the ${destinationName} eVisa yourself on the official government portal${appUrl ? ` (${appUrl.replace(/^https?:\/\//, '').replace(/\/$/, '')})` : ''} ${feeIsFree ? 'has no government fee' : `costs ${fee}`} — you do not need a middleman. iVisa is a private company, not the government: it reviews your documents and supports you through the application, and charges its own service fee on top of any official fee. VisitPlane may earn a commission if you use it.`
+                ? applyHref ? 'iVisa is a private company, not the government: it reviews your documents and charges its own service fee. You can also apply directly with the government. VisitPlane may earn a commission.' : `Applying for the ${destinationName} eVisa yourself on the official government portal${appUrl ? ` (${appUrl.replace(/^https?:\/\//, '').replace(/\/$/, '')})` : ''} ${feeIsFree ? 'has no government fee' : `costs ${fee}`} — you do not need a middleman. iVisa is a private company, not the government: it reviews your documents and supports you through the application, and charges its own service fee on top of any official fee. VisitPlane may earn a commission if you use it.`
                 : undefined}
               subheading={`${passportName} travelers to ${destinationName} sort these next — ${showIvisa ? 'application help is optional, ' : ''}insurance may be required for some visa types, and flights are worth comparing before you book.`}
             />

@@ -25,6 +25,7 @@ interface VisaHeroCardProps {
   destinationFlag: string
   heroPhoto?: HeroPhoto | null
   onApplyClick?: () => void
+  ivisaHref?: string
   onDownloadChecklist?: () => void
 }
 
@@ -137,6 +138,7 @@ export default function VisaHeroCard({
   destinationFlag,
   heroPhoto = null,
   onApplyClick,
+  ivisaHref = '',
   onDownloadChecklist,
 }: VisaHeroCardProps) {
   const [saved, setSaved] = useState(false)
@@ -178,7 +180,7 @@ export default function VisaHeroCard({
   const localApprox = usdFee !== null ? localCurrency.format(usdFee) : null
   const processing = resolveSmartProcessing(visaRecord, visaType)
   const validity = resolveValidity(visaRecord)
-  const applyUrl = resolveApplyUrl(visaRecord, destinationName)
+  const applyUrl = ivisaHref || resolveApplyUrl(visaRecord, destinationName)
   const lastVerified = visaRecord.last_verified
     ? new Date(visaRecord.last_verified as string).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })
     : null
@@ -283,11 +285,10 @@ export default function VisaHeroCard({
             <a
               href={applyUrl}
               target="_blank"
-              rel="noopener noreferrer nofollow"
-              onClick={onApplyClick}
+              rel={ivisaHref ? 'noopener nofollow sponsored' : 'noopener noreferrer nofollow'}
               className="group flex flex-1 items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-[#14B8A6] to-[#0EA5A0] px-6 py-3.5 text-sm font-bold text-white shadow-md shadow-teal-500/20 transition hover:-translate-y-0.5 hover:shadow-lg active:scale-[0.99] print:hidden"
             >
-              Get my visa <IArrow />
+              {ivisaHref ? 'Apply with iVisa' : 'Get my visa'} <IArrow />
             </a>
           ) : (
             <button
@@ -319,15 +320,19 @@ export default function VisaHeroCard({
           {isSourceVerified ? (
             <>
               <span className="font-medium">Last reviewed {lastVerified}</span>
-              <span className="text-gray-300">·</span>
-              <span className="font-semibold text-teal-700">cross-checked with official sources</span>
+              {!ivisaHref && (
+                <>
+                  <span className="text-gray-300">·</span>
+                  <span className="font-semibold text-teal-700">cross-checked with official sources</span>
+                </>
+              )}
             </>
           ) : (
             <>
               <span className="font-medium">
-                Not yet independently verified by VisitPlane — always confirm current requirements with the official embassy or VFS source before booking non-refundable travel.
+                Not yet independently verified by VisitPlane — always confirm current requirements before booking non-refundable travel.
               </span>
-              {sourceUrl && (
+              {sourceUrl && !ivisaHref && (
                 <a href={sourceUrl} target="_blank" rel="noopener noreferrer nofollow" className="font-semibold text-teal-700 underline decoration-teal-300 underline-offset-2">
                   Official source ↗
                 </a>
