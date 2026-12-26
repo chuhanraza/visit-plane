@@ -6,6 +6,7 @@ import {
   getAirportCode,
   type AffiliatePartner,
 } from '@/src/lib/affiliates'
+import { BY_NAME } from '@/lib/seo/countries'
 
 // ─── Types ────────────────────────────────────────────────────────────────────
 interface TravelReadinessGridProps {
@@ -102,7 +103,7 @@ function TravelCard({
 }) {
   const trackingUrl = affiliateTrackingUrl(card.partner, {
     placement: 'visa_page',
-    destIso: destinationIso ?? destinationName.slice(0, 3).toUpperCase(),
+    destIso: destinationIso,
     routePassport: passportIso,
   })
 
@@ -161,7 +162,10 @@ export default function TravelReadinessGrid({
   passportIso,
   destinationIso,
 }: TravelReadinessGridProps) {
-  const cards = resolveCards(destinationName, passportName, destinationIso)
+  // Callers pass names only; look up the codes so every click records its route.
+  const destCode = destinationIso ?? BY_NAME[destinationName.toLowerCase()]?.iso3
+  const passportCode = passportIso ?? BY_NAME[passportName.toLowerCase()]?.iso3
+  const cards = resolveCards(destinationName, passportName, destCode)
 
   return (
     <section
@@ -189,8 +193,8 @@ export default function TravelReadinessGrid({
               key={card.partner}
               card={card}
               destinationName={destinationName}
-              destinationIso={destinationIso}
-              passportIso={passportIso}
+              destinationIso={destCode}
+              passportIso={passportCode}
             />
           ))}
         </div>
