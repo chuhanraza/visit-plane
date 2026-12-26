@@ -1,13 +1,10 @@
 /**
  * Partnership banner (not clickable): Hamad's own artwork, public/partner-banner.webp.
  * One edit only: the fifth Trustpilot star is half grey, because the rating is 4.5.
- * The rating belongs to iVisa, not VisitPlane: keep that sentence, and re-check the
- * numbers when editing. Trustpilot licenses its logo, so ask before reusing it.
+ * The rating in the artwork is iVisa's (checked 26 December 2026), not VisitPlane's.
+ * The text note under it was removed at the owner's request.
  */
 import Image from 'next/image'
-
-const TRUSTPILOT_URL = 'https://www.trustpilot.com/review/ivisa.com'
-const CHECKED = '26 December 2026'
 
 export default function IvisaPartner() {
   return (
@@ -21,13 +18,6 @@ export default function IvisaPartner() {
           unoptimized
           className="h-auto w-full rounded-2xl"
         />
-        <p className="mt-3 text-xs text-gray-500">
-          iVisa is a private company that charges a service fee. The rating is iVisa&apos;s, not
-          VisitPlane&apos;s (checked {CHECKED}). VisitPlane earns a commission when you apply.{' '}
-          <a href={TRUSTPILOT_URL} target="_blank" rel="noopener noreferrer nofollow" className="underline">
-            See the reviews
-          </a>
-        </p>
       </div>
     </section>
   )
