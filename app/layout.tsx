@@ -13,6 +13,7 @@ import FunnelBeacon from "@/components/FunnelBeacon";
 import PWAProvider from "@/components/PWAProvider";
 import CookieConsent from "@/components/layout/CookieConsent";
 import { CONSENT_DEFAULT_SCRIPT } from "@/lib/consent";
+import { HUMAN_SIGNAL_SCRIPT } from "@/lib/affiliate/humanSignal";
 import { getAuthor } from "@/lib/data/authors";
 import "./globals.css";
 
@@ -232,6 +233,7 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
         />
         <script dangerouslySetInnerHTML={{ __html: CONSENT_DEFAULT_SCRIPT }} />
+        <script dangerouslySetInnerHTML={{ __html: HUMAN_SIGNAL_SCRIPT }} />
       </head>
       <body className="min-h-full flex flex-col bg-[#FAFAFA]">
         <NextIntlClientProvider locale="en" messages={enMessages}>
