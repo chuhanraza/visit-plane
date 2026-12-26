@@ -6,8 +6,9 @@
  * 1. Validates partner
  * 2. Logs click to affiliate_clicks (Supabase)
  * 3. Builds final affiliate URL with subID
- * 4. 302 redirects to partner (same-origin clicks) or serves a JS-continue
- *    page (bots / no Referer) so crawlers never reach partners as "clicks"
+ * 4. Redirects to the partner only after a person interacted with a page (see
+ *    lib/affiliate/humanSignal.ts). Everything else gets a one-button page whose
+ *    button POSTs here, so link-following bots never reach partners.
  *
  * SubID format: {partner}_{placement}_{timestamp} (URL-safe)
  * This lets Travelpayouts / partners pass back the subID on conversion.
@@ -22,6 +23,7 @@ import {
   type AffiliatePartner,
   type AffiliatePlacement,
 } from '@/src/lib/affiliates'
+import { HUMAN_COOKIE } from '@/lib/affiliate/humanSignal'
 
 // ─── Supabase service client (bypasses RLS, server-only) ─────────────────────
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -117,10 +119,18 @@ function cleanSourcePage(raw: string | null): string | null {
   }
 }
 
-export async function GET(
-  req: NextRequest,
-  { params }: { params: Promise<{ partner: string }> }
-) {
+type Ctx = { params: Promise<{ partner: string }> }
+
+export async function GET(req: NextRequest, ctx: Ctx) {
+  return handle(req, ctx, false)
+}
+
+/** The "Continue" button. Link-following bots do not submit forms. */
+export async function POST(req: NextRequest, ctx: Ctx) {
+  return handle(req, ctx, true)
+}
+
+async function handle(req: NextRequest, { params }: Ctx, confirmed: boolean) {
   const { partner: partnerSlug } = await params
   const { searchParams } = req.nextUrl
 
@@ -169,6 +179,11 @@ export async function GET(
   // ── Skip logging obvious crawlers (they fetch every /go/ link on a page
   //    just by crawling it — that's not a human click). ─────────────────────
   const isBot = isBotUserAgent(userAgent)
+  // Sec-Fetch-User is sent only when a person activated the link. It covers
+  // pages still cached at the edge from before the marker script existed.
+  const userClick =
+    req.headers.get('sec-fetch-user') === '?1' && req.headers.get('sec-fetch-site') === 'same-origin'
+  const isHuman = !isBot && (confirmed || userClick || Boolean(req.cookies.get(HUMAN_COOKIE)))
 
   // ── Log to Supabase. AWAIT it so the row is actually persisted. Guarded by
   //    a short timeout so a DB hiccup can never delay the response by more
@@ -179,6 +194,7 @@ export async function GET(
   //      - referer_mismatch:      Referer present but not our own origin
   //      - unverified_no_referer: no Referer at all
   //      - rate_limit_exceeded:   >5 clicks from this IP hash in 60s
+  //      - no_interaction:        link opened without anyone touching a page
   if (!dntRequested && !isBot) {
     try {
       const supabase = getSupabase()
@@ -188,6 +204,7 @@ export async function GET(
 
         let fraudReason: string | null = null
         if (rateLimited) fraudReason = 'rate_limit_exceeded'
+        else if (!isHuman) fraudReason = 'no_interaction'
         else if (refererStatus === 'foreign') fraudReason = 'referer_mismatch'
         else if (refererStatus === 'missing') fraudReason = 'unverified_no_referer'
 
@@ -215,40 +232,35 @@ export async function GET(
     }
   }
 
+  // ── Nobody touched a page: ask for one tap. No partner URL in this HTML. ───
+  if (!isHuman) {
+    return htmlPage(
+      `<p>Continue to ${AFFILIATE_PARTNERS[partner].name}, our partner. It is a private company.</p>` +
+      `<form method="post"><button type="submit" style="font:inherit;font-weight:700;color:#fff;background:#047857;border:0;border-radius:999px;padding:.75rem 2rem">Continue</button></form>`
+    )
+  }
+
   // ── Build final affiliate URL ──────────────────────────────────────────────
   const affiliateUrl = buildAffiliateUrl(partner, subId, {
     destIso: destIso.toLowerCase(),
     originIso: routePassport?.toLowerCase() ?? 'pk',
   })
 
-  // ── Bots and referrer-less hits never get a server redirect to the partner.
-  //    Real clicks from our pages carry a same-origin Referer (our
-  //    Referrer-Policy is strict-origin-when-cross-origin). Crawlers and
-  //    prefetchers that hit /go/ links directly (95% of logged clicks, Dec
-  //    2026) were being forwarded to partners as fake clicks. They now get a
-  //    tiny page that continues via JavaScript (humans) or a plain link. ────
-  if (isBot || !req.headers.get('referer')) {
+  // ── A referrer-less hit continues by JavaScript, not a server redirect. ────
+  if (!confirmed && !req.headers.get('referer')) {
     const safeHref = affiliateUrl
       .replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
     const jsUrl = JSON.stringify(affiliateUrl).replace(/</g, '\\u003c')
-    const html = `<!doctype html><html lang="en"><head><meta charset="utf-8">` +
-      `<meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">` +
-      `<title>Continuing to partner…</title></head><body style="font-family:system-ui,sans-serif;padding:2rem">` +
+    return htmlPage(
       `<p>Taking you to our partner site…</p>` +
       `<p><a href="${safeHref}" rel="nofollow sponsored noopener">Continue</a></p>` +
-      `<script>location.replace(${jsUrl})</script></body></html>`
-    return new NextResponse(html, {
-      status: 200,
-      headers: {
-        'Content-Type': 'text/html; charset=utf-8',
-        'Cache-Control': 'no-store, no-cache, must-revalidate',
-        'X-Robots-Tag': 'noindex, nofollow',
-      },
-    })
+      `<script>location.replace(${jsUrl})</script>`
+    )
   }
 
   // ── Set session cookie if new visitor ─────────────────────────────────────
-  const res = NextResponse.redirect(affiliateUrl, { status: 302 })
+  // 303 after the button's POST, so the partner receives a normal GET.
+  const res = NextResponse.redirect(affiliateUrl, { status: confirmed ? 303 : 302 })
   if (!sessionMatch) {
     res.cookies.set('vp_sid', userSessionId, {
       httpOnly: true,
@@ -263,4 +275,20 @@ export async function GET(
   res.headers.set('X-Robots-Tag', 'noindex, nofollow')
 
   return res
+}
+
+/** Small noindex page used when we do not redirect straight away. */
+function htmlPage(body: string): NextResponse {
+  const html = `<!doctype html><html lang="en"><head><meta charset="utf-8">` +
+    `<meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">` +
+    `<title>Continue to partner | VisitPlane</title></head><body style="font-family:system-ui,sans-serif;padding:2rem;text-align:center">` +
+    body + `</body></html>`
+  return new NextResponse(html, {
+    status: 200,
+    headers: {
+      'Content-Type': 'text/html; charset=utf-8',
+      'Cache-Control': 'no-store, no-cache, must-revalidate',
+      'X-Robots-Tag': 'noindex, nofollow',
+    },
+  })
 }
