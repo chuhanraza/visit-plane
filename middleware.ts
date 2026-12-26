@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
+import { legacyRouteTarget } from '@/lib/seo/legacyRoutes';
 import { AI_SEARCH_BOT_UA_PATTERN, BLOCKED_BOT_UA_PATTERN, aiSearchBotMayFetch } from '@/lib/security/botBlocklist';
 
 // Next.js 16 renamed the "middleware" convention to "proxy" and quietly
@@ -51,6 +52,12 @@ export default async function middleware(request: NextRequest) {
     }
   } catch {
     // fail-open — a bug in bot detection must never block real traffic
+  }
+
+  // Old URL spellings with no page → 301 to the matching visa page.
+  const legacy = legacyRouteTarget(request.nextUrl.pathname);
+  if (legacy) {
+    return NextResponse.redirect(new URL(legacy, 'https://www.visitplane.com'), 301);
   }
 
   // NOTE: this middleware used to also auto-detect locale from
