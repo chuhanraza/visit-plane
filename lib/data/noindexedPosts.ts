@@ -51,6 +51,7 @@ export const noindexedPosts: string[] = [
   "12-underrated-destinations-to-visit-in-2026-visa-cost-guide",
   "15-cheapest-countries-to-visit-from-india-in-2026",
   "15-cheapest-countries-to-visit-from-nepal-in-2026",
+  "20-best-visa-on-arrival-countries-for-pakistan-citizens",
   "15-countries-with-evisa-for-bangladesh-passport-holders-2026",
   "15-countries-with-evisa-for-egypt-passport-holders-2026",
   "15-countries-with-evisa-for-sri-lanka-passport-holders-2026",
