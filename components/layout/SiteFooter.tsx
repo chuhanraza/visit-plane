@@ -37,6 +37,7 @@ const GUIDE_LINKS = [
   { label: 'Italy visa processing time from India', href: '/blog/italy-visa-processing-time-from-india-2026' },
   { label: 'UK visa fee from Pakistan', href: '/blog/how-much-uk-visa-cost-from-pakistan-2026' },
   { label: 'US visa fee from Pakistan', href: '/blog/how-much-us-visa-cost-from-pakistan-2026' },
+  { label: 'All popular pages', href: '/popular' },
 ]
 
 const TRUST_LINKS = [
