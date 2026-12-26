@@ -1,6 +1,9 @@
 // Route facts that the `destinations` rows still have wrong, confirmed against
 // the official portal. The wording names both dates so a cached page stays true.
-type Row = { visa_type?: string; type?: string; price?: unknown; fee?: unknown; cost?: unknown; processing_time?: unknown }
+type Row = {
+  visa_type?: string; type?: string; price?: unknown; fee?: unknown; cost?: unknown; processing_time?: unknown
+  pricing?: unknown; validity?: unknown; apply_url?: unknown; application_url?: unknown
+}
 
 const OVERRIDES: Record<string, string> = {
   // malaysiavisa.imi.gov.my notice, checked 24 Dec 2026
@@ -29,16 +32,77 @@ const FIXED_FEE: Record<string, string> = Object.fromEntries(
   ),
 )
 
+// Tourist-row corrections checked on government pages, 26 Dec 2026. A fee we
+// could not confirm points to the official portal instead of showing a number.
+type Fix = { visa_type: string; fee: string; validity: string; apply_url: string; onlyIf?: RegExp }
+const SEE_PORTAL = 'See official portal'
+
+// Removed from Thailand's visa exemption on 15 Sep 2026 (absent from the
+// embassy list: doha.thaiembassy.org).
+const THAI_VISA_NEEDED = [
+  'Albania', 'Andorra', 'Colombia', 'Cuba', 'Dominica', 'Dominican Republic', 'Ecuador', 'Guatemala', 'Jamaica',
+  'Kosovo', 'Mexico', 'Monaco', 'Morocco', 'Panama', 'Papua New Guinea', 'San Marino', 'Sri Lanka', 'Tonga',
+  'Trinidad and Tobago', 'Uruguay', 'Uzbekistan',
+]
+
+const CORRECTIONS: Record<string, Fix> = {
+  ...Object.fromEntries(
+    THAI_VISA_NEEDED.map((p) => [`${p}|Thailand`.toLowerCase(), {
+      visa_type: 'eVisa Required: apply online before travel', fee: 'See thaievisa.go.th',
+      validity: SEE_PORTAL, apply_url: 'https://www.thaievisa.go.th',
+    }]),
+  ),
+  // zw.mofa.go.kr: single entry, under 90 days, USD 40
+  'zimbabwe|south korea': {
+    visa_type: 'Visa Required: apply at the Korean embassy', fee: '$40', validity: 'Under 90 days',
+    apply_url: 'https://zw.mofa.go.kr/zw-en/wpge/m_10314/contents.do',
+  },
+  // mfa.gov.lv: EUR 90
+  'nigeria|latvia': {
+    visa_type: 'Visa Required', fee: 'EUR 90', validity: SEE_PORTAL,
+    apply_url: 'https://www2.mfa.gov.lv/en/usa/consular-information/documents-required-to-apply-for-a-visa',
+  },
+  // gov.uk Standard Visitor: GBP 135, up to 6 months
+  'myanmar|united kingdom': {
+    visa_type: 'Visa Required: apply online, then visit a visa centre', fee: 'GBP 135', validity: 'Up to 6 months',
+    apply_url: 'https://www.gov.uk/standard-visitor/apply-standard-visitor-visa',
+  },
+}
+
+// Nigeria ended visa on arrival on 1 May 2025 (immigration.gov.ng).
+const NIGERIA_NO_VOA: Fix = {
+  visa_type: 'eVisa Required: apply online before travel', fee: 'See immigration.gov.ng',
+  validity: SEE_PORTAL, apply_url: 'https://immigration.gov.ng/nigerian-visa/', onlyIf: /arrival/i,
+}
+
 const NON_TOURIST = /work|student|study|residen|official|diplomat|business/i
+
+function correctionFor(passport: string, destination: string): Fix | undefined {
+  return CORRECTIONS[`${passport}|${destination}`.toLowerCase()]
+    ?? (destination.toLowerCase() === 'nigeria' ? NIGERIA_NO_VOA : undefined)
+}
+
+// True when stored page text (intros) for this route may contradict the fix.
+export function hasCorrection(passport: string, destination: string): boolean {
+  return CORRECTIONS[`${passport}|${destination}`.toLowerCase()] !== undefined
+}
 
 export function applyRouteOverride<T extends Row>(passport: string, destination: string, rows: T[]): T[] {
   const key = `${passport}|${destination}`.toLowerCase()
   const visaType = OVERRIDES[key]
   const freeType = FEE_FREE[key]
   const fixedFee = FIXED_FEE[key]
-  if (!visaType && !freeType && !fixedFee) return rows
+  const fix = correctionFor(passport, destination)
+  if (!visaType && !freeType && !fixedFee && !fix) return rows
   return rows.map((r) => {
     if (NON_TOURIST.test(`${r.visa_type ?? r.type ?? ''}`)) return r
+    if (fix) {
+      if (fix.onlyIf && !fix.onlyIf.test(`${r.visa_type ?? r.type ?? ''}`)) return r
+      return {
+        ...r, visa_type: fix.visa_type, price: fix.fee, fee: fix.fee, cost: fix.fee, pricing: fix.fee,
+        processing_time: '', validity: fix.validity, apply_url: fix.apply_url, application_url: fix.apply_url,
+      }
+    }
     if (fixedFee) return { ...r, price: fixedFee, fee: fixedFee, cost: fixedFee, pricing: fixedFee }
     if (freeType) return { ...r, visa_type: freeType, price: 'Free', fee: 'Free', cost: 'Free', pricing: 'Free' }
     return { ...r, visa_type: visaType, price: undefined, fee: undefined, cost: undefined, processing_time: undefined }
