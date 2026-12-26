@@ -223,13 +223,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         lastModified:    LASTMOD,
       }))
 
-    // Template 3: /cheapest-visas-from-{slug}-passport
-    const template3Pages: MetadataRoute.Sitemap = COUNTRIES
-      .filter((c) => passportsWithData.has(c.name.toLowerCase()))
-      .map((c) => ({
-        url:             `${base}/cheapest-visas-from-${c.slug}-passport`,
-        lastModified:    LASTMOD,
-      }))
+    // Template 3 (/cheapest-visas-from-…) is left out on purpose: those pages are
+    // noindex until real fees exist. Add them back when they are indexable.
 
     // Template 4: /{destination}-visa-guide-for-{nationality}
     // NOTE: Use nationality adjective (URL-safe), NOT nounPlural which contains spaces.
@@ -278,7 +273,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     const allPages = [
       ...staticPages,
       ...template2Pages,
-      ...template3Pages,
       ...template4Pages,
       ...template4Full,
       ...visaPages,
