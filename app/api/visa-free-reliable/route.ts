@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server'
+import { applyOverridesByCountry } from '@/lib/visa/routeOverrides'
 import { getPublicClient } from '@/lib/supabase/public'
 import { getVerifiedVisaFree, type VisaFreeKind } from '@/lib/data/visaFreeVerified'
 
@@ -117,7 +118,7 @@ export async function GET(req: NextRequest) {
 
   // Group every row by distinct destination country (case-insensitive).
   const byCountry = new Map<string, { name: string; rows: typeof data }>()
-  for (const row of data) {
+  for (const row of applyOverridesByCountry(passport, data)) {
     const name = (row.country_name ?? '').trim()
     if (!name) continue
     const key = name.toLowerCase()

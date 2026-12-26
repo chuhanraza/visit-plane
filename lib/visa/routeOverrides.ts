@@ -1,7 +1,7 @@
 // Route facts that the `destinations` rows still have wrong, confirmed against
 // the official portal. The wording names both dates so a cached page stays true.
 type Row = {
-  visa_type?: string; type?: string; price?: unknown; fee?: unknown; cost?: unknown; processing_time?: unknown
+  visa_type?: string | null; type?: string | null; price?: unknown; fee?: unknown; cost?: unknown; processing_time?: unknown
   pricing?: unknown; validity?: unknown; apply_url?: unknown; application_url?: unknown
 }
 
@@ -107,6 +107,11 @@ const NON_TOURIST = /work|student|study|residen|official|diplomat|business/i
 function correctionFor(passport: string, destination: string): Fix | undefined {
   return CORRECTIONS[`${passport}|${destination}`.toLowerCase()]
     ?? (destination.toLowerCase() === 'nigeria' ? NIGERIA_NO_VOA : undefined)
+}
+
+// For query results that span several destinations.
+export function applyOverridesByCountry<T extends Row>(passport: string, rows: T[]): T[] {
+  return rows.map((r) => applyRouteOverride(passport, String((r as { country_name?: unknown }).country_name ?? ''), [r])[0])
 }
 
 // The government page a correction was checked against, so source links match it.
