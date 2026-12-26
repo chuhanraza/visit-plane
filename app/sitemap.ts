@@ -146,6 +146,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // ── Static pages ────────────────────────────────────────────────────────────
   const staticPages: MetadataRoute.Sitemap = [
     { url: base,                              lastModified: ROUTES_UPDATED },
+    { url: `${base}/popular`,                 lastModified: ROUTES_UPDATED },
     { url: `${base}/about`,                   lastModified: LASTMOD },
     { url: `${base}/blog`,                    lastModified: LASTMOD },
     { url: `${base}/passport-strength`,       lastModified: LASTMOD },
