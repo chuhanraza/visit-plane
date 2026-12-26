@@ -669,7 +669,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         q: 'Do Indians need a visa for Thailand in 2026?',
-        a: 'No. Since 2024, Indian passport holders receive 60 days visa-free access to Thailand. Simply arrive at any major Thai airport and receive a free entry stamp.',
+        a: 'No. Indian passport holders can visit Thailand visa-free for up to 30 days for tourism (since 15 September 2026; it was 60 days before). Carry your passport and complete the Thailand Digital Arrival Card online before arrival.',
       },
       {
         q: 'Do Indians need a visa for Bali (Indonesia)?',
@@ -898,7 +898,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         q: 'Do Indians need a visa for Thailand in 2026?',
-        a: 'No. Since 2024, Indian passport holders receive 60 days visa-free access to Thailand. Simply arrive at any major Thai airport and receive a free entry stamp — no prior application needed.',
+        a: 'No. Indian passport holders can visit Thailand visa-free for up to 30 days for tourism (since 15 September 2026; it was 60 days before). Carry your passport and complete the Thailand Digital Arrival Card online before arrival.',
       },
       {
         q: 'What documents should I carry for visa on arrival countries?',
@@ -1522,8 +1522,8 @@ export const blogPosts: BlogPost[] = [
     visaLink: '/visa/India/Thailand',
     ctaTitle: 'Check India to Thailand Visa Requirements',
     faqs: [
-      { q: 'Do Indians need a visa for Thailand in 2026?', a: 'No. Since late 2024, Indian citizens receive visa-free access to Thailand for up to 60 days. Simply arrive at any major Thai international airport with your passport and receive a free entry stamp. No prior application is needed.' },
-      { q: 'How long can Indians stay in Thailand without a visa?', a: 'Indian passport holders can stay in Thailand for up to 60 days visa-free. If you wish to extend your stay, you can visit a local Thai Immigration office and apply for a 30-day extension for approximately THB 1,900 (~₹4,500).' },
+      { q: 'Do Indians need a visa for Thailand in 2026?', a: 'No. Indian passport holders can visit Thailand visa-free for up to 30 days for tourism (since 15 September 2026; it was 60 days before). Carry your passport and complete the Thailand Digital Arrival Card online before arrival.' },
+      { q: 'How long can Indians stay in Thailand without a visa?', a: 'Indian passport holders can stay in Thailand for up to 30 days visa-free for tourism. If you want to stay longer, check the extension rules with Thai Immigration or apply for a tourist visa at thaievisa.go.th before you travel.' },
       { q: 'What do Indians need to enter Thailand?', a: 'Indian travelers need a valid passport (at least 6 months validity), a return or onward ticket, proof of accommodation, and sufficient funds for the stay. Biometric data is captured on first arrival. Travel insurance is strongly recommended.' },
     ],
   },

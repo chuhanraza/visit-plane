@@ -34,7 +34,8 @@ const FIXED_FEE: Record<string, string> = Object.fromEntries(
 
 // Tourist-row corrections checked on government pages, 26 Dec 2026. A fee we
 // could not confirm points to the official portal instead of showing a number.
-type Fix = { visa_type: string; fee: string; validity: string; apply_url: string; onlyIf?: RegExp }
+// infoOnly: apply_url is the source page, not somewhere the traveller applies.
+type Fix = { visa_type: string; fee: string; validity: string; apply_url: string; onlyIf?: RegExp; infoOnly?: boolean }
 const SEE_PORTAL = 'See official portal'
 
 // Removed from Thailand's visa exemption on 15 Sep 2026 (absent from the
@@ -45,7 +46,33 @@ const THAI_VISA_NEEDED = [
   'Trinidad and Tobago', 'Uruguay', 'Uzbekistan',
 ]
 
+// Thailand's lists from 15 Sep 2026, same embassy page.
+const THAI_LISTS = 'https://doha.thaiembassy.org/en/publicservice/tourist-visa-exemption-visa-on-arrival'
+const THAI_EXEMPT: Array<[number, string[]]> = [
+  [90, ['Argentina', 'Brazil', 'Chile', 'South Korea', 'Peru']],
+  [30, [
+    'Australia', 'Austria', 'Bahrain', 'Belgium', 'Bhutan', 'Brunei', 'Bulgaria', 'Canada', 'Croatia', 'Cyprus',
+    'Czechia', 'Czech Republic', 'Denmark', 'Estonia', 'Fiji', 'Finland', 'France', 'Georgia', 'Germany', 'Greece',
+    'Hungary', 'Iceland', 'India', 'Indonesia', 'Ireland', 'Israel', 'Italy', 'Japan', 'Jordan', 'Kuwait',
+    'Kyrgyzstan', 'Latvia', 'Liechtenstein', 'Lithuania', 'Luxembourg', 'Malaysia', 'Maldives', 'Malta',
+    'Netherlands', 'New Zealand', 'Norway', 'Oman', 'Philippines', 'Poland', 'Portugal', 'Qatar', 'Romania',
+    'Saudi Arabia', 'Singapore', 'Slovakia', 'Slovenia', 'South Africa', 'Spain', 'Sweden', 'Switzerland', 'Taiwan',
+    'Turkey', 'Ukraine', 'UAE', 'United Arab Emirates', 'United Kingdom', 'United States',
+  ]],
+  [15, ['Seychelles', 'Mauritius']],
+  [14, ['Cambodia', 'Myanmar']],
+]
+const thaiFix = (passports: string[], fix: Fix) =>
+  Object.fromEntries(passports.map((p) => [`${p}|Thailand`.toLowerCase(), fix]))
+
 const CORRECTIONS: Record<string, Fix> = {
+  ...Object.assign({}, ...THAI_EXEMPT.map(([days, passports]) => thaiFix(passports, {
+    visa_type: `Visa exemption (visa-free, up to ${days} days)`, fee: 'Free', validity: `${days} days`,
+    apply_url: THAI_LISTS, infoOnly: true,
+  }))) as Record<string, Fix>,
+  ...thaiFix(['Azerbaijan', 'Belarus', 'Serbia'], {
+    visa_type: 'Visa on Arrival (up to 15 days)', fee: SEE_PORTAL, validity: '15 days', apply_url: THAI_LISTS, infoOnly: true,
+  }),
   ...Object.fromEntries(
     THAI_VISA_NEEDED.map((p) => [`${p}|Thailand`.toLowerCase(), {
       visa_type: 'eVisa Required: apply online before travel', fee: 'See thaievisa.go.th',
@@ -106,7 +133,8 @@ export function applyRouteOverride<T extends Row>(passport: string, destination:
       if (fix.onlyIf && !fix.onlyIf.test(`${r.visa_type ?? r.type ?? ''}`)) return r
       return {
         ...r, visa_type: fix.visa_type, price: fix.fee, fee: fix.fee, cost: fix.fee, pricing: fix.fee,
-        processing_time: '', validity: fix.validity, apply_url: fix.apply_url, application_url: fix.apply_url,
+        processing_time: '', validity: fix.validity,
+        ...(fix.infoOnly ? {} : { apply_url: fix.apply_url, application_url: fix.apply_url }),
       }
     }
     if (fixedFee) return { ...r, price: fixedFee, fee: fixedFee, cost: fixedFee, pricing: fixedFee }
