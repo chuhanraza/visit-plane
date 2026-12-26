@@ -8,6 +8,9 @@ import fs from 'node:fs'
 import v8 from 'node:v8'
 import dns from 'node:dns'
 import net from 'node:net'
+import { installEdgeStale } from './lib/server/edgeStale'
+
+installEdgeStale()
 
 const logPath = process.env.MEM_LOG_PATH || '/tmp/visitplane-mem.jsonl'
 const mb = (n: number) => +(n / 1048576).toFixed(1)
