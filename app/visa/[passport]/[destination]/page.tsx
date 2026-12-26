@@ -487,7 +487,7 @@ export default async function VisaResultPage({
         acceptedAnswer: {
           '@type': 'Answer',
           text: primaryVisa
-            ? `${passportName} passport holders require: ${primaryVisa.visa_type ?? primaryVisa.type ?? 'a visa'}. Processing time: ${primaryVisa.processing_time ?? 'varies'}. Fee: ${primaryVisa.price ?? primaryVisa.fee ?? primaryVisa.cost ?? 'see official source'}.`
+            ? `${passportName} passport holders require: ${primaryVisa.visa_type ?? primaryVisa.type ?? 'a visa'}. Processing time: ${primaryVisa.processing_time || 'varies'}. Fee: ${primaryVisa.price ?? primaryVisa.fee ?? primaryVisa.cost ?? 'see official source'}.`
             : `Please check the official immigration authority of ${destinationName} for the latest visa requirements.`,
         },
       },

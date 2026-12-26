@@ -9,7 +9,7 @@
  *
  * ISR: revalidated every 30 days
  */
-import { applyRouteOverride, hasCorrection } from '@/lib/visa/routeOverrides'
+import { applyRouteOverride, hasCorrection, quotesGeneratedValues } from '@/lib/visa/routeOverrides'
 import { demonym } from '@/lib/seo/searchTitle'
 import { visaHref } from '@/lib/seo/visaHref'
 import Link from 'next/link'
@@ -239,7 +239,7 @@ export default async function Template1Page({
   if (rq.status === 'fulfilled') verifiedReq = rq.value
   if (rl.status === 'fulfilled') legacyData = applyRouteOverride(passportName, destinationName, rl.value)
   if (rr.status === 'fulfilled') relatedRoutes = rr.value
-  if (rs.status === 'fulfilled' && !hasCorrection(passportName, destinationName)) seoContent = rs.value
+  if (rs.status === 'fulfilled' && !hasCorrection(passportName, destinationName)) seoContent = quotesGeneratedValues(rs.value) ? null : rs.value
   for (const r of [rq, rl, rr, rs]) {
     if (r.status === 'rejected') {
       console.error('[Template1Page] data fetch error for', passportName, '→', destinationName, r.reason)

@@ -125,7 +125,28 @@ export function hasCorrection(passport: string, destination: string): boolean {
   return CORRECTIONS[`${passport}|${destination}`.toLowerCase()] !== undefined
 }
 
-export function applyRouteOverride<T extends Row>(passport: string, destination: string, rows: T[]): T[] {
+// scripts/import-all-countries.mjs filled `destinations` with Math.random() fees
+// and processing times. Never show a value that matches what it generated.
+const GENERATED_FEE = /^\$(0|25|30|35|40|45|50|55|60|65|70|75|80|85|90|95|100|110|120|125|135|150)$/
+const GENERATED_TIME = /^(24 hours|1-2 days|3-5 days|5-7 days|1-2 weeks|2-3 weeks|3-4 weeks|4-6 weeks)$/
+export const UNKNOWN_FEE = 'See official source'
+
+function hideGenerated<T extends Row>(r: T): T {
+  const row = r as T & { official_source_url?: string | null; last_verified?: string | null }
+  if (row.official_source_url || row.last_verified) return r
+  const out: Row = { ...r }
+  if (GENERATED_FEE.test(String(out.pricing ?? ''))) out.pricing = UNKNOWN_FEE
+  if (GENERATED_TIME.test(String(out.processing_time ?? ''))) out.processing_time = ''
+  return out as T
+}
+
+// Stored intros were written from the same data, so drop any that quote a fee or time.
+export function quotesGeneratedValues(content: unknown): boolean {
+  return /\$\s?\d|\d+\s*(-|–|to)\s*\d+\s*(business |working )?(days|weeks)|24 hours/i.test(JSON.stringify(content ?? ''))
+}
+
+export function applyRouteOverride<T extends Row>(passport: string, destination: string, input: T[]): T[] {
+  const rows = input.map(hideGenerated)
   const key = `${passport}|${destination}`.toLowerCase()
   const visaType = OVERRIDES[key]
   const freeType = FEE_FREE[key]
