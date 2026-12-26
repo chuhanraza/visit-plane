@@ -6,6 +6,7 @@
  * ISR: revalidated every 7 days
  * Count: 197 pages
  */
+import { quotesGeneratedValues } from '@/lib/visa/routeOverrides'
 import { demonym } from '@/lib/seo/searchTitle'
 import { onePerCountry } from '@/lib/visa/onePerCountry'
 import { visaHref } from '@/lib/seo/visaHref'
@@ -99,6 +100,8 @@ export async function generateMetadata({
     title,
     description,
     alternates: { canonical },
+    // Back to indexable once real fees exist.
+    robots: { index: false, follow: true },
     openGraph: {
       title, description, url: canonical, type: 'website',
       images: [`https://www.visitplane.com/api/og?passport=${nationality}&template=3`],
@@ -141,8 +144,11 @@ export default async function CheapestVisasPage({
   const freeOnes = top30.filter(d => d.parsedPrice === 0)
   const paidOnes = top30.filter(d => d.parsedPrice > 0 && d.parsedPrice !== Infinity)
   const cheapestPaid = paidOnes[0]
+  // Too few real fees to rank anything: say so instead of claiming a ranking.
+  const noFees = paidOnes.length + freeOnes.length < 5
+  if (quotesGeneratedValues(seoIntro)) seoIntro = null
 
-  const intro = seoIntro ?? `Traveling on a ${country.name} passport doesn't have to be expensive. ${freeOnes.length > 0 ? `You can enter ${freeOnes.length} countries completely free — no visa fee at all.` : ''} ${cheapestPaid ? `The cheapest paid visa starts at just ${cheapestPaid.pricing} for ${cheapestPaid.country_name}.` : ''} This page ranks every accessible destination by visa cost, so you can maximize your travel budget. All prices are the official government fee — not third-party service charges.`
+  const intro = noFees ? `We are checking visa fees for ${country.name} passport holders against official government sites. Until then, check the official source before you travel.` : seoIntro ?? `Traveling on a ${country.name} passport doesn't have to be expensive. ${freeOnes.length > 0 ? `You can enter ${freeOnes.length} countries completely free — no visa fee at all.` : ''} ${cheapestPaid ? `The cheapest paid visa starts at just ${cheapestPaid.pricing} for ${cheapestPaid.country_name}.` : ''} This page ranks every accessible destination by visa cost, so you can maximize your travel budget. All prices are the official government fee — not third-party service charges.`
 
   const breadcrumbSchema = {
     '@context': 'https://schema.org',
@@ -223,11 +229,11 @@ export default async function CheapestVisasPage({
             <span className="block text-[#6ee7b7]">{country.name} in {year}</span>
           </h1>
           <p className="mt-3 text-white/70 max-w-xl">
-            Sorted by official government visa fee — lowest first. {freeOnes.length > 0 && `${freeOnes.length} free destinations included.`}
+            {noFees ? 'Fees are being checked against official sources.' : `Sorted by official government visa fee — lowest first. ${freeOnes.length > 0 ? `${freeOnes.length} free destinations included.` : ''}`}
           </p>
 
           {/* Summary stats */}
-          <div className="mt-6 flex flex-wrap gap-3">
+          {!noFees && <div className="mt-6 flex flex-wrap gap-3">
             {[
               { label: 'Free Entry',    value: `${freeOnes.length} countries`, color: 'bg-emerald-500/20 text-emerald-200 border-emerald-500/30' },
               { label: 'Under $25',     value: `${paidOnes.filter(d => d.parsedPrice < 25).length} countries`, color: 'bg-green-500/20 text-green-200 border-green-500/30' },
@@ -238,7 +244,7 @@ export default async function CheapestVisasPage({
                 <p className="font-bold text-sm">{value}</p>
               </div>
             ))}
-          </div>
+          </div>}
         </div>
       </header>
 

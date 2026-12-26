@@ -104,7 +104,7 @@ export default function ProcessingTimesPage() {
     try {
       const { data, error } = await getSupabase()
         .from('destinations')
-        .select('visa_type, processing_time, price, fee, cost, duration, notes, apply_url, application_url')
+        .select('*')
         .ilike('passport_country', passport)
         .ilike('country_name', dest)
         .limit(20)

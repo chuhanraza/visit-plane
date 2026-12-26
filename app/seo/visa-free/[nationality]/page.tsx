@@ -302,7 +302,7 @@ export default async function VisaFreeCountriesPage({
                         <span className="text-lg">{dCountry?.flag ?? '🌍'}</span>
                         <span className="text-sm font-medium text-[#1F2937]">{d.country_name}</span>
                       </div>
-                      <span className="text-xs text-gray-400 text-right pr-8">{d.processing_time ?? 'Instant'}</span>
+                      <span className="text-xs text-gray-400 text-right pr-8">{d.processing_time || '—'}</span>
                       <Link href={visaHref(country.name, d.country_name)}
                         className="text-xs text-teal-600 hover:text-teal-800 font-medium whitespace-nowrap">
                         Details →
@@ -343,7 +343,7 @@ export default async function VisaFreeCountriesPage({
                         <span className="text-sm font-medium text-[#1F2937]">{d.country_name}</span>
                       </div>
                       <span className="text-xs text-gray-600 font-semibold text-right pr-4">{d.pricing ?? '—'}</span>
-                      <span className="text-xs text-gray-400 text-right pr-8">{d.processing_time ?? 'On arrival'}</span>
+                      <span className="text-xs text-gray-400 text-right pr-8">{d.processing_time || '—'}</span>
                       <Link href={visaHref(country.name, d.country_name)}
                         className="text-xs text-teal-600 hover:text-teal-800 font-medium">
                         →
@@ -384,7 +384,7 @@ export default async function VisaFreeCountriesPage({
                         <span className="text-sm font-medium text-[#1F2937]">{d.country_name}</span>
                       </div>
                       <span className="text-xs text-gray-600 font-semibold text-right pr-4">{d.pricing ?? '—'}</span>
-                      <span className="text-xs text-gray-400 text-right pr-8">{d.processing_time ?? 'Varies'}</span>
+                      <span className="text-xs text-gray-400 text-right pr-8">{d.processing_time || '—'}</span>
                       <Link href={visaHref(country.name, d.country_name)}
                         className="text-xs text-teal-600 hover:text-teal-800 font-medium">
                         →
