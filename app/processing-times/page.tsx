@@ -1,4 +1,5 @@
 'use client'
+import { applyRouteOverride } from '@/lib/visa/routeOverrides'
 import { useState, useEffect } from 'react'
 import Link from 'next/link'
 import { getPublicClient } from '@/lib/supabase/public'
@@ -110,7 +111,7 @@ export default function ProcessingTimesPage() {
 
       if (error) throw error
 
-      const rows: VisaResult[] = (data ?? []) as VisaResult[]
+      const rows = applyRouteOverride(passport, dest, (data ?? []) as VisaResult[])
 
       if (rows.length === 0) {
         setFetchState('none')

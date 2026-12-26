@@ -1,5 +1,6 @@
 'use client'
 
+import { applyOverridesByCountry } from '@/lib/visa/routeOverrides'
 import { useState, useEffect, useCallback } from 'react'
 import Link from 'next/link'
 import Image from 'next/image'
@@ -379,7 +380,7 @@ export default function PassportStrengthPage() {
       const freeRows: { name: string; flag: string; visaType: string }[] = []
       const arrivalRows: { name: string; flag: string; visaType: string }[] = []
 
-      data.forEach(row => {
+      applyOverridesByCountry(country, data).forEach(row => {
         const bucket = bucketVisa(row.visa_type ?? '')
         if (bucket === 'free') {
           free++
