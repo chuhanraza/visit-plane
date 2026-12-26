@@ -85,6 +85,11 @@ const CORRECTIONS: Record<string, Fix> = {
     visa_type: 'Visa Required: apply at a visa application centre', fee: SEE_PORTAL, validity: SEE_PORTAL,
     apply_url: 'https://karachi-cg.mfa.gov.tr/Mission/ShowInfoNote/390232',
   },
+  // newdelhi-emb.mfa.gov.tr, checked 27 Dec 2026: same e-Visa condition for India.
+  'india|turkey': {
+    visa_type: 'Visa Required: check your e-Visa eligibility', fee: SEE_PORTAL, validity: SEE_PORTAL,
+    apply_url: 'https://newdelhi-emb.mfa.gov.tr/Mission/ShowAnnouncement/361514',
+  },
   // geoconsul.gov.ge, checked 27 Dec 2026: the e-Visa is conditional for this passport.
   'pakistan|georgia': {
     visa_type: 'Visa Required: check your case before applying', fee: SEE_PORTAL, validity: SEE_PORTAL,
