@@ -1,10 +1,6 @@
 // iVisa is VisitPlane's affiliate partner. The rating below belongs to iVisa, not
 // VisitPlane — keep that sentence, and re-check the numbers when editing.
 // No Trustpilot logo or stars: using them needs a licence from Trustpilot.
-// Banners are iVisa's own files from the affiliate dashboard (Assets tab), unaltered.
-import { affiliateTrackingUrl } from '@/src/lib/affiliates'
-
-const BANNER_URL = affiliateTrackingUrl('ivisa', { placement: 'homepage', source: 'home/banner' })
 const TRUSTPILOT_URL = 'https://www.trustpilot.com/review/ivisa.com'
 const CHECKED = '26 December 2026'
 
@@ -37,12 +33,6 @@ export default function IvisaPartner() {
             </span>
           </a>
         </div>
-        <a href={BANNER_URL} target="_blank" rel="nofollow sponsored noopener" className="mx-auto mt-6 block w-fit max-w-full">
-          <picture>
-            <source media="(min-width: 768px)" srcSet="/partners/ivisa-728x90.png" width={650} height={80} />
-            <img src="/partners/ivisa-300x250.png" alt="iVisa: apply for your travel visa" width={300} height={250} loading="lazy" className="h-auto max-w-full rounded-lg border border-gray-200" />
-          </picture>
-        </a>
         <p className="mt-5 text-xs text-gray-500">
           These reviews are about iVisa, not VisitPlane. Checked {CHECKED}. VisitPlane is an iVisa
           affiliate and may earn a commission when you apply.
