@@ -320,8 +320,12 @@ export default function VisaHeroCard({
           {isSourceVerified ? (
             <>
               <span className="font-medium">Last reviewed {lastVerified}</span>
-              <span className="text-gray-300">·</span>
-              <span className="font-semibold text-teal-700">cross-checked with official sources</span>
+              {!ivisaHref && (
+                <>
+                  <span className="text-gray-300">·</span>
+                  <span className="font-semibold text-teal-700">cross-checked with official sources</span>
+                </>
+              )}
             </>
           ) : (
             <>

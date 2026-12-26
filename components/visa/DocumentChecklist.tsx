@@ -160,14 +160,17 @@ function Tooltip({ text }: { text: string }) {
   const [open, setOpen] = useState(false)
   return (
     <span className="relative inline-block align-middle">
-      <button
-        type="button"
+      {/* A span, not a button: this sits inside the checklist item's <button>. */}
+      <span
+        role="button"
+        tabIndex={0}
         onMouseEnter={() => setOpen(true)} onMouseLeave={() => setOpen(false)}
         onFocus={() => setOpen(true)} onBlur={() => setOpen(false)}
         onClick={(e) => { e.stopPropagation(); setOpen((o) => !o) }}
-        className="flex h-4 w-4 items-center justify-center rounded-full border border-gray-300 bg-white text-[10px] font-bold text-gray-400 transition hover:border-teal-400 hover:text-teal-600"
+        onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); setOpen((o) => !o) } }}
+        className="flex h-4 cursor-pointer w-4 items-center justify-center rounded-full border border-gray-300 bg-white text-[10px] font-bold text-gray-400 transition hover:border-teal-400 hover:text-teal-600"
         aria-label="Why this matters"
-      >?</button>
+      >?</span>
       {open && (
         <span className="absolute bottom-full left-1/2 z-50 mb-2 w-56 -translate-x-1/2 rounded-xl border border-gray-200 bg-white p-3 text-left text-xs leading-relaxed text-gray-600 shadow-xl">
           <span className="mb-1 block text-[11px] font-bold text-gray-800">Why this matters</span>
