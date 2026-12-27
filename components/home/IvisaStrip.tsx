@@ -15,6 +15,8 @@ const PASSPORTS = [
   { iso: 'GBR', name: 'United Kingdom' },
   { iso: 'USA', name: 'United States' },
   { iso: 'CAN', name: 'Canada' },
+  { iso: 'AUS', name: 'Australia' },
+  { iso: 'DEU', name: 'Germany' },
 ]
 
 // Government visa is free here (checked): say so on the card.

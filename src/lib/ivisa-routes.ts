@@ -68,6 +68,19 @@ export const IVISA_OFFERED_ROUTES: ReadonlySet<string> = new Set([
   'USA>BHR', 'USA>BRA', 'USA>KHM', 'USA>ETH', 'USA>IDN', 'USA>KEN', 'USA>LAO',
   'USA>MDG', 'USA>NGA', 'USA>PAK', 'USA>SAU', 'USA>UGA', 'USA>VNM',
   'CAN>EGY', 'CAN>IND', 'CAN>VNM', 'CAN>GBR',
+  // ── Second scan 27 Dec 2026: ivisa.com pages with a paid visa or travel
+  // authorisation product for that passport. Australia and Germany added.
+  // Left out on purpose: visa-free entry, free Sri Lanka ETA, Oman, visa on
+  // arrival only (Nepal), Jordan Pass, and pages with no product on sale
+  // (Australian ETA for US and Canada passports).
+  'GBR>ISR', 'GBR>NGA', 'GBR>TJK',
+  'USA>EGY', 'USA>IND', 'USA>ISR', 'USA>NZL', 'USA>TZA', 'USA>GBR',
+  'CAN>AZE', 'CAN>BRA', 'CAN>IDN', 'CAN>ISR', 'CAN>KEN', 'CAN>NZL', 'CAN>NGA',
+  'CAN>SAU', 'CAN>TZA',
+  'AUS>BRA', 'AUS>KHM', 'AUS>CAN', 'AUS>IND', 'AUS>IDN', 'AUS>ISR', 'AUS>LAO',
+  'AUS>PNG', 'AUS>SAU', 'AUS>TZA', 'AUS>UGA', 'AUS>GBR', 'AUS>USA', 'AUS>VNM',
+  'DEU>AUS', 'DEU>CAN', 'DEU>EGY', 'DEU>IND', 'DEU>IDN', 'DEU>ISR', 'DEU>KEN',
+  'DEU>NZL', 'DEU>TZA', 'DEU>GBR', 'DEU>USA',
 ])
 
 /** iVisa URL slugs that differ from our country slugs. */
