@@ -1,7 +1,7 @@
 /**
  * BlogTripBox — "Recommended for this trip" box for blog post footers
  *
- * Shows all 3 affiliate streams contextualised to the destination in the post.
+ * On iVisa routes the picture apply card comes first, then the other offers.
  * Placed at the bottom of every blog post, just before related posts.
  *
  * Usage:
@@ -12,6 +12,7 @@
  *   />
  */
 
+import IvisaApplyBox from '@/components/affiliate/IvisaApplyBox'
 import { affiliateTrackingUrl, isInsuranceRequired } from '@/src/lib/affiliates'
 import { ivisaOffersRoute } from '@/src/lib/ivisa-routes'
 import { COUNTRIES } from '@/lib/seo/countries'
@@ -77,20 +78,13 @@ export default function BlogTripBox({
     : ''
 
   const cards: BoxCard[] = [
-    ...(showIvisa ? [{
-      icon: '🛂',
-      label: `Want help with your ${destinationName} application?`,
-      description: `You can apply yourself on the official government portal. iVisa is a private company (not the government): it checks your documents and supports you, for its own service fee on top of the official fee.`,
-      cta: 'Apply with iVisa →',
-      href: ivisaUrl,
-    }] : []),
     {
       icon: '🛡️',
       label: insuranceRequired
         ? `Travel Insurance (Required for ${destinationName})`
         : `Travel Insurance — ${destinationName}`,
       description: insuranceRequired
-        ? `Mandatory for your ${destinationName} visa. SafetyWing meets all requirements from $1.50/day.`
+        ? `Insurance is asked for on this trip. Check the exact cover your visa needs before you buy.`
         : `Not required but highly recommended. Medical bills abroad can reach $50,000+.`,
       cta: insuranceRequired ? 'Get Required Insurance →' : 'Get Quote →',
       href: insuranceUrl,
@@ -113,6 +107,12 @@ export default function BlogTripBox({
   ]
 
   return (
+    <>
+    {showIvisa && (
+      <div className="-mx-4 mt-12 sm:-mx-6">
+        <IvisaApplyBox passportName={passportCountry} destinationName={destinationName} href={ivisaUrl} />
+      </div>
+    )}
     <div className="mt-12 rounded-2xl p-6" style={{ border: '1px solid var(--vp-hairline)', background: 'var(--vp-paper)' }}>
       <div className="mb-4 flex items-center gap-2">
         <span className="text-lg">✅</span>
@@ -162,5 +162,6 @@ export default function BlogTripBox({
         Affiliate links — VisitPlane may earn a commission at no extra cost to you.
       </p>
     </div>
+    </>
   )
 }
