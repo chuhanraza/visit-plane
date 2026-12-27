@@ -51,7 +51,8 @@ const TONES: Record<ToneKey, { soft: string; text: string; chip: string; dot: st
 
 function resolveTheme(visaType: string): StatusTheme {
   const v = (visaType || '').toLowerCase()
-  if (/eta-il/.test(v))                   return { label: 'ETA needed',        verdict: 'No visa, but apply for an ETA-IL online before you travel.', tone: 'teal', icon: 'globe' }
+  if (/eta-il|\besta\b|\bnzeta\b|evisitor|(uk|canada|australia) eta/.test(v))
+                                          return { label: 'Online permit needed', verdict: 'No full visa for short visits — get the online travel permit before you fly.', tone: 'teal', icon: 'globe' }
   if (/free|no visa/.test(v))             return { label: 'Visa-Free',         verdict: 'Enter with just your passport — no visa needed.', tone: 'emerald', icon: 'check' }
   if (/arrival/.test(v))                  return { label: 'Visa on Arrival',   verdict: 'Get your visa stamped when you land.',            tone: 'sky',     icon: 'plane' }
   if (/evisa|e-visa|electronic/.test(v))  return { label: 'eVisa',             verdict: 'Apply online — no embassy visit needed.',         tone: 'teal',    icon: 'globe' }
