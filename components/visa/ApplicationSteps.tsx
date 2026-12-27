@@ -121,7 +121,7 @@ function resolveSteps(record: VisaRecord, passportName: string, destinationName:
   // Only say "eVisa by email" when the status really is electronic. Embassy and
   // visa-centre routes end with a sticker or a collected passport instead.
   // iVisa products are all online.
-  const isElectronic = !!ivisaHref || /e-?visa|\beta\b|electronic|online/i.test(visaType)
+  const isElectronic = !!ivisaHref || /e-?visa|\beta\b|electronic|online|\besta\b|nzeta|evisitor/i.test(visaType)
 
   return [
     {

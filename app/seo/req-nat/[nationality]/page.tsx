@@ -55,6 +55,7 @@ const VISA_TYPE_BADGE: Record<string, { label: string; classes: string }> = {
 function getVisaBadge(visaType: string | null) {
   if (!visaType) return { label: 'Check Requirements', classes: 'bg-gray-100 text-gray-600 border-gray-200' }
   const lower = visaType.toLowerCase()
+  if (/\besta\b|nzeta|evisitor|eta-il|\beta\b/.test(lower) && VISA_TYPE_BADGE['eta']) return VISA_TYPE_BADGE['eta']
   for (const [key, val] of Object.entries(VISA_TYPE_BADGE)) {
     if (lower.includes(key)) return val
   }

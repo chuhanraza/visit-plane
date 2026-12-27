@@ -78,7 +78,7 @@ function classify(rows: DestRow[]) {
     const t = (r.visa_type ?? '').toLowerCase()
     if (/free|no visa/i.test(t))           free.push(r)
     else if (/arrival/i.test(t))            voa.push(r)
-    else if (/evisa|e-visa|electronic/i.test(t)) evisa.push(r)
+    else if (/evisa|e-visa|electronic|\besta\b|\beta\b|eta-il|nzeta|evisitor/i.test(t)) evisa.push(r)
     else                                    required.push(r)
   }
   return { free, voa, evisa, required }

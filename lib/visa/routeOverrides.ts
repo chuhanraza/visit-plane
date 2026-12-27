@@ -65,7 +65,44 @@ const THAI_EXEMPT: Array<[number, string[]]> = [
 const thaiFix = (passports: string[], fix: Fix) =>
   Object.fromEntries(passports.map((p) => [`${p}|Thailand`.toLowerCase(), fix]))
 
+// Online travel permits for short visits, checked on the government pages
+// 27 Dec 2026: esta.cbp.dhs.gov, gov.uk/eta, canada.ca (eTA),
+// immi.homeaffairs.gov.au (601 and 651), nzeta.immigration.govt.nz.
+const permit = (destination: string, passports: string[], fix: Fix) =>
+  Object.fromEntries(passports.map((p) => [`${p}|${destination}`.toLowerCase(), fix]))
+const PERMITS: Record<string, Fix> = {
+  ...permit('United States', ['United Kingdom', 'Australia', 'Germany'], {
+    visa_type: 'ESTA required before travel (up to 90 days)', fee: 'USD 40.62', validity: '90 days',
+    apply_url: 'https://esta.cbp.dhs.gov/',
+  }),
+  ...permit('United Kingdom', ['United States', 'Canada', 'Australia', 'Germany'], {
+    visa_type: 'UK ETA required before travel (up to 6 months)', fee: '£20', validity: '6 months',
+    apply_url: 'https://www.gov.uk/eta',
+  }),
+  ...permit('Canada', ['United Kingdom', 'Australia', 'Germany'], {
+    visa_type: 'Canada eTA required to fly in (up to 6 months)', fee: 'CAD 7', validity: '6 months',
+    apply_url: 'https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/apply.html',
+  }),
+  ...permit('Australia', ['United States', 'Canada'], {
+    visa_type: 'Australia ETA required before travel (up to 3 months)', fee: 'AUD 20', validity: '3 months',
+    apply_url: 'https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601',
+  }),
+  ...permit('Australia', ['United Kingdom', 'Germany'], {
+    visa_type: 'eVisitor required: apply online (up to 3 months)', fee: 'Free', validity: '3 months',
+    apply_url: 'https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651',
+  }),
+  ...permit('New Zealand', ['United Kingdom'], {
+    visa_type: 'NZeTA required before travel (up to 6 months)', fee: 'NZD 17-23 + NZD 100 levy', validity: '6 months',
+    apply_url: 'https://nzeta.immigration.govt.nz/',
+  }),
+  ...permit('New Zealand', ['United States', 'Canada', 'Germany'], {
+    visa_type: 'NZeTA required before travel (up to 3 months)', fee: 'NZD 17-23 + NZD 100 levy', validity: '3 months',
+    apply_url: 'https://nzeta.immigration.govt.nz/',
+  }),
+}
+
 const CORRECTIONS: Record<string, Fix> = {
+  ...PERMITS,
   ...Object.assign({}, ...THAI_EXEMPT.map(([days, passports]) => thaiFix(passports, {
     visa_type: `Visa exemption (visa-free, up to ${days} days)`, fee: 'Free', validity: `${days} days`,
     apply_url: THAI_LISTS, infoOnly: true,

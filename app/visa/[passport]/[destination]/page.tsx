@@ -482,6 +482,8 @@ export default async function VisaResultPage({
   const faqType = String(primaryVisa?.visa_type ?? primaryVisa?.type ?? '')
   const visaFree = /free|no visa/i.test(faqType)
   const stay = /^\d+ days$/i.test(String(primaryVisa?.validity ?? '')) ? ` for up to ${primaryVisa?.validity}` : ''
+  const permitType = /eta-il|\besta\b|\bnzeta\b|evisitor|(uk|canada|australia) eta/i.test(faqType)
+  const permitFee = String(primaryVisa?.price ?? primaryVisa?.fee ?? '')
   const faqSchema = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -491,7 +493,9 @@ export default async function VisaResultPage({
         name: `Do ${passportName} passport holders need a visa for ${destinationName}?`,
         acceptedAnswer: {
           '@type': 'Answer',
-          text: visaFree
+          text: permitType
+            ? `${passportName} passport holders do not need a full visa for a short visit to ${destinationName}, but need this before travelling: ${faqType}. Government fee: ${permitFee || 'see official source'}.`
+            : visaFree
             ? `No. ${passportName} passport holders can visit ${destinationName} without a visa${stay}. Entry rules can change, so confirm with the official source before you travel.`
             : primaryVisa
             ? `${passportName} passport holders require: ${primaryVisa.visa_type ?? primaryVisa.type ?? 'a visa'}. Processing time: ${primaryVisa.processing_time || 'varies'}. Fee: ${primaryVisa.price ?? primaryVisa.fee ?? primaryVisa.cost ?? 'see official source'}.`
@@ -525,7 +529,9 @@ export default async function VisaResultPage({
         name: `What is the ${destinationName} visa fee for ${passportName} passport holders?`,
         acceptedAnswer: {
           '@type': 'Answer',
-          text: visaFree
+          text: permitFee === 'Free'
+            ? `There is no government fee for ${passportName} passport holders. Private services charge their own service fee.`
+            : visaFree
             ? `There is no visa fee: ${passportName} passport holders visit ${destinationName} visa-free.`
             : /\d|free/i.test(String(primaryVisa?.price ?? primaryVisa?.fee ?? primaryVisa?.cost ?? ''))
             ? `The visa fee for ${passportName} citizens visiting ${destinationName} is approximately ${primaryVisa.price ?? primaryVisa.fee ?? primaryVisa.cost}. Additional service fees may apply.`
