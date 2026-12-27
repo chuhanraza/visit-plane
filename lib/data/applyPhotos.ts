@@ -2,7 +2,12 @@
 // Each one was looked at before it was added (27 Dec 2026).
 // Countries in OWN use our own illustration made with Gemini (public/apply/<ISO3>.webp).
 // The rest use Unsplash photos (Unsplash licence).
-const OWN = new Set(['ARE', 'BHR', 'BTN', 'EGY', 'KEN', 'KGZ', 'KHM', 'LKA', 'MYS', 'TJK', 'VNM', 'ZWE'])
+const OWN = new Set([
+  'ARE', 'ARM', 'AUS', 'AZE', 'BHR', 'BRA', 'BTN', 'CAN', 'EGY', 'ETH', 'GBR', 'IDN',
+  'IND', 'KEN', 'KGZ', 'KHM', 'LAO', 'LKA', 'MDA', 'MDG', 'MWI', 'MYS', 'NGA', 'NZL',
+  'OMN', 'PAK', 'PNG', 'SAU', 'THA', 'TJK', 'TZA', 'UGA', 'USA', 'UZB', 'VNM', 'ZMB',
+  'ZWE',
+])
 
 const IDS: Record<string, string> = {
   ARE: '1512453979798-5ea266f8880c', ARM: '1745817238984-ecdc3877d066', AUS: '1624138784614-87fd1b6528f8',
