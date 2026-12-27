@@ -19,6 +19,8 @@ const PASSPORTS = [
   { iso: 'GBR', label: 'United Kingdom', flag: '🇬🇧' },
   { iso: 'USA', label: 'United States', flag: '🇺🇸' },
   { iso: 'CAN', label: 'Canada', flag: '🇨🇦' },
+  { iso: 'AUS', label: 'Australia', flag: '🇦🇺' },
+  { iso: 'DEU', label: 'Germany', flag: '🇩🇪' },
 ]
 
 function routesFor(iso: string) {
