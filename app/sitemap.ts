@@ -1,5 +1,5 @@
 import { MetadataRoute } from 'next'
-import { isApplyRoute, isIndexableVisaRoute } from '@/lib/seo/indexTier'
+import { guideCanonicalPath, isApplyRoute, isIndexableVisaRoute } from '@/lib/seo/indexTier'
 import { createClient } from '@supabase/supabase-js'
 import { allLetterPaths, CONTENT_REVIEWED } from '@/lib/letters/seo'
 import { COUNTRIES, TOP_50_ROUTES, BY_ISO3 } from '@/lib/seo/countries'
@@ -295,6 +295,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       // "...-for-pakistanis". Only the singular is canonical, so keep the plural out of
       // the sitemap whenever the singular is there too.
       if (/-visa-guide-for-[a-z-]+s$/.test(p.url) && urlSet.has(p.url.slice(0, -1))) return false
+      // Guides that point their canonical at /visa/... stay out of the sitemap.
+      const guide = p.url.match(/\/([a-z0-9-]+?)-visa-guide-for-([a-z-]+)$/)
+      if (guide && guideCanonicalPath(guide[1], guide[2])) return false
       seen.add(p.url)
       return true
     })

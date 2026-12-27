@@ -220,6 +220,21 @@ export function resolveCountry(input: string): Country | undefined {
   )
 }
 
+// Resolve noun plural from passport slug (e.g. "pakistanis" → Pakistan)
+export function resolvePassportFromNounSlug(slug: string) {
+  // Try as nationality first
+  const byNat = BY_NATIONALITY[slug.toLowerCase()]
+  if (byNat) return byNat
+
+  // Try stripping common noun plurals: "pakistanis" → "pakistani"
+  const depl = slug.replace(/s$/, '').replace(/-people$/, '')
+  const byDep = BY_NATIONALITY[depl.toLowerCase()]
+  if (byDep) return byDep
+
+  // Try as country slug
+  return BY_SLUG[slug.toLowerCase()]
+}
+
 /** Convert any country name/slug to a URL slug */
 export function toSlug(name: string): string {
   return name

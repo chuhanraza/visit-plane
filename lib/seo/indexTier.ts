@@ -7,7 +7,8 @@
  */
 import { PROVEN_VISA_ROUTES } from './provenRoutes'
 import { IVISA_OFFERED_ROUTES } from '@/src/lib/ivisa-routes'
-import { BY_ISO3 } from './countries'
+import { BY_ISO3, BY_SLUG, resolvePassportFromNounSlug } from './countries'
+import { visaHref } from './visaHref'
 
 // Routes where visitors can apply through our partner. Always indexed.
 const APPLY_ROUTES = new Set(
@@ -48,4 +49,18 @@ export function isIndexableVisaRoute(passport: string, destination: string): boo
   if (PROVEN_VISA_ROUTES.has(`${passport}>${destination}`)) return true
   if (isApplyRoute(passport, destination)) return true
   return MAJOR_PASSPORTS.has(passport) && POPULAR_DESTINATIONS.has(destination)
+}
+
+/**
+ * /<destination>-visa-guide-for-<nationality> covers the same route as
+ * /visa/<Passport>/<Destination>. Where that page is indexable, it is the one
+ * Google should keep (27 Dec 2026). Returns its path, or null to keep the guide.
+ */
+export function guideCanonicalPath(destinationSlug: string, passportSlug: string): string | null {
+  const dest = BY_SLUG[destinationSlug.toLowerCase()]
+  const passport = resolvePassportFromNounSlug(passportSlug)
+  if (!dest || !passport) return null
+  const db = (n: string) => (n === 'Czechia' ? 'Czech Republic' : n)
+  if (!isIndexableVisaRoute(db(passport.name), db(dest.name))) return null
+  return visaHref(passport.name, dest.name)
 }
