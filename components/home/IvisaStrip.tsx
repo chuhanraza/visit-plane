@@ -156,8 +156,9 @@ export default function IvisaStrip({ defaultPassport }: { defaultPassport?: stri
                         className="absolute inset-0 h-full w-full object-cover"
                       />
                     )}
-                    {/* The blurred shade rises from the bottom when the card is pointed at. */}
-                    <span className={`absolute inset-x-0 bottom-0 h-[50%] backdrop-blur-[10px] backdrop-brightness-[60%] [mask-image:linear-gradient(to_bottom,transparent,black_30%)] group-hover:h-[78%] group-focus-visible:h-[78%] ${RISE} transition-[height]`} />
+                    {/* The blurred shade rises from the bottom when the card is pointed at.
+                        Plain :hover, because some Windows PCs report no hover support. */}
+                    <span className={`absolute inset-x-0 bottom-0 h-[50%] backdrop-blur-[10px] backdrop-brightness-[60%] [mask-image:linear-gradient(to_bottom,transparent,black_30%)] [.group:hover_&]:h-[78%] group-focus-visible:h-[78%] ${RISE} transition-[height]`} />
                     <span className="absolute inset-x-0 bottom-0 h-3/5 bg-gradient-to-t from-black/85 via-black/40 to-transparent" />
                     <span className="absolute inset-x-0 bottom-0 flex flex-col items-center px-3 pb-4 text-center text-white sm:px-5 sm:pb-6">
                       <img src={flagUrl(d.flag)} alt="" loading="lazy" width={28} height={28} className="h-6 w-6 rounded-full object-cover sm:h-7 sm:w-7" />
@@ -173,7 +174,7 @@ export default function IvisaStrip({ defaultPassport }: { defaultPassport?: stri
                         </span>
                       )}
                       {/* Always shown on phones; slides open on hover where there is a mouse. */}
-                      <span className={`grid w-full grid-rows-[1fr] [@media(hover:hover)]:grid-rows-[0fr] [@media(hover:hover)]:group-hover:grid-rows-[1fr] group-focus-visible:!grid-rows-[1fr] ${RISE} transition-[grid-template-rows]`}>
+                      <span className={`grid w-full grid-rows-[1fr] [@media(hover:hover)]:grid-rows-[0fr] [.group:hover_&]:!grid-rows-[1fr] group-focus-visible:!grid-rows-[1fr] ${RISE} transition-[grid-template-rows]`}>
                         <span className="block overflow-hidden">
                           <span className="mt-3 block rounded-full bg-white py-2 text-xs font-bold text-gray-900 sm:mt-4 sm:py-3 sm:text-sm">Apply now</span>
                         </span>
