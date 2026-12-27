@@ -27,6 +27,7 @@ const PASSPORTS = [
 // Shown first, in this order. Everything else follows A to Z.
 const POPULAR = ['THA', 'MYS', 'LKA', 'ARE', 'VNM', 'EGY', 'KEN', 'IDN', 'KHM', 'AZE', 'SAU', 'USA', 'GBR', 'CAN', 'AUS', 'IND']
 const FIRST_SHOWN = 10
+const RISE = 'duration-[400ms] ease-[cubic-bezier(0.34,1.4,0.64,1)] motion-reduce:transition-none'
 
 type Facts = {
   destination_iso: string
@@ -124,7 +125,7 @@ export default function IvisaStrip({ defaultPassport }: { defaultPassport?: stri
                   aria-label={`Apply for a ${d.name} visa with iVisa`}
                   className="group block focus-visible:outline-none"
                 >
-                  <span className="relative block aspect-[5/8] overflow-hidden rounded-3xl bg-slate-800 ring-emerald-600 ring-offset-2 group-focus-visible:ring-2 sm:rounded-[28px]">
+                  <span className="relative block aspect-[5/8] overflow-hidden rounded-3xl bg-slate-800 ring-emerald-600 ring-offset-2 group-focus-visible:ring-2 sm:rounded-[30px]">
                     {photo && (
                       <img
                         src={photo}
@@ -133,26 +134,33 @@ export default function IvisaStrip({ defaultPassport }: { defaultPassport?: stri
                         decoding="async"
                         width={500}
                         height={800}
-                        className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none"
+                        className="absolute inset-0 h-full w-full object-cover"
                       />
                     )}
-                    <span className="absolute inset-x-0 bottom-0 h-1/2 backdrop-blur-md [mask-image:linear-gradient(to_bottom,transparent,black_55%)]" />
-                    <span className="absolute inset-0 bg-gradient-to-b from-transparent from-35% via-black/55 via-65% to-black/90" />
+                    {/* The blurred shade rises from the bottom when the card is pointed at. */}
+                    <span className={`absolute inset-x-0 bottom-0 h-[50%] backdrop-blur-[10px] backdrop-brightness-[60%] [mask-image:linear-gradient(to_bottom,transparent,black_30%)] group-hover:h-[78%] group-focus-visible:h-[78%] ${RISE} transition-[height]`} />
+                    <span className="absolute inset-x-0 bottom-0 h-3/5 bg-gradient-to-t from-black/85 via-black/40 to-transparent" />
                     <span className="absolute inset-x-0 bottom-0 flex flex-col items-center px-3 pb-4 text-center text-white sm:px-5 sm:pb-6">
-                      <img src={flagUrl(d.flag)} alt="" loading="lazy" width={36} height={36} className="h-9 w-9 rounded-full object-cover ring-2 ring-white/30" />
-                      <span className={`${cardSerif.className} mt-3 text-lg uppercase leading-tight tracking-wide sm:text-2xl`}>{d.name}</span>
-                      <span className="mt-3 flex w-full flex-wrap justify-around gap-x-2 gap-y-2 border-t border-white/20 pt-3">
-                        {cols.length === 0 && <span className="text-[11px] font-bold uppercase tracking-wider">Apply online</span>}
-                        {cols.map(([label, value]) => (
-                          <span key={label} className="block">
-                            <span className="block text-[9px] font-semibold uppercase tracking-widest text-white/60 sm:text-[10px]">{label}</span>
-                            <span className="mt-0.5 block whitespace-nowrap text-[11px] font-bold uppercase tracking-wide sm:text-xs">{value}</span>
-                          </span>
-                        ))}
+                      <img src={flagUrl(d.flag)} alt="" loading="lazy" width={28} height={28} className="h-6 w-6 rounded-full object-cover sm:h-7 sm:w-7" />
+                      <span className={`${cardSerif.className} mt-3 text-base uppercase leading-tight tracking-wide sm:text-xl`}>{d.name}</span>
+                      {cols.length > 0 && (
+                        <span className="mt-3 flex w-full justify-between gap-x-1 border-t border-white/15 pt-3">
+                          {cols.map(([label, value]) => (
+                            <span key={label} className="block text-left first:text-left last:text-right only:mx-auto only:text-center">
+                              <span className="block text-[9px] font-bold uppercase tracking-widest text-white/50 sm:text-[10px]">{label}</span>
+                              <span className="mt-0.5 block whitespace-nowrap text-[10px] font-bold uppercase tracking-wide sm:text-xs">{value}</span>
+                            </span>
+                          ))}
+                        </span>
+                      )}
+                      {/* Always shown on phones; slides open on hover where there is a mouse. */}
+                      <span className={`grid w-full grid-rows-[1fr] [@media(hover:hover)]:grid-rows-[0fr] [@media(hover:hover)]:group-hover:grid-rows-[1fr] group-focus-visible:!grid-rows-[1fr] ${RISE} transition-[grid-template-rows]`}>
+                        <span className="block overflow-hidden">
+                          <span className="mt-3 block rounded-full bg-white py-2 text-xs font-bold text-gray-900 sm:mt-4 sm:py-3 sm:text-sm">Apply now</span>
+                        </span>
                       </span>
                     </span>
                   </span>
-                  <span className="mt-3 block px-2 text-base font-bold text-gray-900 group-hover:text-emerald-700">Apply with iVisa →</span>
                 </a>
               </li>
             )
