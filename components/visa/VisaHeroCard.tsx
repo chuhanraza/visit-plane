@@ -112,7 +112,11 @@ function resolveSmartProcessing(record: VisaRecord, visaType: string): string {
   return raw
 }
 function resolveValidity(record: VisaRecord): string {
-  return (record.validity ?? record.stay_duration ?? '').toString().trim() || 'See official portal'
+  const raw = (record.validity ?? record.stay_duration ?? '').toString().trim()
+  // Many rows hold a bare day count ("60"). Very small numbers are left alone:
+  // the source does not say whether those are days, months or years.
+  if (/^\d+$/.test(raw) && Number(raw) >= 7) return `${raw} days`
+  return raw || 'See official portal'
 }
 // The `destinations` table is 100% `data_confidence = 'unverified'` with
 // `official_source_url` empty on 99.99% of rows (see visa-data-review.md §3) —
