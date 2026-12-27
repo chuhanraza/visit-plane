@@ -105,6 +105,16 @@ const PERMITS: Record<string, Fix> = {
     visa_type: 'e-Visa required: apply online before travel', fee: SEE_PORTAL, validity: SEE_PORTAL,
     apply_url: 'https://indianvisaonline.gov.in/evisa/',
   }),
+  // etakenya.go.ke: an eTA replaced the Kenya visa on 1 January 2024.
+  ...permit('Kenya', ['United Kingdom', 'Germany'], {
+    visa_type: 'Kenya eTA required: apply online before travel', fee: SEE_PORTAL, validity: SEE_PORTAL,
+    apply_url: 'https://www.etakenya.go.ke/',
+  }),
+  // gov.br consular pages, checked 27 Dec 2026: e-Visa again since 10 April 2025.
+  ...permit('Brazil', ['United States', 'Canada', 'Australia'], {
+    visa_type: 'e-Visa required: apply online (stays up to 90 days)', fee: SEE_PORTAL, validity: SEE_PORTAL,
+    apply_url: 'https://brazil.vfsevisa.com/',
+  }),
   // evisa.gov.vn (open to all nationalities), checked 27 Dec 2026. UK and
   // German passports have visa-free entry, so they are not listed here.
   ...permit('Vietnam', ['United States', 'Canada', 'Australia'], {
