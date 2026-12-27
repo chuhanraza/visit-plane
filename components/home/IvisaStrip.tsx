@@ -27,6 +27,9 @@ const PASSPORTS = [
 // Shown first, in this order. Everything else follows A to Z.
 const POPULAR = ['THA', 'MYS', 'LKA', 'ARE', 'VNM', 'EGY', 'KEN', 'IDN', 'KHM', 'AZE', 'SAU', 'USA', 'GBR', 'CAN', 'AUS', 'IND']
 const FIRST_SHOWN = 10
+const REGIONS: Array<[string, string]> = [
+  ['AS', 'Asia & Middle East'], ['AF', 'Africa'], ['EU', 'Europe'], ['NA', 'North America'], ['SA', 'South America'], ['OC', 'Oceania'],
+]
 const RISE = 'duration-[400ms] ease-[cubic-bezier(0.34,1.4,0.64,1)] motion-reduce:transition-none'
 
 type Facts = {
@@ -63,6 +66,8 @@ const rank = (iso: string) => { const i = POPULAR.indexOf(iso); return i < 0 ? P
 export default function IvisaStrip({ defaultPassport }: { defaultPassport?: string }) {
   const [picked, setPicked] = useState('')
   const [all, setAll] = useState(false)
+  const [region, setRegion] = useState('')
+  const [query, setQuery] = useState('')
   // A new passport in the search box above wins over an earlier pick here.
   const [seen, setSeen] = useState(defaultPassport)
   if (seen !== defaultPassport) {
@@ -93,22 +98,36 @@ export default function IvisaStrip({ defaultPassport }: { defaultPassport?: stri
     return () => { live = false }
   }, [iso])
 
-  const shown = all ? dests : dests.slice(0, FIRST_SHOWN)
+  const regions = REGIONS.filter(([code]) => dests.some(d => d.continent === code))
+  // A region picked for one passport may not exist for the next one.
+  const activeRegion = regions.some(([code]) => code === region) ? region : ''
+  const q = query.trim().toLowerCase()
+  const matches = dests.filter(d => (!activeRegion || d.continent === activeRegion) && (!q || d.name.toLowerCase().includes(q)))
+  const filtering = Boolean(activeRegion || q)
+  const shown = all || filtering ? matches : matches.slice(0, FIRST_SHOWN)
 
   return (
     <section className="bg-white py-8 sm:py-10" aria-labelledby="apply-now">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <h2 id="apply-now" className="text-2xl sm:text-3xl font-extrabold tracking-tight text-gray-900">Apply for your visa online</h2>
-          <label className="flex items-center gap-2 rounded-full border border-gray-200 bg-white py-2 pl-5 pr-3 text-sm text-gray-500 shadow-sm">
-            My passport
-            <select
-              value={iso}
-              onChange={e => { setPicked(e.target.value); setAll(false) }}
-              className="bg-transparent text-sm font-bold text-gray-900"
-            >
+        <h2 id="apply-now" className="scroll-mt-40 text-center text-2xl sm:text-3xl font-extrabold tracking-tight text-gray-900">Apply for your visa online</h2>
+
+        <div className="z-30 mx-auto mt-4 grid max-w-3xl grid-cols-2 rounded-3xl border border-gray-200 bg-white/95 shadow-lg shadow-gray-900/5 backdrop-blur sm:sticky sm:top-20 sm:grid-cols-3 sm:rounded-full">
+          <label className="block border-r border-gray-200 px-5 py-2.5 sm:pl-8">
+            <span className="block text-xs text-gray-500">My passport</span>
+            <select value={iso} onChange={e => { setPicked(e.target.value); setAll(false) }} className="w-full bg-transparent text-sm font-bold text-gray-900">
               {PASSPORTS.map(p => <option key={p.iso} value={p.iso}>{p.name}</option>)}
             </select>
+          </label>
+          <label className="block px-5 py-2.5 sm:border-r sm:border-gray-200">
+            <span className="block text-xs text-gray-500">Region</span>
+            <select value={activeRegion} onChange={e => setRegion(e.target.value)} className="w-full bg-transparent text-sm font-bold text-gray-900">
+              <option value="">All regions</option>
+              {regions.map(([code, name]) => <option key={code} value={code}>{name}</option>)}
+            </select>
+          </label>
+          <label className="col-span-2 block border-t border-gray-200 px-5 py-2.5 sm:col-span-1 sm:border-t-0 sm:pr-8">
+            <span className="block text-xs text-gray-500">Going to</span>
+            <input type="search" value={query} onChange={e => setQuery(e.target.value)} placeholder="Type a country" className="w-full bg-transparent text-base font-bold text-gray-900 placeholder:font-medium placeholder:text-gray-400 sm:text-sm" />
           </label>
         </div>
 
@@ -167,7 +186,13 @@ export default function IvisaStrip({ defaultPassport }: { defaultPassport?: stri
           })}
         </ul>
 
-        {!all && dests.length > FIRST_SHOWN && (
+        {filtering && matches.length === 0 && (
+          <p className="mt-8 text-center text-sm text-gray-600">
+            No country here matches that. Check any country in the search box at the top of the page.
+          </p>
+        )}
+
+        {!all && !filtering && dests.length > FIRST_SHOWN && (
           <div className="mt-8 text-center">
             <button type="button" onClick={() => setAll(true)} className="rounded-full border border-gray-300 px-6 py-3 text-sm font-bold text-gray-900 transition hover:border-gray-900">
               Show all {dests.length} countries
