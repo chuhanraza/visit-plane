@@ -1,6 +1,6 @@
 'use client'
 
-import { applyRouteOverride } from '@/lib/visa/routeOverrides'
+import { applyVisaFacts } from '@/lib/visa/visaFacts'
 import { useState, useEffect, useCallback } from 'react'
 import Link from 'next/link'
 import Image from 'next/image'
@@ -387,7 +387,7 @@ export default function ChecklistPage() {
         .ilike('country_name', destination)
         .limit(20)
 
-      const records: VisaRecord[] = applyRouteOverride(passport, destination, data ?? [])
+      const records: VisaRecord[] = applyVisaFacts(passport, destination, data ?? [])
 
       // Try to match selected visa type; fall back to first record
       const matched = records.find(r => matchesVisaType(r, visaType)) ?? records[0] ?? null

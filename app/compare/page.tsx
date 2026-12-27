@@ -1,6 +1,6 @@
 'use client'
 
-import { applyOverridesByCountry } from '@/lib/visa/routeOverrides'
+import { applyVisaFactsByCountry } from '@/lib/visa/visaFacts'
 import { useState, useEffect, useRef } from 'react'
 import Link from 'next/link'
 import Image from 'next/image'
@@ -372,7 +372,7 @@ export default function ComparePage() {
       // Group by country_name — take first tourism-like record per country
       const byCountry: Record<string, VisaRow> = {}
       if (data) {
-        applyOverridesByCountry(passport, data).forEach((row) => {
+        applyVisaFactsByCountry(passport, data).forEach((row) => {
           if (!byCountry[row.country_name]) {
             byCountry[row.country_name] = row as VisaRow
           }

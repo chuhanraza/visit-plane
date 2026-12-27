@@ -9,6 +9,7 @@
 import { quotesGeneratedValues } from '@/lib/visa/routeOverrides'
 import { demonym } from '@/lib/seo/searchTitle'
 import { onePerCountry } from '@/lib/visa/onePerCountry'
+import { applyVisaFactsByCountry } from '@/lib/visa/visaFacts'
 import { visaHref } from '@/lib/seo/visaHref'
 import Link from 'next/link'
 import { clampTitle, clampDesc } from '@/lib/seo/clamp'
@@ -62,7 +63,7 @@ async function getCheapestDestinations(passportCountry: string) {
   // ("no rows" and "outage" must stay distinguishable).
   if (error) throw new Error(`[seo/cheapest] destinations query failed: ${error.message}`)
   if (!data) return []
-  return onePerCountry(passportCountry, data as DestRow[])
+  return applyVisaFactsByCountry(passportCountry, onePerCountry(passportCountry, data as DestRow[]))
     // Drop rows with a missing country_name — a null here crashed the build
     // when downstream code called d.country_name.toLowerCase() during prerender.
     .filter(d => !!d.country_name)

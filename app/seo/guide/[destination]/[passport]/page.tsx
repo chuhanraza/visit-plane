@@ -11,7 +11,8 @@
  */
 import IvisaApplyBox from '@/components/affiliate/IvisaApplyBox'
 import { ivisaHref } from '@/lib/affiliate/ivisaFirst'
-import { applyRouteOverride, hasCorrection, quotesGeneratedValues } from '@/lib/visa/routeOverrides'
+import { quotesGeneratedValues } from '@/lib/visa/routeOverrides'
+import { applyVisaFacts, hasFactFix } from '@/lib/visa/visaFacts'
 import { demonym } from '@/lib/seo/searchTitle'
 import { visaHref } from '@/lib/seo/visaHref'
 import Link from 'next/link'
@@ -218,8 +219,8 @@ export default async function Template4Page({
     fetchFailed = true
   }
 
-  legacy = applyRouteOverride(passName, destName, legacy)
-  if (hasCorrection(passName, destName) || quotesGeneratedValues(seoContent)) seoContent = null
+  legacy = applyVisaFacts(passName, destName, legacy)
+  if (hasFactFix(passName, destName) || quotesGeneratedValues(seoContent)) seoContent = null
   const primary = legacy[0] ?? null
   // Transient fetch failure → 5xx (retried by Google), never a 404 (deindexed).
   // EXCEPT during `next build`'s static generation: this page runs for every

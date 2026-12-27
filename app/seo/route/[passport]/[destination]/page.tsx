@@ -12,7 +12,7 @@
  */
 import IvisaApplyBox from '@/components/affiliate/IvisaApplyBox'
 import { ivisaHref } from '@/lib/affiliate/ivisaFirst'
-import { applyRouteOverride } from '@/lib/visa/routeOverrides'
+import { applyVisaFacts } from '@/lib/visa/visaFacts'
 import Link from 'next/link'
 import { clampTitle, clampDesc } from '@/lib/seo/clamp'
 import { getPublicClient } from '@/lib/supabase/public'
@@ -176,7 +176,7 @@ export default async function LongFormVisaPage({
   // to the error boundary (5xx) — Google retries 5xx, but drops 404s.
   if (!visaResult.ok) throw new Error('Visa data temporarily unavailable')
   if (visaResult.rows.length === 0) notFound()
-  const visaData = applyRouteOverride(passportName, destinationName, visaResult.rows)
+  const visaData = applyVisaFacts(passportName, destinationName, visaResult.rows)
 
   const primary = visaData[0]
 

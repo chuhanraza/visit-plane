@@ -8,6 +8,7 @@
  */
 import { demonym } from '@/lib/seo/searchTitle'
 import { onePerCountry } from '@/lib/visa/onePerCountry'
+import { applyVisaFactsByCountry } from '@/lib/visa/visaFacts'
 import { visaHref } from '@/lib/seo/visaHref'
 import Link from 'next/link'
 import { clampTitle, clampDesc } from '@/lib/seo/clamp'
@@ -51,7 +52,7 @@ async function getDestinations(passportCountry: string): Promise<DestRow[]> {
   if (error) throw new Error(`[seo/visa-free] destinations query failed: ${error.message}`)
   // Drop rows with a missing country_name — a null here crashed the build when
   // downstream code called d.country_name.toLowerCase() during prerender.
-  return onePerCountry(passportCountry, (data ?? []) as DestRow[])
+  return applyVisaFactsByCountry(passportCountry, onePerCountry(passportCountry, (data ?? []) as DestRow[]))
 }
 
 async function getSeoIntro(nationality: string): Promise<string | null> {
