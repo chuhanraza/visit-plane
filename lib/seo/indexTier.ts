@@ -40,9 +40,12 @@ const POPULAR_DESTINATIONS = new Set([
   'Brazil', 'Russia', 'Philippines',
 ])
 
+export const isApplyRoute = (passport: string, destination: string): boolean =>
+  APPLY_ROUTES.has(`${passport}>${destination}`)
+
 export function isIndexableVisaRoute(passport: string, destination: string): boolean {
   if (CORE_PASSPORTS.has(passport)) return true
   if (PROVEN_VISA_ROUTES.has(`${passport}>${destination}`)) return true
-  if (APPLY_ROUTES.has(`${passport}>${destination}`)) return true
+  if (isApplyRoute(passport, destination)) return true
   return MAJOR_PASSPORTS.has(passport) && POPULAR_DESTINATIONS.has(destination)
 }
