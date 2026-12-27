@@ -131,6 +131,14 @@ function parseUsd(feeStr: string): number | null {
   return match ? parseFloat(match[1]) : null
 }
 
+// Windows shows flag emoji as two letters, so draw a picture of the flag instead.
+function Flag({ emoji }: { emoji: string }) {
+  const points = [...emoji].map(c => c.codePointAt(0) ?? 0)
+  if (points.length !== 2 || points.some(p => p < 0x1f1e6 || p > 0x1f1ff)) return <>{emoji}</>
+  const code = points.map(p => String.fromCharCode(p - 0x1f1e6 + 97)).join('')
+  return <img src={`https://flagcdn.com/w80/${code}.png`} alt="" width={30} height={22} className="h-auto w-7 rounded-sm" />
+}
+
 // ─── Component ──────────────────────────────────────────────────────────────
 export default function VisaHeroCard({
   visaRecord,
@@ -239,12 +247,12 @@ export default function VisaHeroCard({
       {/* Route indicator */}
       <div className="mb-6 flex items-center justify-center gap-3 sm:gap-5">
         <div className="flex items-center gap-2.5">
-          <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-white text-2xl shadow-sm ring-1 ring-gray-100 sm:h-12 sm:w-12 sm:text-[26px]">{passportFlag}</span>
+          <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-white text-2xl shadow-sm ring-1 ring-gray-100 sm:h-12 sm:w-12 sm:text-[26px]"><Flag emoji={passportFlag} /></span>
           <span className="text-xl font-extrabold tracking-tight text-gray-900 sm:text-[26px]">{passportName}</span>
         </div>
         <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-teal-500/10 text-teal-600"><IArrow /></span>
         <div className="flex items-center gap-2.5">
-          <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-white text-2xl shadow-sm ring-1 ring-gray-100 sm:h-12 sm:w-12 sm:text-[26px]">{destinationFlag}</span>
+          <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-white text-2xl shadow-sm ring-1 ring-gray-100 sm:h-12 sm:w-12 sm:text-[26px]"><Flag emoji={destinationFlag} /></span>
           <span className="text-xl font-extrabold tracking-tight text-gray-900 sm:text-[26px]">{destinationName}</span>
         </div>
       </div>
