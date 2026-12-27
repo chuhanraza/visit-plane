@@ -13,12 +13,23 @@
 import { getPublicClient } from '@/lib/supabase/public'
 import { DESTINATION_LIST_ITEMS } from '@/src/lib/destinationListItems'
 import DestinationCard, { type DestinationPhoto } from './DestinationCard'
+import { affiliateTrackingUrl } from '@/src/lib/affiliates'
+import { ivisaOffersRoute } from '@/src/lib/ivisa-routes'
+import { BY_NAME, COUNTRIES } from '@/lib/seo/countries'
 
-export default async function DestinationCardList({ slug }: { slug: string }) {
+export default async function DestinationCardList({ slug, passportName }: { slug: string; passportName: string }) {
   const items = DESTINATION_LIST_ITEMS[slug]
   if (!items || items.length === 0) return null
 
   const countryNames = items.map((i) => i.countryName)
+
+  // Apply links: only where iVisa sells the route, and never on a visa-free entry.
+  const pass = BY_NAME[passportName.toLowerCase()]?.iso3
+  const applyHrefOf = (item: (typeof items)[number]) => {
+    const dest = COUNTRIES.find((c) => c.iso2 === item.countryCode)?.iso3
+    if (!pass || !dest || item.entryNote.startsWith('Visa-free') || !ivisaOffersRoute(pass, dest)) return undefined
+    return affiliateTrackingUrl('ivisa', { placement: 'blog_post', destIso: dest, routePassport: pass, blogSlug: slug })
+  }
 
   let countryRows: { id: string; country_name: string; avg_daily_cost_usd: number | null }[] = []
   let photoRows: { destination_id: string; image_url: string; blurhash: string | null; photographer_name: string | null; photographer_url: string | null }[] = []
@@ -89,7 +100,19 @@ export default async function DestinationCardList({ slug }: { slug: string }) {
                 <tr key={item.countryName} style={{ borderTop: '1px solid var(--vp-hairline)' }}>
                   <td className="px-3 py-2 tabular-nums" style={{ color: 'var(--vp-muted)' }}>{i + 1}</td>
                   <th scope="row" className="px-3 py-2 font-semibold" style={{ color: 'var(--vp-ink)' }}>{item.countryName}</th>
-                  <td className="px-3 py-2">{item.entryNote}</td>
+                  <td className="px-3 py-2">
+                    {item.entryNote}
+                    {applyHrefOf(item) && (
+                      <a
+                        href={applyHrefOf(item)}
+                        target="_blank"
+                        rel="nofollow sponsored noopener"
+                        className="mt-1 block font-bold text-emerald-700 underline"
+                      >
+                        Apply online
+                      </a>
+                    )}
+                  </td>
                   <td className="px-3 py-2 tabular-nums">{cost != null ? `~$${cost}` : '—'}</td>
                   <td className="px-3 py-2">{item.gettingThere}</td>
                 </tr>
@@ -101,6 +124,8 @@ export default async function DestinationCardList({ slug }: { slug: string }) {
       <p className="mt-2 text-xs" style={{ color: 'var(--vp-muted)' }}>
         Daily budgets are rough VisitPlane estimates for a budget traveller (stay, food, local transport) and exclude flights and visa fees.
         Entry rules change: confirm yours on the Visa Wizard before booking.
+        {items.some((i) => applyHrefOf(i)) &&
+          ' "Apply online" opens iVisa, a private company that charges a service fee; you can also apply with the government directly. VisitPlane may earn a commission.'}
       </p>
     </section>
     <div className="not-prose my-8 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -123,6 +148,7 @@ export default async function DestinationCardList({ slug }: { slug: string }) {
             item={item}
             photo={photo}
             avgDailyCostUsd={country?.avg_daily_cost_usd ?? null}
+            applyHref={applyHrefOf(item)}
             priority={i === 0}
           />
         )

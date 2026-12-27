@@ -19,6 +19,8 @@ interface DestinationCardProps {
   item: DestinationListItem
   photo: DestinationPhoto | null
   avgDailyCostUsd: number | null
+  /** /go/ivisa link, only when iVisa sells this passport -> destination. */
+  applyHref?: string
   /** True only for the first card rendered on the page — eager-loads, no lazy/blurhash. */
   priority: boolean
 }
@@ -30,7 +32,7 @@ const VALUE_FEEL_STYLE: Record<DestinationListItem['valueFeel'], { bg: string; t
   Good: { bg: '#7C8983', text: '#ffffff' },
 }
 
-export default function DestinationCard({ rank, item, photo, avgDailyCostUsd, priority }: DestinationCardProps) {
+export default function DestinationCard({ rank, item, photo, avgDailyCostUsd, applyHref, priority }: DestinationCardProps) {
   const feel = VALUE_FEEL_STYLE[item.valueFeel]
   const blurDataUrl = !priority && photo?.blurhash ? blurhashToDataUrl(photo.blurhash) : null
   const flagCode = item.countryCode.toLowerCase()
@@ -114,6 +116,23 @@ export default function DestinationCard({ rank, item, photo, avgDailyCostUsd, pr
         </div>
 
         <p className="text-sm leading-relaxed" style={{ color: 'var(--vp-ink)' }}>{item.body}</p>
+
+        {applyHref && (
+          <>
+            <a
+              href={applyHref}
+              target="_blank"
+              rel="nofollow sponsored noopener"
+              aria-label={`Apply online for a ${item.countryName} visa with iVisa`}
+              className="mt-4 block rounded-full bg-emerald-700 px-5 py-3 text-center text-sm font-bold text-white transition hover:bg-emerald-800"
+            >
+              Apply online
+            </a>
+            <p className="mt-2 text-center text-[11px]" style={{ color: 'var(--vp-muted)' }}>
+              With iVisa, a private company. Service fee applies.
+            </p>
+          </>
+        )}
 
         {photo?.photographerName && (
           <p className="mt-3 text-[10px]" style={{ color: 'var(--vp-muted)' }}>

@@ -21,6 +21,7 @@ import {
 } from '@/utils/blogPhotos'
 import BlogTripBox from '@/components/affiliate/BlogTripBox'
 import DestinationCardList from '@/components/blog/DestinationCardList'
+import IvisaPicks from '@/components/affiliate/IvisaPicks'
 import { DESTINATION_LIST_ITEMS, DESTINATION_LIST_MARKER } from '@/src/lib/destinationListItems'
 import AffiliateDisclosure from '@/components/affiliate/AffiliateDisclosure'
 import BlogEmailCapture from '@/components/blog/BlogEmailCapture'
@@ -502,8 +503,13 @@ export default async function BlogPostPage({
             {preCardsHtml !== null && (
               <>
                 <div className="blog-prose max-w-none" dangerouslySetInnerHTML={{ __html: preCardsHtml }} />
-                <DestinationCardList slug={slug} />
+                <DestinationCardList slug={slug} passportName={post.passportCountry} />
               </>
+            )}
+
+            {/* ── Apply chips on "which countries can I visit" lists without cards ── */}
+            {preCardsHtml === null && /^(15-countries-with-evisa|20-best-visa-on-arrival|12-easiest-countries)-/.test(slug) && (
+              <IvisaPicks passportName={post.passportCountry} contentHtml={contentHtml} blogSlug={slug} />
             )}
 
             {/* ── Article body — rich prose, with inline photos between sections ── */}
