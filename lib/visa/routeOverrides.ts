@@ -99,6 +99,18 @@ const PERMITS: Record<string, Fix> = {
     visa_type: 'NZeTA required before travel (up to 3 months)', fee: 'NZD 17-23 + NZD 100 levy', validity: '3 months',
     apply_url: 'https://nzeta.immigration.govt.nz/',
   }),
+  // indianvisaonline.gov.in and Indian mission pages, checked 27 Dec 2026. The
+  // fee differs by nationality and season, so the portal states it.
+  ...permit('India', ['United Kingdom', 'United States', 'Canada', 'Australia', 'Germany'], {
+    visa_type: 'e-Visa required: apply online before travel', fee: SEE_PORTAL, validity: SEE_PORTAL,
+    apply_url: 'https://indianvisaonline.gov.in/evisa/',
+  }),
+  // evisa.gov.vn (open to all nationalities), checked 27 Dec 2026. UK and
+  // German passports have visa-free entry, so they are not listed here.
+  ...permit('Vietnam', ['United States', 'Canada', 'Australia'], {
+    visa_type: 'e-Visa required: apply online (up to 90 days)', fee: 'USD 25 (single entry)', validity: '90 days',
+    apply_url: 'https://evisa.gov.vn/',
+  }),
 }
 
 const CORRECTIONS: Record<string, Fix> = {
