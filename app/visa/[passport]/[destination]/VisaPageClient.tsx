@@ -113,7 +113,7 @@ function StickyMobileCTA({
           <p className="text-xs font-bold text-white leading-tight">{destinationFlag} {visaType}</p>
           {feeDisplay && (
             <p className="text-[11px] text-teal-300 mt-0.5">
-              {viaIvisa && !/free/i.test(feeDisplay) ? `Govt fee ${feeDisplay}` : feeDisplay}
+              {viaIvisa && /\d/.test(feeDisplay) ? `Govt fee ${feeDisplay}` : feeDisplay}
               {processing ? ` · ${processing}` : ''}
             </p>
           )}
