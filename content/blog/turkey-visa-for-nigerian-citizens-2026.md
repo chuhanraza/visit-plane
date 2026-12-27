@@ -98,7 +98,7 @@ Once past the visa, Turkey is genuinely affordable. Istanbul's public transport 
 
 Apply early and keep every booking refundable until the visa is in hand. Print physical copies of the e-Visa or sticker-visa passport page, your hotel confirmations and your supporting visa — Istanbul's airports process enormous volumes and paper still moves fastest at secondary checks. Carry proof of funds for the border. And remember the e-Visa is single entry: a side trip to Georgia or Northern Cyprus and back means you need a fresh entry arrangement.
 
-Travel insurance is mandatory for the sticker route and wise on any route — a flexible policy like **[SafetyWing](/go/safetywing?placement=blog_post&slug=turkey-visa-for-nigerian-citizens-2026)** can match your exact dates, and an **[Airalo](/go/airalo?placement=blog_post&slug=turkey-visa-for-nigerian-citizens-2026)** eSIM keeps maps and bookings live from the moment you land. *(Affiliate links — we may earn a small commission at no cost to you.)*
+Travel insurance is mandatory for the sticker route and wise on any route — a flexible policy like **[SafetyWing](/go/safetywing?placement=blog_post&slug=turkey-visa-for-nigerian-citizens-2026)** can match your exact dates, and an **Airalo** eSIM keeps maps and bookings live from the moment you land. *(Affiliate links — we may earn a small commission at no cost to you.)*
 
 ## Before You Book: Verify Officially
 

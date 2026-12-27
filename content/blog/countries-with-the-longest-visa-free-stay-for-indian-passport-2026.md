@@ -118,7 +118,7 @@ Beyond the dataset, several destinations are perennially easy for Indian travell
 
 A generous permitted stay is a ceiling, not a target. Overstaying — even by a day — can mean fines, detention, deportation, or bans that follow your passport into future applications elsewhere. Border officers may also grant *less* than the maximum at their discretion, so never assume you'll automatically get the full 90 or 60 days just because the table says so. Note your exact permitted-until date from your stamp or approval, and plan your exit with buffer. If you want to stay longer than the limit, that is a different, longer visa process — not something to improvise at the border.
 
-For connectivity and cover across a long multi-country trip, a travel **eSIM** from **[Airalo](/go/airalo?placement=blog_post&slug=countries-with-the-longest-visa-free-stay-for-indian-passport-2026)** keeps you online across borders, and travel-medical insurance via **[SafetyWing](/go/safetywing?placement=blog_post&slug=countries-with-the-longest-visa-free-stay-for-indian-passport-2026)** is sensible for longer stays. *(Affiliate links — we may earn a small commission at no cost to you.)*
+For connectivity and cover across a long multi-country trip, a travel **eSIM** from **Airalo** keeps you online across borders, and travel-medical insurance via **[SafetyWing](/go/safetywing?placement=blog_post&slug=countries-with-the-longest-visa-free-stay-for-indian-passport-2026)** is sensible for longer stays. *(Affiliate links — we may earn a small commission at no cost to you.)*
 
 ## Related Reading for Indian Travellers
 

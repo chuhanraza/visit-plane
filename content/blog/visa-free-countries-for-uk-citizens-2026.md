@@ -95,7 +95,7 @@ Visa-free does not mean requirement-free. Border officers anywhere can ask for e
 
 For long-haul, budget-friendly trips, see our companion guide to the [cheapest countries to visit from the UK](/blog/cheapest-countries-to-visit-from-the-uk-2026), and build a route-specific document list with the [checklist tool](/checklist).
 
-For those trips, two small preparations save a lot of hassle. Travel-medical cover protects you if a clinic visit or cancelled flight would otherwise wreck your budget — a flexible plan such as **[SafetyWing](/go/safetywing?placement=blog_post&slug=visa-free-countries-for-uk-citizens-2026)** lets you match the cover window to your exact dates. And instead of paying roaming charges or hunting for a local SIM, a travel **eSIM** from **[Airalo](/go/airalo?placement=blog_post&slug=visa-free-countries-for-uk-citizens-2026)** gets maps and ride-hailing working the moment you land. *(Affiliate links — we may earn a small commission at no cost to you.)*
+For those trips, two small preparations save a lot of hassle. Travel-medical cover protects you if a clinic visit or cancelled flight would otherwise wreck your budget — a flexible plan such as **[SafetyWing](/go/safetywing?placement=blog_post&slug=visa-free-countries-for-uk-citizens-2026)** lets you match the cover window to your exact dates. And instead of paying roaming charges or hunting for a local SIM, a travel **eSIM** from **Airalo** gets maps and ride-hailing working the moment you land. *(Affiliate links — we may earn a small commission at no cost to you.)*
 
 ## Before You Book: Verify Officially
 

@@ -86,7 +86,7 @@ The most frequent errors aren't exotic — they're avoidable. Applying on a **lo
 
 ## Cover Yourself Once You're There
 
-Several destinations in this guide — from India to Saudi Arabia — are places where a travel-medical policy is genuinely worth having. **[SafetyWing](/go/safetywing?placement=blog_post&slug=countries-that-require-a-visa-for-us-citizens-2026)** offers travel-medical cover for trips abroad, and a data eSIM from **[Airalo](/go/airalo?placement=blog_post&slug=countries-that-require-a-visa-for-us-citizens-2026)** lets you pull up your eVisa approval or fill a form the moment you land. *(Affiliate links — we may earn a small commission at no cost to you.)*
+Several destinations in this guide — from India to Saudi Arabia — are places where a travel-medical policy is genuinely worth having. **[SafetyWing](/go/safetywing?placement=blog_post&slug=countries-that-require-a-visa-for-us-citizens-2026)** offers travel-medical cover for trips abroad, and a data eSIM from **Airalo** lets you pull up your eVisa approval or fill a form the moment you land. *(Affiliate links — we may earn a small commission at no cost to you.)*
 
 ## Before You Book: Verify Officially
 

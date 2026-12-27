@@ -80,7 +80,7 @@ The catch is that the accepted document list is destination-specific. One countr
 
 ## Practical Trip Tips
 
-Because these benefits pair naturally with a US trip, plan connectivity and cover for a multi-country itinerary. A travel **eSIM** from **[Airalo](/go/airalo?placement=blog_post&slug=countries-indians-can-visit-with-a-us-visa-2026)** keeps you online across borders for checking entry rules on the move, and travel-medical insurance via **[SafetyWing](/go/safetywing?placement=blog_post&slug=countries-indians-can-visit-with-a-us-visa-2026)** is a sensible safeguard when hopping between countries. *(Affiliate links — we may earn a small commission at no cost to you.)*
+Because these benefits pair naturally with a US trip, plan connectivity and cover for a multi-country itinerary. A travel **eSIM** from **Airalo** keeps you online across borders for checking entry rules on the move, and travel-medical insurance via **[SafetyWing](/go/safetywing?placement=blog_post&slug=countries-indians-can-visit-with-a-us-visa-2026)** is a sensible safeguard when hopping between countries. *(Affiliate links — we may earn a small commission at no cost to you.)*
 
 ## Related Reading for Indian Travellers
 

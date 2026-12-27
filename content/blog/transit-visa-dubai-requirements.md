@@ -100,7 +100,7 @@ On insurance: a short layover can still turn into an unplanned overnight, and vi
 
 ## Stay Connected During Your Layover
 
-If you're heading into the city on a 96-hour transit, you'll want maps, ride-hailing, and messaging working the moment you clear immigration — without hunting for airport Wi-Fi or a SIM kiosk. A travel **eSIM** from **[Airalo](/go/airalo?placement=dubai_transit_esim&slug=transit-visa-dubai-requirements)** installs before you fly and activates on landing, so a layover adventure runs smoothly from the first minute. *(Affiliate link — we may earn a small commission, at no cost to you.)*
+If you're heading into the city on a 96-hour transit, you'll want maps, ride-hailing, and messaging working the moment you clear immigration — without hunting for airport Wi-Fi or a SIM kiosk. A travel **eSIM** from **Airalo** installs before you fly and activates on landing, so a layover adventure runs smoothly from the first minute. *(Affiliate link — we may earn a small commission, at no cost to you.)*
 
 ## Dubai Airport Guide for Transit Passengers
 

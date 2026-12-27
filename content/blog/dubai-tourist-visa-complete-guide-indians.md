@@ -100,7 +100,7 @@ Once issued, the e-visa arrives as a PDF — print a copy and keep a digital ver
 
 ## Staying Connected: eSIM Before You Land
 
-Roaming charges from Indian carriers in the UAE add up fast, and a local SIM means queueing at the airport. A travel **eSIM** activates the moment you land. **[Airalo](/go/airalo?placement=dubai_visa_esim&slug=dubai-tourist-visa-complete-guide-indians)** sells UAE data plans you install before departure, so you have maps and ride-hailing working from the gate. *(Affiliate link — we may earn a small commission, at no cost to you.)* It's a small thing that removes a real arrival-day headache.
+Roaming charges from Indian carriers in the UAE add up fast, and a local SIM means queueing at the airport. A travel **eSIM** activates the moment you land. **Airalo** sells UAE data plans you install before departure, so you have maps and ride-hailing working from the gate. *(Affiliate link — we may earn a small commission, at no cost to you.)* It's a small thing that removes a real arrival-day headache.
 
 ## Why Dubai Tourist Visas Get Rejected
 

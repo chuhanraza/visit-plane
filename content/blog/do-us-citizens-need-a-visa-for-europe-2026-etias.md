@@ -84,7 +84,7 @@ Build your Europe-ready document pack with our [entry checklist](/checklist).
 
 ## Insurance Still Matters — ETIAS Doesn't Cover You
 
-A travel authorisation gets you across the border; it does nothing for a medical emergency. US health plans often travel poorly, so a travel-medical policy from **[SafetyWing](/go/safetywing?placement=blog_post&slug=do-us-citizens-need-a-visa-for-europe-2026-etias)** is a sensible safeguard for a European trip, and a data eSIM from **[Airalo](/go/airalo?placement=blog_post&slug=do-us-citizens-need-a-visa-for-europe-2026-etias)** keeps you connected across borders without roaming fees. *(Affiliate links — we may earn a small commission at no cost to you.)*
+A travel authorisation gets you across the border; it does nothing for a medical emergency. US health plans often travel poorly, so a travel-medical policy from **[SafetyWing](/go/safetywing?placement=blog_post&slug=do-us-citizens-need-a-visa-for-europe-2026-etias)** is a sensible safeguard for a European trip, and a data eSIM from **Airalo** keeps you connected across borders without roaming fees. *(Affiliate links — we may earn a small commission at no cost to you.)*
 
 ## Before You Book: Verify Officially
 

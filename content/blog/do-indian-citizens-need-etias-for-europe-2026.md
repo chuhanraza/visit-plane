@@ -73,7 +73,7 @@ Apply well ahead of your travel dates. None of these steps are ETIAS — they ar
 
 ## Travel Insurance and Connectivity
 
-A Schengen visa application requires travel medical insurance meeting the Schengen minimum coverage, so this is not optional for Indians — it is part of the file. A policy such as **[SafetyWing](/go/safetywing?placement=blog_post&slug=do-indian-citizens-need-etias-for-europe-2026)** is built for travellers and can cover you across multiple countries, and a travel **eSIM** from **[Airalo](/go/airalo?placement=blog_post&slug=do-indian-citizens-need-etias-for-europe-2026)** keeps you online for maps and consulate contact the moment you land. *(Affiliate links — we may earn a small commission at no cost to you.)*
+A Schengen visa application requires travel medical insurance meeting the Schengen minimum coverage, so this is not optional for Indians — it is part of the file. A policy such as **[SafetyWing](/go/safetywing?placement=blog_post&slug=do-indian-citizens-need-etias-for-europe-2026)** is built for travellers and can cover you across multiple countries, and a travel **eSIM** from **Airalo** keeps you online for maps and consulate contact the moment you land. *(Affiliate links — we may earn a small commission at no cost to you.)*
 
 ## A Quick History of the Confusion
 

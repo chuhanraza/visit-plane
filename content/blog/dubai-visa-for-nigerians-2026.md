@@ -97,7 +97,7 @@ The visa is only the entry ticket, so budget the full journey honestly at mid-20
 
 Keep your bank account healthy and stable for months before applying, not days. Use an airline or established agency rather than the cheapest social-media vendor. Make your trip story coherent — dates, bookings and stated purpose should all agree. If you've travelled before, ensure old visas are visible in your scan; a used passport reassures reviewers. And once approved, respect the visa's validity window: UAE overstay fines accrue per day and will haunt any future application.
 
-Two practical extras: travel medical insurance is strongly advisable for the UAE (and sometimes requested), and a flexible plan such as **[SafetyWing](/go/safetywing?placement=blog_post&slug=dubai-visa-for-nigerians-2026)** can be matched to your exact dates. An **[Airalo](/go/airalo?placement=blog_post&slug=dubai-visa-for-nigerians-2026)** eSIM gets your maps, bookings and WhatsApp working the moment you land at DXB, without roaming shock. *(Affiliate links — we may earn a small commission at no cost to you.)*
+Two practical extras: travel medical insurance is strongly advisable for the UAE (and sometimes requested), and a flexible plan such as **[SafetyWing](/go/safetywing?placement=blog_post&slug=dubai-visa-for-nigerians-2026)** can be matched to your exact dates. An **Airalo** eSIM gets your maps, bookings and WhatsApp working the moment you land at DXB, without roaming shock. *(Affiliate links — we may earn a small commission at no cost to you.)*
 
 ## Before You Book: Verify Officially
 

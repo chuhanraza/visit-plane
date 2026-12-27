@@ -81,7 +81,7 @@ Beyond the visa itself, two things quietly derail trips. **Passport validity** r
 
 If you're weighing which destinations are worth the visa effort, our [cheapest countries to visit from the UK](/blog/cheapest-countries-to-visit-from-the-uk-2026) guide flags where the paperwork pays off in value — India, Vietnam and Egypt all sit near the top despite needing an advance step.
 
-For any of these trips, travel-medical cover is worth arranging — some destinations expect it, and a clinic bill abroad can dwarf the premium. A flexible plan such as **[SafetyWing](/go/safetywing?placement=blog_post&slug=countries-that-require-a-visa-for-uk-citizens-2026)** lets you match cover to your exact dates, and a travel **eSIM** from **[Airalo](/go/airalo?placement=blog_post&slug=countries-that-require-a-visa-for-uk-citizens-2026)** keeps you connected for maps and translation the moment you land. *(Affiliate links — we may earn a small commission at no cost to you.)*
+For any of these trips, travel-medical cover is worth arranging — some destinations expect it, and a clinic bill abroad can dwarf the premium. A flexible plan such as **[SafetyWing](/go/safetywing?placement=blog_post&slug=countries-that-require-a-visa-for-uk-citizens-2026)** lets you match cover to your exact dates, and a travel **eSIM** from **Airalo** keeps you connected for maps and translation the moment you land. *(Affiliate links — we may earn a small commission at no cost to you.)*
 
 ## Before You Book: Verify Officially
 
