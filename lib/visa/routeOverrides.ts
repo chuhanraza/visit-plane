@@ -130,6 +130,12 @@ export function applyOverridesByCountry<T extends Row>(passport: string, rows: T
   return rows.map((r) => applyRouteOverride(passport, String((r as { country_name?: unknown }).country_name ?? ''), [r])[0])
 }
 
+// True when any hand-checked entry covers this route.
+export function hasAnyOverride(passport: string, destination: string): boolean {
+  const key = `${passport}|${destination}`.toLowerCase()
+  return Boolean(OVERRIDES[key] || FEE_FREE[key] || FIXED_FEE[key] || correctionFor(passport, destination))
+}
+
 // The government page a correction was checked against, so source links match it.
 export function correctedPortal(passport: string | undefined, destination: string): { url: string; label: string } | null {
   const fix = passport ? CORRECTIONS[`${passport}|${destination}`.toLowerCase()] : undefined

@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server'
-import { applyOverridesByCountry } from '@/lib/visa/routeOverrides'
+import { applyVisaFactsByCountry } from '@/lib/visa/visaFacts'
 import { getPublicClient } from '@/lib/supabase/public'
 
 function bucketVisa(raw: string): 'free' | 'arrival' | 'required' {
@@ -65,7 +65,7 @@ export async function GET(req: NextRequest) {
   const on_arrival: VisaCountry[] = []
   const required: VisaCountry[] = []
 
-  for (const row of applyOverridesByCountry(passport, data)) {
+  for (const row of applyVisaFactsByCountry(passport, data)) {
     const key = (row.country_name ?? '').trim().toLowerCase()
     if (!key || seen.has(key)) continue
     seen.add(key)
