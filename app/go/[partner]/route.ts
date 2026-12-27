@@ -97,6 +97,18 @@ async function isRateLimited(
   return (count ?? 0) >= RATE_LIMIT_MAX_CLICKS
 }
 
+// A third partner click from one IP within 15s is an automated browser working
+// through every tile (seen 27 Dec 2026). It gets the Continue button instead.
+async function isBurst(supabase: ReturnType<typeof getSupabase>, ipHash: string): Promise<boolean> {
+  if (ipHash === UNKNOWN_IP_HASH) return false
+  const { count, error } = await supabase
+    .from('affiliate_clicks')
+    .select('id', { count: 'exact', head: true })
+    .eq('user_ip_hash', ipHash)
+    .gte('clicked_at', new Date(Date.now() - 15_000).toISOString())
+  return !error && (count ?? 0) >= 2
+}
+
 // ─── Valid partner slugs ──────────────────────────────────────────────────────
 const VALID_PARTNERS = new Set(Object.keys(AFFILIATE_PARTNERS))
 
@@ -195,15 +207,21 @@ async function handle(req: NextRequest, { params }: Ctx, confirmed: boolean) {
   //      - unverified_no_referer: no Referer at all
   //      - rate_limit_exceeded:   >5 clicks from this IP hash in 60s
   //      - no_interaction:        link opened without anyone touching a page
+  let burst = false
   if (!dntRequested && !isBot) {
     try {
       const supabase = getSupabase()
       const logClick = async () => {
         const refererStatus = classifyReferer(req.headers.get('referer'))
-        const rateLimited = await isRateLimited(supabase, userIpHash)
+        const [rateLimited, fast] = await Promise.all([
+          isRateLimited(supabase, userIpHash),
+          isBurst(supabase, userIpHash),
+        ])
+        burst = fast && !confirmed
 
         let fraudReason: string | null = null
         if (rateLimited) fraudReason = 'rate_limit_exceeded'
+        else if (burst) fraudReason = 'burst_clicks'
         else if (!isHuman) fraudReason = 'no_interaction'
         else if (refererStatus === 'foreign') fraudReason = 'referer_mismatch'
         else if (refererStatus === 'missing') fraudReason = 'unverified_no_referer'
@@ -233,7 +251,7 @@ async function handle(req: NextRequest, { params }: Ctx, confirmed: boolean) {
   }
 
   // ── Nobody touched a page: ask for one tap. No partner URL in this HTML. ───
-  if (!isHuman) {
+  if (!isHuman || burst) {
     return htmlPage(
       `<p>Continue to ${AFFILIATE_PARTNERS[partner].name}, our partner. It is a private company.</p>` +
       `<form method="post"><button type="submit" style="font:inherit;font-weight:700;color:#fff;background:#047857;border:0;border-radius:999px;padding:.75rem 2rem">Continue</button></form>`
