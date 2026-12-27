@@ -1,5 +1,5 @@
 import { MetadataRoute } from 'next'
-import { isIndexableVisaRoute } from '@/lib/seo/indexTier'
+import { isApplyRoute, isIndexableVisaRoute } from '@/lib/seo/indexTier'
 import { createClient } from '@supabase/supabase-js'
 import { allLetterPaths, CONTENT_REVIEWED } from '@/lib/letters/seo'
 import { COUNTRIES, TOP_50_ROUTES, BY_ISO3 } from '@/lib/seo/countries'
@@ -143,6 +143,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // when what those pages show really changes.
   const ROUTES_UPDATED = new Date('2026-12-26T00:00:00.000Z')
 
+  // Online-apply route pages got new titles on this date.
+  const APPLY_UPDATED = new Date('2026-12-27T00:00:00.000Z')
+
   // ── Static pages ────────────────────────────────────────────────────────────
   const staticPages: MetadataRoute.Sitemap = [
     { url: base,                              lastModified: ROUTES_UPDATED },
@@ -201,7 +204,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     // Legacy visa pages: /visa/{passport}/{destination}
     const visaPages: MetadataRoute.Sitemap = data.filter((row) => isIndexableVisaRoute(row.passport_country, row.country_name)).map((row) => ({
       url: `${base}/visa/${encodeURIComponent(row.passport_country)}/${encodeURIComponent(row.country_name)}`,
-      lastModified: ROUTES_UPDATED,
+      lastModified: isApplyRoute(row.passport_country, row.country_name) ? APPLY_UPDATED : ROUTES_UPDATED,
     }))
 
     // Unique passport countries from legacy data (for old templates)
