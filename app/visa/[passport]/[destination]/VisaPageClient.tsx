@@ -360,7 +360,7 @@ export default function VisaPageClient({
       />
 
       {/* ── Post-lookup modal ─────────────────────────────────────────────── */}
-      <PostLookupModal passport={passportName} destination={destinationName} />
+      <PostLookupModal passport={passportName} destination={destinationName} afterReading={Boolean(ivisaHref)} />
 
       {/* ── AI Document Checker ───────────────────────────────────────────── */}
       {showChecker && (
