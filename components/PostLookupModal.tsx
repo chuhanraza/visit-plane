@@ -4,6 +4,8 @@
  * PostLookupModal — Capture Point 1
  *
  * Slide-up card (bottom-right) shown 15 s after the user lands on a visa page.
+ * With `afterReading` (routes that have an apply button at the top) it waits
+ * until the reader is half way down, so it never covers that button.
  * Suppressed for 30 days after dismissal (localStorage) and once per session
  * (sessionStorage).  Mobile-friendly.
  */
@@ -40,9 +42,10 @@ function shownThisSession(): boolean {
 interface Props {
   passport:    string
   destination: string
+  afterReading?: boolean
 }
 
-export default function PostLookupModal({ passport, destination }: Props) {
+export default function PostLookupModal({ passport, destination, afterReading = false }: Props) {
   const [visible, setVisible] = useState(false)
   const [email,   setEmail]   = useState('')
   const [consent, setConsent] = useState(false)
@@ -50,13 +53,25 @@ export default function PostLookupModal({ passport, destination }: Props) {
 
   useEffect(() => {
     if (shownThisSession() || isSuppressed(passport, destination)) return
-    const timer = setTimeout(() => {
+    const show = () => {
       setVisible(true)
       // Mark session-seen immediately so fast navigation doesn't double-fire
       try { sessionStorage.setItem(SESSION_KEY, '1') } catch { /* noop */ }
-    }, 15_000)
-    return () => clearTimeout(timer)
-  }, [passport, destination])
+    }
+    if (!afterReading) {
+      const timer = setTimeout(show, 15_000)
+      return () => clearTimeout(timer)
+    }
+    const onScroll = () => {
+      const max = document.documentElement.scrollHeight - window.innerHeight
+      if (max > 0 && window.scrollY / max >= 0.5) {
+        window.removeEventListener('scroll', onScroll)
+        show()
+      }
+    }
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => window.removeEventListener('scroll', onScroll)
+  }, [passport, destination, afterReading])
 
   const dismiss = () => {
     setVisible(false)
