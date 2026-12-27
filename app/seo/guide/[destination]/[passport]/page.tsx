@@ -303,7 +303,7 @@ export default async function Template4Page({
       { n: 5, title: 'Receive your visa',         detail: `Your passport will be stamped. Check the authorized stay dates immediately.` },
     ]
     if (cat === 'evisa') return [
-      { n: 1, title: applyHref ? 'Start your application' : 'Visit the official portal', detail: applyHref ? 'Use the Apply with iVisa button above, or apply directly with the government.' : `Go to ${appUrl ?? `the official ${destName} eVisa portal`}. Create an account with a valid email.` },
+      { n: 1, title: applyHref ? 'Start your application' : 'Visit the official portal', detail: applyHref ? 'Use the Apply now button above (it opens iVisa), or apply directly with the government.' : `Go to ${appUrl ?? `the official ${destName} eVisa portal`}. Create an account with a valid email.` },
       { n: 2, title: 'Fill in the application',  detail: 'Enter your personal information exactly as it appears in your passport. Any mismatch causes rejection.' },
       { n: 3, title: 'Upload documents',         detail: `Upload clear scans of: passport photo page, recent passport photo (white background), and any other required files.` },
       { n: 4, title: 'Pay the visa fee',         detail: `Pay ${fee} via credit/debit card. Keep your payment reference number.` },
