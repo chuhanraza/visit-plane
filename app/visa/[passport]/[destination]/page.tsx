@@ -308,14 +308,25 @@ export async function generateMetadata({
   // ≤60 chars: no "| VisitPlane" suffix (it truncated ~90% of these titles in
   // SERPs) and short names for long countries. Keyword phrase kept intact.
   const d = titleName(destinationName)
+  // Routes with an online application say so: that is what the searcher wants.
+  const canApply = Boolean(ivisaHref(passportName, destinationName))
+  const word = /e-?visa|\beta\b/i.test(visaType) ? 'eVisa' : 'Visa'
+  const applyTitles = canApply
+    ? [
+        `${d} ${word} for ${demonym(passportName)} Citizens: Apply Online (2026)`,
+        `${d} ${word} for ${demonym(passportName)} Citizens: Apply Online`,
+        `${d} ${word} Online for ${demonym(passportName)} Citizens`,
+      ]
+    : []
   // Long names get a shorter wording instead of a title cut off mid-phrase.
   const titles = [
+    ...applyTitles,
     `${d} Visa for ${demonym(passportName)} Citizens (2026): Fee & Rules`,
     `${d} Visa for ${demonym(passportName)} Citizens (2026)`,
     `${d} Visa for ${demonym(passportName)} Citizens`,
   ]
-  const title = titles.find((t) => t.length <= 60) ?? titles[2]
-  const description = clampDesc(`${destinationName} visa for ${demonym(passportName)} citizens: ${visaType}${feeText}${procText}. Requirements, documents${ivisaHref(passportName, destinationName) ? ' and how to apply' : ', how to apply and official sources'}.`)
+  const title = titles.find((t) => t.length <= 60) ?? titles[titles.length - 1]
+  const description = clampDesc(`${destinationName} visa for ${demonym(passportName)} citizens: ${visaType}${feeText}${procText}. ${canApply ? 'Check documents and apply online' : 'Requirements, documents, how to apply and official sources'}.`)
   const canonical   = `https://www.visitplane.com/visa/${encodeURIComponent(passportSlug)}/${encodeURIComponent(destinationSlug)}`
 
   return {
