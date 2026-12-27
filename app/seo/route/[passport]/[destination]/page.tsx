@@ -21,6 +21,7 @@ import { notFound } from 'next/navigation'
 import VisaRequirementsBlock, { type VisaRequirement } from '@/components/visa/VisaRequirementsBlock'
 import TripEssentials from '@/components/affiliate/TripEssentials'
 import { BY_SLUG } from '@/lib/seo/countries'
+import { routeCanonicalPath } from '@/lib/seo/indexTier'
 import { getRelatedPassportLinks, getRelatedDestinationLinks } from '@/lib/seo/internalLinks'
 
 // ISR: 30-day edge cache per route (was 24h — the large param space
@@ -144,7 +145,9 @@ export async function generateMetadata({
   const description = clampDesc(`Everything a ${passportName} passport holder needs to know before visiting ${destinationName}: visa type, fee, processing time, required documents, and how to apply.`)
   // Lowercased: lookups are case-insensitive, so an uppercase URL variant would
   // otherwise self-canonicalise as a duplicate.
-  const canonical   = `https://www.visitplane.com/${passportSlug.toLowerCase()}-to-${destinationSlug.toLowerCase()}-visa-requirements`
+  // The same pair lives at /visa/<Passport>/<Destination>: point Google there.
+  const visaPath    = routeCanonicalPath(passportSlug, destinationSlug)
+  const canonical   = `https://www.visitplane.com${visaPath ?? `/${passportSlug.toLowerCase()}-to-${destinationSlug.toLowerCase()}-visa-requirements`}`
 
   return {
     title,
