@@ -23,6 +23,7 @@ import {
   type AffiliatePartner,
   type AffiliatePlacement,
 } from '@/src/lib/affiliates'
+import { ivisaOffersRoute } from '@/src/lib/ivisa-routes'
 import { HUMAN_COOKIE } from '@/lib/affiliate/humanSignal'
 
 // ─── Supabase service client (bypasses RLS, server-only) ─────────────────────
@@ -175,6 +176,15 @@ async function handle(req: NextRequest, { params }: Ctx, confirmed: boolean) {
   const destIso = (searchParams.get('dest') ?? '').slice(0, 3).toUpperCase()
   const routePassport = (searchParams.get('route') ?? '').slice(0, 3).toUpperCase() || null
   const blogSlug = searchParams.get('slug') ?? null
+
+  // iVisa asked for links only on routes it sells. Our pages never link any
+  // other pair, so such a request is a bot or an old cached page: keep it here.
+  if (partner === 'ivisa' && routePassport && destIso && !ivisaOffersRoute(routePassport, destIso)) {
+    return NextResponse.redirect('https://www.visitplane.com/', {
+      status: confirmed ? 303 : 302,
+      headers: { 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex, nofollow' },
+    })
+  }
 
   // ── Build subID (used in affiliate URL + for conversion matching) ──────────
   const ts = Date.now()
