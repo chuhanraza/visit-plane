@@ -151,7 +151,9 @@ export default function VisaPageClient({
   // Show sticky CTA after user scrolls past hero section
   useEffect(() => {
     const observer = new IntersectionObserver(
-      ([entry]) => setStickyVisible(!entry.isIntersecting),
+      // Only once the hero is above the screen: at page load it can sit below
+      // the fold (under the apply card), which is not the same as scrolled past.
+      ([entry]) => setStickyVisible(!entry.isIntersecting && entry.boundingClientRect.top < 0),
       { threshold: 0.1 },
     )
     const el = heroRef.current
