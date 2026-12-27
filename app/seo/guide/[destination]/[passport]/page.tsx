@@ -18,11 +18,12 @@ import { visaHref } from '@/lib/seo/visaHref'
 import Link from 'next/link'
 import { clampTitle, clampDesc } from '@/lib/seo/clamp'
 import { getPublicClient } from '@/lib/supabase/public'
+import { guideCanonicalPath } from '@/lib/seo/indexTier'
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { PHASE_PRODUCTION_BUILD } from 'next/constants'
 import {
-  COUNTRIES, BY_NATIONALITY, BY_SLUG, OFFICIAL_VISA_PORTALS
+  COUNTRIES, BY_NATIONALITY, BY_SLUG, OFFICIAL_VISA_PORTALS, resolvePassportFromNounSlug
 } from '@/lib/seo/countries'
 import type { VisaRequirement } from '@/components/visa/VisaRequirementsBlock'
 import TripEssentials from '@/components/affiliate/TripEssentials'
@@ -48,21 +49,6 @@ function getSupabase() {
   // Shared singleton (autoRefreshToken off) — a new client per call leaked a
   // GoTrue refresh timer + the whole client graph on every query.
   return getPublicClient()
-}
-
-// Resolve noun plural from passport slug (e.g. "pakistanis" → Pakistan)
-function resolvePassportFromNounSlug(slug: string) {
-  // Try as nationality first
-  const byNat = BY_NATIONALITY[slug.toLowerCase()]
-  if (byNat) return byNat
-
-  // Try stripping common noun plurals: "pakistanis" → "pakistani"
-  const depl = slug.replace(/s$/, '').replace(/-people$/, '')
-  const byDep = BY_NATIONALITY[depl.toLowerCase()]
-  if (byDep) return byDep
-
-  // Try as country slug
-  return BY_SLUG[slug.toLowerCase()]
 }
 
 async function fetchVisaRequirement(passportIso: string, destinationIso: string): Promise<VisaRequirement | null> {
@@ -167,7 +153,8 @@ export async function generateMetadata({
   // Canonicalise to the RESOLVED forms (the sitemap emits destination slug +
   // nationality adjective) — the lookup also accepts plural noun slugs
   // ("pakistanis"), which would otherwise self-canonicalise as duplicates.
-  const canonical = `https://www.visitplane.com/${destinationCountry.slug}-visa-guide-for-${passportCountry.nationality}`
+  const visaPath = guideCanonicalPath(destinationSlug, passportNounSlug)
+  const canonical = `https://www.visitplane.com${visaPath ?? `/${destinationCountry.slug}-visa-guide-for-${passportCountry.nationality}`}`
 
   return {
     title,
