@@ -60,7 +60,17 @@ export function guideCanonicalPath(destinationSlug: string, passportSlug: string
   const dest = BY_SLUG[destinationSlug.toLowerCase()]
   const passport = resolvePassportFromNounSlug(passportSlug)
   if (!dest || !passport) return null
+  return indexedVisaPath(passport.name, dest.name)
+}
+
+/** /<passport>-to-<destination>-visa-requirements: the same rule, by country slugs. */
+export function routeCanonicalPath(passportSlug: string, destinationSlug: string): string | null {
+  const passport = BY_SLUG[passportSlug.toLowerCase()]
+  const dest = BY_SLUG[destinationSlug.toLowerCase()]
+  return passport && dest ? indexedVisaPath(passport.name, dest.name) : null
+}
+
+function indexedVisaPath(passport: string, destination: string): string | null {
   const db = (n: string) => (n === 'Czechia' ? 'Czech Republic' : n)
-  if (!isIndexableVisaRoute(db(passport.name), db(dest.name))) return null
-  return visaHref(passport.name, dest.name)
+  return isIndexableVisaRoute(db(passport), db(destination)) ? visaHref(passport, destination) : null
 }
