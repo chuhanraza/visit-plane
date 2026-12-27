@@ -447,5 +447,8 @@ export const noindexedPosts: string[] = [
 // Posts rewritten with sourced facts are re-indexed by listing them in
 // lib/data/reindexedPosts.ts (small file, easy to edit) instead of editing this list.
 import { reindexedPosts } from './reindexedPosts'
+import { noClickPosts } from './noClickPosts'
 const reindexed = new Set(reindexedPosts)
-export const noindexedPostSet = new Set(noindexedPosts.filter(s => !reindexed.has(s)))
+export const noindexedPostSet = new Set(
+  [...noindexedPosts, ...noClickPosts].filter(s => !reindexed.has(s))
+)
