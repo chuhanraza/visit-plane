@@ -409,7 +409,7 @@ export default async function Template1Page({
       { n: 5, title: 'Receive your visa stamp',    desc: `Your visa is stamped in your passport. Check the dates carefully before leaving the counter. You're authorized to stay ${maxStay}.` },
     ]
     if (visaCategory === 'evisa') return [
-      { n: 1, title: 'Create your account',        desc: applyHref ? 'Start your application with the Apply with iVisa button above. Use an email you check regularly: approvals arrive there.' : `Visit ${appUrl ?? 'the official eVisa portal'} and create an applicant account using your email. Use an email you check regularly — approvals arrive there.` },
+      { n: 1, title: 'Create your account',        desc: applyHref ? 'Start your application with the Apply now button above (it opens iVisa). Use an email you check regularly: approvals arrive there.' : `Visit ${appUrl ?? 'the official eVisa portal'} and create an applicant account using your email. Use an email you check regularly — approvals arrive there.` },
       { n: 2, title: 'Fill in application form',   desc: `Complete the online form with your personal details, travel dates, and purpose. Match every field exactly with your passport.` },
       { n: 3, title: 'Upload documents',           desc: `Upload scanned copies of: passport data page (clear, no glare), recent passport photo (white background), and any additional required documents.` },
       { n: 4, title: feeIsFree ? 'No fee to pay' : 'Pay the visa fee', desc: feeIsFree ? 'There is no visa fee. You still have to submit the application online before you travel. Keep your application reference number.' : `Pay ${feeText} online using a credit or debit card. Keep the payment reference number.` },
