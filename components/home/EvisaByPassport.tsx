@@ -78,21 +78,29 @@ export default function EvisaByPassport({ defaultPassport }: { defaultPassport?:
           ))}
         </div>
 
-        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
-          {dests.map(d => (
-            <Link
-              key={d!.iso3}
-              href={`/visa/${encodeURIComponent(pass.label)}/${encodeURIComponent(d!.name)}`}
-              className="group flex items-center justify-between gap-2 rounded-2xl border border-white/10 bg-white/[0.07] px-4 py-3.5 text-white backdrop-blur transition hover:-translate-y-0.5 hover:border-emerald-300/60 hover:bg-white/15"
-            >
-              <span className="flex items-center gap-2.5 truncate">
-                <span className="text-2xl">{d!.flag}</span>
-                <span className="truncate text-sm font-semibold">{d!.name}</span>
-              </span>
-              <ArrowRight className="h-4 w-4 shrink-0 text-emerald-300 transition group-hover:translate-x-1" />
-            </Link>
-          ))}
-        </div>
+        {/* Every passport's links stay in the HTML so search engines can follow
+            them; only the chosen passport is shown. */}
+        {PASSPORTS.map(p => (
+          <div
+            key={p.iso}
+            className={p.iso === active ? 'grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5' : 'hidden'}
+          >
+            {routesFor(p.iso).map(d => (
+              <Link
+                key={d!.iso3}
+                href={`/visa/${encodeURIComponent(p.label)}/${encodeURIComponent(d!.name)}`}
+                prefetch={false}
+                className="group flex items-center justify-between gap-2 rounded-2xl border border-white/10 bg-white/[0.07] px-4 py-3.5 text-white backdrop-blur transition hover:-translate-y-0.5 hover:border-emerald-300/60 hover:bg-white/15"
+              >
+                <span className="flex items-center gap-2.5 truncate">
+                  <span className="text-2xl">{d!.flag}</span>
+                  <span className="truncate text-sm font-semibold">{d!.name}</span>
+                </span>
+                <ArrowRight className="h-4 w-4 shrink-0 text-emerald-300 transition group-hover:translate-x-1" />
+              </Link>
+            ))}
+          </div>
+        ))}
 
         <p className="mt-8 text-center text-xs text-emerald-50/60">
           {dests.length} countries for {pass.label} passport holders. iVisa is a private company that adds its own service fee;

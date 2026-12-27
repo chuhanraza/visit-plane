@@ -7,8 +7,8 @@ import { hasConflictingStatus } from '@/lib/visa/detectConflict'
 import VisaPageClient, { type VisaRecord } from './VisaPageClient'
 import IvisaApplyBox from '@/components/affiliate/IvisaApplyBox'
 import { ivisaHref } from '@/lib/affiliate/ivisaFirst'
-import { ivisaOffersRoute } from '@/src/lib/ivisa-routes'
-import { BY_NAME, BY_SLUG, OFFICIAL_VISA_PORTALS } from '@/lib/seo/countries'
+import { ivisaOffersRoute, IVISA_OFFERED_ROUTES } from '@/src/lib/ivisa-routes'
+import { BY_ISO3, BY_NAME, BY_SLUG, OFFICIAL_VISA_PORTALS } from '@/lib/seo/countries'
 import { demonym } from '@/lib/seo/searchTitle'
 import { applyVisaFacts } from '@/lib/visa/visaFacts'
 
@@ -176,6 +176,20 @@ async function fetchOtherPassports(destinationName: string, excludePassport: str
   return unique
 }
 
+// Up to three online-apply routes for the same passport, rotated by page so
+// every one of them gets internal links, not only the first three.
+function applyDestinations(passportName: string, excludeDestination: string): string[] {
+  const iso = BY_NAME[passportName.toLowerCase()]?.iso3
+  if (!iso) return []
+  const names = [...IVISA_OFFERED_ROUTES]
+    .filter((r) => r.startsWith(iso + '>'))
+    .map((r) => BY_ISO3[r.split('>')[1]]?.name)
+    .filter((n): n is string => !!n && n.toLowerCase() !== excludeDestination.toLowerCase())
+  if (names.length <= 3) return names
+  const start = [...excludeDestination].reduce((sum, c) => sum + c.charCodeAt(0), 0) % names.length
+  return [0, 1, 2].map((i) => names[(start + i) % names.length])
+}
+
 async function fetchRelatedDestinations(passportName: string, excludeDestination: string): Promise<string[]> {
   const supabase = getSupabase()
   const { data } = await supabase
@@ -185,8 +199,8 @@ async function fetchRelatedDestinations(passportName: string, excludeDestination
     .neq('country_name', excludeDestination)
     .limit(25) // fetch extra to account for duplicates across visa types
   // Deduplicate — the destinations table has multiple rows per country (one per visa type)
-  const seen = new Set<string>()
-  const unique: string[] = []
+  const unique: string[] = applyDestinations(passportName, excludeDestination)
+  const seen = new Set<string>(unique.map((n) => n.toLowerCase()))
   for (const r of (data ?? [])) {
     const name = (r.country_name ?? '').trim()
     const key = name.toLowerCase()

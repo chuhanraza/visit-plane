@@ -6,6 +6,16 @@
  * Names match the destinations table (passport_country / country_name).
  */
 import { PROVEN_VISA_ROUTES } from './provenRoutes'
+import { IVISA_OFFERED_ROUTES } from '@/src/lib/ivisa-routes'
+import { BY_ISO3 } from './countries'
+
+// Routes where visitors can apply through our partner. Always indexed.
+const APPLY_ROUTES = new Set(
+  [...IVISA_OFFERED_ROUTES].map((r) => {
+    const [p, d] = r.split('>')
+    return `${BY_ISO3[p]?.name}>${BY_ISO3[d]?.name}`
+  }),
+)
 
 // Core audience passports — every destination indexed.
 const CORE_PASSPORTS = new Set([
@@ -33,5 +43,6 @@ const POPULAR_DESTINATIONS = new Set([
 export function isIndexableVisaRoute(passport: string, destination: string): boolean {
   if (CORE_PASSPORTS.has(passport)) return true
   if (PROVEN_VISA_ROUTES.has(`${passport}>${destination}`)) return true
+  if (APPLY_ROUTES.has(`${passport}>${destination}`)) return true
   return MAJOR_PASSPORTS.has(passport) && POPULAR_DESTINATIONS.has(destination)
 }
