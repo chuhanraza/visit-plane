@@ -109,6 +109,20 @@ async function isBurst(supabase: ReturnType<typeof getSupabase>, ipHash: string)
   return !error && (count ?? 0) >= 2
 }
 
+// Distributed bots open many partner links from different IPs within the same
+// second (seen 27 Dec 2026), so per-IP limits and the database check both miss
+// them. Real visitors click rarely: a crowd gets the Continue button instead.
+// Kept in memory (one server process) so parallel requests cannot slip past.
+const CROWD_WINDOW_MS = 10_000
+const CROWD_MAX = 2
+const recentClicks: number[] = []
+function isCrowd(now = Date.now()): boolean {
+  while (recentClicks.length && now - recentClicks[0] > CROWD_WINDOW_MS) recentClicks.shift()
+  recentClicks.push(now)
+  if (recentClicks.length > 100) recentClicks.shift()
+  return recentClicks.length > CROWD_MAX
+}
+
 // ─── Valid partner slugs ──────────────────────────────────────────────────────
 const VALID_PARTNERS = new Set(Object.keys(AFFILIATE_PARTNERS))
 
@@ -207,6 +221,7 @@ async function handle(req: NextRequest, { params }: Ctx, confirmed: boolean) {
   //      - unverified_no_referer: no Referer at all
   //      - rate_limit_exceeded:   >5 clicks from this IP hash in 60s
   //      - no_interaction:        link opened without anyone touching a page
+  const crowd = !confirmed && !isBot && isCrowd()
   let burst = false
   if (!dntRequested && !isBot) {
     try {
@@ -221,7 +236,7 @@ async function handle(req: NextRequest, { params }: Ctx, confirmed: boolean) {
 
         let fraudReason: string | null = null
         if (rateLimited) fraudReason = 'rate_limit_exceeded'
-        else if (burst) fraudReason = 'burst_clicks'
+        else if (burst || crowd) fraudReason = 'burst_clicks'
         else if (!isHuman) fraudReason = 'no_interaction'
         else if (refererStatus === 'foreign') fraudReason = 'referer_mismatch'
         else if (refererStatus === 'missing') fraudReason = 'unverified_no_referer'
@@ -251,7 +266,7 @@ async function handle(req: NextRequest, { params }: Ctx, confirmed: boolean) {
   }
 
   // ── Nobody touched a page: ask for one tap. No partner URL in this HTML. ───
-  if (!isHuman || burst) {
+  if (!isHuman || burst || crowd) {
     return htmlPage(
       `<p>Continue to ${AFFILIATE_PARTNERS[partner].name}, our partner. It is a private company.</p>` +
       `<form method="post"><button type="submit" style="font:inherit;font-weight:700;color:#fff;background:#047857;border:0;border-radius:999px;padding:.75rem 2rem">Continue</button></form>`
