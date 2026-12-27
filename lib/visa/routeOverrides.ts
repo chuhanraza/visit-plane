@@ -115,6 +115,11 @@ const PERMITS: Record<string, Fix> = {
     visa_type: 'e-Visa required: apply online (stays up to 90 days)', fee: SEE_PORTAL, validity: SEE_PORTAL,
     apply_url: 'https://brazil.vfsevisa.com/',
   }),
+  // embassies.mofa.gov.sa and visa.visitsaudi.com, checked 27 Dec 2026.
+  ...permit('Saudi Arabia', ['United States', 'United Kingdom', 'Canada', 'Australia', 'Germany'], {
+    visa_type: 'eVisa: apply online before travel (also issued at the airport)', fee: SEE_PORTAL,
+    validity: 'Up to 90 days per visit', apply_url: 'https://visa.visitsaudi.com/',
+  }),
   // evisa.gov.vn (open to all nationalities), checked 27 Dec 2026. UK and
   // German passports have visa-free entry, so they are not listed here.
   ...permit('Vietnam', ['United States', 'Canada', 'Australia'], {
