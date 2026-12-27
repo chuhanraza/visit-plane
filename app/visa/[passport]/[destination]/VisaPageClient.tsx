@@ -81,12 +81,14 @@ function StickyMobileCTA({
   destinationName,
   destinationFlag,
   onClick,
+  viaIvisa = false,
 }: {
   show: boolean
   visaRecord: VisaRecord | null
   destinationName: string
   destinationFlag: string
   onClick: () => void
+  viaIvisa?: boolean
 }) {
   const visaType = visaRecord ? getVisaName(visaRecord) : 'Visa'
   const fee = visaRecord
@@ -111,7 +113,7 @@ function StickyMobileCTA({
           <p className="text-xs font-bold text-white leading-tight">{destinationFlag} {visaType}</p>
           {feeDisplay && (
             <p className="text-[11px] text-teal-300 mt-0.5">
-              {feeDisplay}
+              {viaIvisa && !/free/i.test(feeDisplay) ? `Govt fee ${feeDisplay}` : feeDisplay}
               {processing ? ` · ${processing}` : ''}
             </p>
           )}
@@ -120,7 +122,7 @@ function StickyMobileCTA({
           onClick={onClick}
           className="flex-shrink-0 rounded-xl bg-[#14B8A6] px-5 py-2.5 text-sm font-bold text-white transition hover:bg-[#0d9488] active:scale-95"
         >
-          {/free|no visa/i.test(visaType) ? 'Entry rules →' : 'Get My Visa →'}
+          {viaIvisa ? 'Apply with iVisa →' : /free|no visa/i.test(visaType) ? 'Entry rules →' : 'Get My Visa →'}
         </button>
       </div>
     </div>
@@ -353,6 +355,7 @@ export default function VisaPageClient({
         visaRecord={primaryVisa}
         destinationName={destinationName}
         destinationFlag={destinationFlag}
+        viaIvisa={!!ivisaHref}
         onClick={handleApply}
       />
 
