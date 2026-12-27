@@ -51,6 +51,7 @@ const TONES: Record<ToneKey, { soft: string; text: string; chip: string; dot: st
 
 function resolveTheme(visaType: string): StatusTheme {
   const v = (visaType || '').toLowerCase()
+  if (/eta-il/.test(v))                   return { label: 'ETA needed',        verdict: 'No visa, but apply for an ETA-IL online before you travel.', tone: 'teal', icon: 'globe' }
   if (/free|no visa/.test(v))             return { label: 'Visa-Free',         verdict: 'Enter with just your passport — no visa needed.', tone: 'emerald', icon: 'check' }
   if (/arrival/.test(v))                  return { label: 'Visa on Arrival',   verdict: 'Get your visa stamped when you land.',            tone: 'sky',     icon: 'plane' }
   if (/evisa|e-visa|electronic/.test(v))  return { label: 'eVisa',             verdict: 'Apply online — no embassy visit needed.',         tone: 'teal',    icon: 'globe' }
@@ -288,14 +289,14 @@ export default function VisaHeroCard({
               rel={ivisaHref ? 'noopener nofollow sponsored' : 'noopener noreferrer nofollow'}
               className="group flex flex-1 items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-[#14B8A6] to-[#0EA5A0] px-6 py-3.5 text-sm font-bold text-white shadow-md shadow-teal-500/20 transition hover:-translate-y-0.5 hover:shadow-lg active:scale-[0.99] print:hidden"
             >
-              {ivisaHref ? 'Apply with iVisa' : 'Get my visa'} <IArrow />
+              {ivisaHref ? 'Apply with iVisa' : isFree ? 'Check entry rules' : 'Get my visa'} <IArrow />
             </a>
           ) : (
             <button
               onClick={onApplyClick}
               className="group flex flex-1 items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-[#14B8A6] to-[#0EA5A0] px-6 py-3.5 text-sm font-bold text-white shadow-md shadow-teal-500/20 transition hover:-translate-y-0.5 hover:shadow-lg active:scale-[0.99] print:hidden"
             >
-              Get my visa <IArrow />
+              {isFree ? 'Check entry rules' : 'Get my visa'} <IArrow />
             </button>
           )}
           <button

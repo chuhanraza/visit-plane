@@ -308,7 +308,9 @@ export default function ApplicationSteps({
         </div>
 
         <p className="mt-5 text-xs text-gray-400 border-t border-gray-100 pt-4">
-          ⚠️ Always apply well in advance of your travel date. Processing times may vary. Verify requirements at the official embassy before submitting.
+          {/free|no visa/i.test(visaType)
+            ? '⚠️ Entry rules can change. Check the official embassy before you travel.'
+            : '⚠️ Always apply well in advance of your travel date. Processing times may vary. Verify requirements at the official embassy before submitting.'}
         </p>
       </div>
     </section>

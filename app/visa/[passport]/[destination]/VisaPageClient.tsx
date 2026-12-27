@@ -120,7 +120,7 @@ function StickyMobileCTA({
           onClick={onClick}
           className="flex-shrink-0 rounded-xl bg-[#14B8A6] px-5 py-2.5 text-sm font-bold text-white transition hover:bg-[#0d9488] active:scale-95"
         >
-          Get My Visa →
+          {/free|no visa/i.test(visaType) ? 'Entry rules →' : 'Get My Visa →'}
         </button>
       </div>
     </div>

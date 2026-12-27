@@ -183,7 +183,7 @@ export default function TravelReadinessGrid({
           </span>
         </div>
         <p className="text-sm text-gray-500 mb-6">
-          While your visa processes, get these sorted.
+          Before you fly, get these sorted.
         </p>
 
         {/* 2 columns while the Airalo eSIM card is disabled (see resolveCards) */}

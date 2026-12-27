@@ -58,7 +58,7 @@ function withFact<T extends object>(row: T, fact: Fact): T {
     if (String(r.country_name ?? '').toLowerCase() === 'israel') {
       const fee = 'See official portal'
       return {
-        ...row, visa_type: `Visa-free with ETA-IL (up to ${fact.days} days)`,
+        ...row, visa_type: `ETA-IL (electronic travel authorization) needed, up to ${fact.days} days`,
         price: fee, fee, cost: fee, pricing: fee, processing_time: '', validity: `${fact.days} days`,
       }
     }
