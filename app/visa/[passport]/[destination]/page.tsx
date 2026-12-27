@@ -478,7 +478,10 @@ export default async function VisaResultPage({
     ],
   }
 
-  // FAQPage schema
+  // FAQPage schema. A visa-free route must not talk about fees or applications.
+  const faqType = String(primaryVisa?.visa_type ?? primaryVisa?.type ?? '')
+  const visaFree = /free|no visa/i.test(faqType)
+  const stay = /^\d+ days$/i.test(String(primaryVisa?.validity ?? '')) ? ` for up to ${primaryVisa?.validity}` : ''
   const faqSchema = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -488,7 +491,9 @@ export default async function VisaResultPage({
         name: `Do ${passportName} passport holders need a visa for ${destinationName}?`,
         acceptedAnswer: {
           '@type': 'Answer',
-          text: primaryVisa
+          text: visaFree
+            ? `No. ${passportName} passport holders can visit ${destinationName} without a visa${stay}. Entry rules can change, so confirm with the official source before you travel.`
+            : primaryVisa
             ? `${passportName} passport holders require: ${primaryVisa.visa_type ?? primaryVisa.type ?? 'a visa'}. Processing time: ${primaryVisa.processing_time || 'varies'}. Fee: ${primaryVisa.price ?? primaryVisa.fee ?? primaryVisa.cost ?? 'see official source'}.`
             : `Please check the official immigration authority of ${destinationName} for the latest visa requirements.`,
         },
@@ -498,7 +503,9 @@ export default async function VisaResultPage({
         name: `What documents do ${passportName} citizens need for ${destinationName}?`,
         acceptedAnswer: {
           '@type': 'Answer',
-          text: `${passportName} passport holders typically need: valid passport (6+ months), completed visa application form, passport-sized photo, and often a return ticket and hotel booking. The exact list depends on the visa type — confirm it on the official portal.`,
+          text: visaFree
+            ? `No visa application is needed. ${passportName} passport holders should carry a passport valid for the whole stay (many countries ask for 6 months), plus a return ticket and proof of where they will stay.`
+            : `${passportName} passport holders typically need: valid passport (6+ months), completed visa application form, passport-sized photo, and often a return ticket and hotel booking. The exact list depends on the visa type — confirm it on the official portal.`,
         },
       },
       {
@@ -506,7 +513,9 @@ export default async function VisaResultPage({
         name: `How long does a ${destinationName} visa take for ${passportName} citizens?`,
         acceptedAnswer: {
           '@type': 'Answer',
-          text: primaryVisa?.processing_time
+          text: visaFree
+            ? `No visa is needed, so there is no visa processing time.`
+            : primaryVisa?.processing_time
             ? `The typical processing time for ${passportName} citizens applying for a ${destinationName} visa is ${primaryVisa.processing_time}. Apply at least 2–3 weeks before your travel date to be safe.`
             : `Processing times vary. Check the official immigration authority of ${destinationName} for current timelines.`,
         },
@@ -516,7 +525,9 @@ export default async function VisaResultPage({
         name: `What is the ${destinationName} visa fee for ${passportName} passport holders?`,
         acceptedAnswer: {
           '@type': 'Answer',
-          text: /\d|free/i.test(String(primaryVisa?.price ?? primaryVisa?.fee ?? primaryVisa?.cost ?? ''))
+          text: visaFree
+            ? `There is no visa fee: ${passportName} passport holders visit ${destinationName} visa-free.`
+            : /\d|free/i.test(String(primaryVisa?.price ?? primaryVisa?.fee ?? primaryVisa?.cost ?? ''))
             ? `The visa fee for ${passportName} citizens visiting ${destinationName} is approximately ${primaryVisa.price ?? primaryVisa.fee ?? primaryVisa.cost}. Additional service fees may apply.`
             : `Visa fees vary. Check the official embassy or immigration authority of ${destinationName} for the current fee schedule.`,
         },
