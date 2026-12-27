@@ -16,6 +16,9 @@ const PASSPORTS = [
   { iso: 'BGD', label: 'Bangladesh', flag: '🇧🇩' },
   { iso: 'PHL', label: 'Philippines', flag: '🇵🇭' },
   { iso: 'EGY', label: 'Egypt', flag: '🇪🇬' },
+  { iso: 'GBR', label: 'United Kingdom', flag: '🇬🇧' },
+  { iso: 'USA', label: 'United States', flag: '🇺🇸' },
+  { iso: 'CAN', label: 'Canada', flag: '🇨🇦' },
 ]
 
 function routesFor(iso: string) {
@@ -48,7 +51,7 @@ export default function EvisaByPassport({ defaultPassport }: { defaultPassport?:
         <div className="mb-8 text-center">
           <p className="text-[11px] font-bold uppercase tracking-widest text-emerald-300">🌍 No embassy. No queue.</p>
           <h2 className="mt-2 text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
-            Every eVisa you can get online
+            Visas you can apply for online
           </h2>
           <p className="mx-auto mt-3 max-w-2xl text-base text-emerald-50/80">
             Pick your passport and see every country you can apply for from your phone.

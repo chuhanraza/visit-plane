@@ -58,10 +58,20 @@ export const IVISA_OFFERED_ROUTES: ReadonlySet<string> = new Set([
   'PHL>ARE', 'PHL>UZB', 'PHL>ZWE',
   // PHL>IND removed 10 Dec 2026: India's official chart lists the 30-day e-Tourist visa as free for Filipinos.
   // PHL>OMN removed 10 Dec 2026: Oman made Filipinos visa-free for short tourist stays in 2026.
+  // ── UK, US and Canada passports, checked 27 Dec 2026 on the ivisa.com product
+  // pages, then against entry rules. Left out on purpose: visa-free entry (UK to
+  // China, Vietnam, Thailand, Oman; US to Uzbekistan, South Korea, Thailand),
+  // free Sri Lanka ETA, embassy visas (China) and visa on arrival (Nepal).
+  'GBR>AUS', 'GBR>BHR', 'GBR>KHM', 'GBR>CAN', 'GBR>EGY', 'GBR>IND', 'GBR>IDN',
+  'GBR>KEN', 'GBR>LAO', 'GBR>NZL', 'GBR>PAK', 'GBR>SAU', 'GBR>TZA', 'GBR>UGA',
+  'GBR>USA',
+  'USA>BHR', 'USA>BRA', 'USA>KHM', 'USA>ETH', 'USA>IDN', 'USA>KEN', 'USA>LAO',
+  'USA>MDG', 'USA>NGA', 'USA>PAK', 'USA>SAU', 'USA>UGA', 'USA>VNM',
+  'CAN>EGY', 'CAN>IND', 'CAN>VNM', 'CAN>GBR',
 ])
 
 /** iVisa URL slugs that differ from our country slugs. */
-export const IVISA_SLUG_OVERRIDES: Readonly<Record<string, string>> = { ARE: 'united-arab-emirates' }
+export const IVISA_SLUG_OVERRIDES: Readonly<Record<string, string>> = { ARE: 'united-arab-emirates', USA: 'usa' }
 
 export function ivisaOffersRoute(passportIso3?: string | null, destIso3?: string | null): boolean {
   if (!passportIso3 || !destIso3) return false
