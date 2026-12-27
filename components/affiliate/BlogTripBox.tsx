@@ -72,7 +72,9 @@ export default function BlogTripBox({
   // Honest framing: the official portal is always an option.
   const passIso = iso3Of(passportCountry)
   const destIso3 = destinationIso ?? iso3Of(destinationName)
-  const showIvisa = ivisaOffersRoute(passIso, destIso3)
+  // iVisa sells visitor visas and eVisas, so no iVisa card on study or work guides.
+  const notVisitorTopic = /student|study-permit|work-visa|skilled-worker|job-seeker|digital-nomad|sop-for/.test(blogSlug)
+  const showIvisa = !notVisitorTopic && ivisaOffersRoute(passIso, destIso3)
   const ivisaUrl = showIvisa
     ? affiliateTrackingUrl('ivisa', { placement: 'blog_post', destIso: destIso3, routePassport: passIso, blogSlug })
     : ''

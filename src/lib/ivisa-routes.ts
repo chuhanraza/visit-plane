@@ -25,6 +25,11 @@
  * - IND>LKA: Sri Lanka tourist ETA is free for Indians (since 25 May 2026).
  */
 export const IVISA_OFFERED_ROUTES: ReadonlySet<string> = new Set([
+  // Nigeria, Nepal, Indonesia (product seen on ivisa.com 28 Dec 2026). Left out:
+  // Morocco (needs a third-country permit), IDN>LKA (official ETA free) and arrival cards.
+  'NGA>CAN', 'NGA>GBR',
+  'NPL>THA', 'NPL>LKA',
+  'IDN>IND', 'IDN>CAN', 'IDN>GBR',
   // Pakistan passport
   'PAK>LKA', // Sri Lanka Tourist ETA (verified 1 Dec 2026; official ETA is free — card says so)
   'PAK>KHM', // Cambodia eVisa (verified 6 Dec 2026)
