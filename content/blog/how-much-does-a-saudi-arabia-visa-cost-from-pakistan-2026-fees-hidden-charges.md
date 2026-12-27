@@ -109,7 +109,7 @@ Build it from the layers: start with the **SAR 535 e-visa fee** (insurance inclu
 
 ## Staying Connected on Arrival
 
-Roaming from a Pakistani carrier in Saudi Arabia is expensive, and buying a local SIM means queueing on arrival. A travel **eSIM** activates the moment you land. **[Airalo](/go/airalo?placement=saudi_visa_esim&slug=how-much-does-a-saudi-arabia-visa-cost-from-pakistan-2026-fees-hidden-charges)** sells Saudi data plans you install before departure, so maps and ride-hailing work from the airport. *(Affiliate link — we may earn a small commission, at no cost to you.)*
+Roaming from a Pakistani carrier in Saudi Arabia is expensive, and buying a local SIM means queueing on arrival. A travel **eSIM** activates the moment you land. **Airalo** sells Saudi data plans you install before departure, so maps and ride-hailing work from the airport. *(Affiliate link — we may earn a small commission, at no cost to you.)*
 
 ## Tourist e-Visa vs Umrah Visa — Don't Pay Twice
 

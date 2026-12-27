@@ -35,7 +35,7 @@ Shoulder season is your friend everywhere on this list. Travelling just before o
 
 ## Don't Forget Insurance and the Essentials
 
-Two small things make a budget trip smoother. Travel-medical cover protects you if a clinic visit or a cancelled flight would otherwise blow your budget — a flexible plan such as **[SafetyWing](/go/safetywing?placement=cheapest_listicle&slug=15-cheapest-countries-to-visit-from-kenya-in-2026)** lets you match the cover window to your exact dates. And instead of paying roaming charges or queueing for a local SIM, a travel **eSIM** from **[Airalo](/go/airalo?placement=cheapest_listicle&slug=15-cheapest-countries-to-visit-from-kenya-in-2026)** gets maps and ride-hailing working the moment you land. *(Affiliate links — we may earn a small commission at no cost to you.)*
+Two small things make a budget trip smoother. Travel-medical cover protects you if a clinic visit or a cancelled flight would otherwise blow your budget — a flexible plan such as **[SafetyWing](/go/safetywing?placement=cheapest_listicle&slug=15-cheapest-countries-to-visit-from-kenya-in-2026)** lets you match the cover window to your exact dates. And instead of paying roaming charges or queueing for a local SIM, a travel **eSIM** from **Airalo** gets maps and ride-hailing working the moment you land. *(Affiliate links — we may earn a small commission at no cost to you.)*
 
 ## Plan in the Right Order
 

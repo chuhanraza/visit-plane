@@ -66,7 +66,7 @@ A few habits turn the Vietnamese passport's regional strength into smoother trip
 
 ## Before You Travel: the Essentials
 
-Two small things make any trip smoother. Travel-medical cover protects you if a clinic visit or a cancelled flight would otherwise blow your budget — a flexible plan such as **[SafetyWing](/go/safetywing?placement=visafree_guide&slug=visa-free-countries-for-vietnam-passport-holders-2026)** lets you match the cover window to your exact dates. And a travel **eSIM** from **[Airalo](/go/airalo?placement=visafree_guide&slug=visa-free-countries-for-vietnam-passport-holders-2026)** gets maps and ride-hailing working the moment you land. *(Affiliate links — we may earn a small commission at no cost to you.)*
+Two small things make any trip smoother. Travel-medical cover protects you if a clinic visit or a cancelled flight would otherwise blow your budget — a flexible plan such as **[SafetyWing](/go/safetywing?placement=visafree_guide&slug=visa-free-countries-for-vietnam-passport-holders-2026)** lets you match the cover window to your exact dates. And a travel **eSIM** from **Airalo** gets maps and ride-hailing working the moment you land. *(Affiliate links — we may earn a small commission at no cost to you.)*
 
 ## The Bottom Line
 

@@ -72,7 +72,7 @@ For a trip to Europe in 2026, here's the practical checklist. **Check your passp
 
 None of this requires a visa or an embassy visit for a normal holiday. It's admin, not a barrier. Build a route-specific list with our [checklist tool](/checklist), and if you're comparing Britain's access more broadly, see our [visa-free countries](/blog/visa-free-countries-for-uk-citizens-2026) overview. Curious how the US faces the same change? See our companion [US ETIAS explainer](/blog/do-us-citizens-need-a-visa-for-europe-2026-etias).
 
-While you're organising the trip, two small things smooth it out. The NHS won't cover you the way it does at home, so travel-medical cover is worth arranging — a flexible plan such as **[SafetyWing](/go/safetywing?placement=blog_post&slug=do-uk-citizens-need-a-visa-for-europe-2026-etias)** lets you match cover to your exact dates. And a travel **eSIM** from **[Airalo](/go/airalo?placement=blog_post&slug=do-uk-citizens-need-a-visa-for-europe-2026-etias)** keeps maps and messaging working across the continent without roaming charges. *(Affiliate links — we may earn a small commission at no cost to you.)*
+While you're organising the trip, two small things smooth it out. The NHS won't cover you the way it does at home, so travel-medical cover is worth arranging — a flexible plan such as **[SafetyWing](/go/safetywing?placement=blog_post&slug=do-uk-citizens-need-a-visa-for-europe-2026-etias)** lets you match cover to your exact dates. And a travel **eSIM** from **Airalo** keeps maps and messaging working across the continent without roaming charges. *(Affiliate links — we may earn a small commission at no cost to you.)*
 
 ## Before You Book: Verify Officially
 

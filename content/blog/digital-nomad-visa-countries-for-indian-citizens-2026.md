@@ -82,7 +82,7 @@ Processing times vary widely — some programmes are fast and largely online, wh
 
 ## Insurance and Connectivity for Nomads
 
-Most nomad visas require valid health or travel insurance, and you will want reliable coverage and data from day one. A traveller-focused plan such as **[SafetyWing](/go/safetywing?placement=blog_post&slug=digital-nomad-visa-countries-for-indian-citizens-2026)** is designed for long stays abroad, and a travel **eSIM** from **[Airalo](/go/airalo?placement=blog_post&slug=digital-nomad-visa-countries-for-indian-citizens-2026)** gets you online for client calls the minute you land. *(Affiliate links — we may earn a small commission at no cost to you.)*
+Most nomad visas require valid health or travel insurance, and you will want reliable coverage and data from day one. A traveller-focused plan such as **[SafetyWing](/go/safetywing?placement=blog_post&slug=digital-nomad-visa-countries-for-indian-citizens-2026)** is designed for long stays abroad, and a travel **eSIM** from **Airalo** gets you online for client calls the minute you land. *(Affiliate links — we may earn a small commission at no cost to you.)*
 
 ## If Europe Is Your Goal, Read This
 

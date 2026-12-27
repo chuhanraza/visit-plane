@@ -84,7 +84,7 @@ Build your border-ready pack with our [entry checklist](/checklist) so nothing c
 
 ## Travel Smart: Insurance and Connectivity
 
-Visa-free entry gets you through the door, but it doesn't cover you once you're inside. US health insurance rarely travels well, so a travel-medical policy from **[SafetyWing](/go/safetywing?placement=blog_post&slug=visa-free-countries-for-us-citizens-2026)** is a sensible backstop for emergencies abroad, and a data eSIM from **[Airalo](/go/airalo?placement=blog_post&slug=visa-free-countries-for-us-citizens-2026)** keeps you connected the moment you land — handy for pulling up booking confirmations at the border. *(Affiliate links — we may earn a small commission at no cost to you.)*
+Visa-free entry gets you through the door, but it doesn't cover you once you're inside. US health insurance rarely travels well, so a travel-medical policy from **[SafetyWing](/go/safetywing?placement=blog_post&slug=visa-free-countries-for-us-citizens-2026)** is a sensible backstop for emergencies abroad, and a data eSIM from **Airalo** keeps you connected the moment you land — handy for pulling up booking confirmations at the border. *(Affiliate links — we may earn a small commission at no cost to you.)*
 
 ## Before You Book: Verify Officially
 

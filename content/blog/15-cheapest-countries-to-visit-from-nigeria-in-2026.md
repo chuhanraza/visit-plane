@@ -29,7 +29,7 @@ Ranked by total value — visa cost and hassle, flight reality, and daily spendi
 
 The same habits work across all fifteen: book flights early and midweek, travel in shoulder season, favour guesthouses and local food, and — the Nigerian-specific one — **never pay a visa fee twice**. Refused applications forfeit fees, so where a visa is needed, prepare the file properly the first time, and where entry is free (most of this list), don't let an "agent" charge you for a visa that doesn't exist.
 
-Two small spends that earn their keep: travel-medical insurance — a flexible plan like **[SafetyWing](/go/safetywing?placement=blog_post&slug=15-cheapest-countries-to-visit-from-nigeria-in-2026)** matches cover to your dates — and an **[Airalo](/go/airalo?placement=blog_post&slug=15-cheapest-countries-to-visit-from-nigeria-in-2026)** eSIM so maps, bookings and WhatsApp work on landing. *(Affiliate links — we may earn a small commission at no cost to you.)*
+Two small spends that earn their keep: travel-medical insurance — a flexible plan like **[SafetyWing](/go/safetywing?placement=blog_post&slug=15-cheapest-countries-to-visit-from-nigeria-in-2026)** matches cover to your dates — and an **Airalo** eSIM so maps, bookings and WhatsApp work on landing. *(Affiliate links — we may earn a small commission at no cost to you.)*
 
 ## Before You Book: Verify Officially
 
