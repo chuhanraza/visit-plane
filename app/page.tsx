@@ -49,7 +49,7 @@ const TOOLS = [
 
 const STEPS = [
   { title: 'Pick your country', desc: 'Tap a card above, or choose your passport and destination in the search box.' },
-  { title: 'Apply online with iVisa', desc: 'Fill in the form and pay. iVisa is a private company and charges a service fee.' },
+  { title: 'Apply online with iVisa', desc: 'Fill in the form and pay. iVisa is a private company and charges a service fee. VisitPlane may earn a commission.' },
   { title: 'Get it by email', desc: 'The government decides. When it is approved, your document arrives by email.' },
 ]
 
