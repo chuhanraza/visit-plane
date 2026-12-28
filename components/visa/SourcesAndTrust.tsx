@@ -37,18 +37,6 @@ async function copyLink(url: string): Promise<boolean> {
   }
 }
 
-// ─── Changelog ────────────────────────────────────────────────────────────────
-// Route-aware, non-fabricated maintenance entries. We deliberately do NOT assert
-// specific fee figures here — the fee shown on the page is the single source of
-// truth (hero card). These entries describe source-verification activity only.
-function getRecentChanges(destinationName: string): { date: string; change: string }[] {
-  return [
-    { date: 'Jun 2026', change: `Official source links for ${destinationName} re-checked against government portals` },
-    { date: 'Apr 2026', change: 'Document checklist and processing-time guidance reviewed for accuracy' },
-    { date: 'Feb 2026', change: 'Page updated to link the latest official application portal' },
-  ]
-}
-
 // ─── Source card ──────────────────────────────────────────────────────────────
 function SourceCard({ source }: { source: OfficialSource }) {
   return (
@@ -78,10 +66,8 @@ function SourceCard({ source }: { source: OfficialSource }) {
 // ─── Main component ───────────────────────────────────────────────────────────
 export default function SourcesAndTrust({ passportName, destinationName }: SourcesAndTrustProps) {
   const [copied, setCopied] = useState(false)
-  const [showChangelog, setShowChangelog] = useState(false)
 
   const { sources, source_status } = getOfficialSources(passportName, destinationName)
-  const recentChanges = getRecentChanges(destinationName)
   const pageUrl = typeof window !== 'undefined' ? window.location.href : `https://www.visitplane.com/visa/${encodeURIComponent(passportName)}/${encodeURIComponent(destinationName)}`
   const shareText = `${passportName} → ${destinationName} visa requirements — all you need in one page`
 
@@ -123,7 +109,7 @@ export default function SourcesAndTrust({ passportName, destinationName }: Sourc
               <div>
                 <p className="font-semibold text-amber-800 text-sm">Source verification pending</p>
                 <p className="text-amber-700 text-xs mt-1">
-                  We&apos;re verifying official government sources for this route.
+                  We have not confirmed an official source for this route yet.
                   Check the destination country&apos;s official immigration website directly.
                 </p>
               </div>
@@ -169,32 +155,11 @@ export default function SourcesAndTrust({ passportName, destinationName }: Sourc
 
           {/* Report incorrect info */}
           <a
-            href={`mailto:info@visitplane.com?subject=Incorrect info: ${passportName} → ${destinationName} visa&body=Please describe the incorrect information:`}
+            href={`mailto:hello@visitplane.com?subject=Incorrect info: ${passportName} → ${destinationName} visa&body=Please describe the incorrect information:`}
             className="ml-auto text-xs text-gray-400 hover:text-red-500 transition hover:underline"
           >
             ⚑ Report incorrect info
           </a>
-        </div>
-
-        {/* Changelog */}
-        <div>
-          <button
-            onClick={() => setShowChangelog(!showChangelog)}
-            className="flex w-full items-center gap-2 text-xs font-semibold text-gray-500 hover:text-[#14B8A6] transition"
-          >
-            <span>🔄 Recent updates</span>
-            <span className={`ml-auto transition-transform ${showChangelog ? 'rotate-180' : ''}`}>▾</span>
-          </button>
-          {showChangelog && (
-            <div className="mt-3 space-y-2">
-              {recentChanges.map((c, i) => (
-                <div key={i} className="flex items-start gap-3 rounded-lg border border-gray-100 bg-[#F8FAFC] px-3 py-2">
-                  <span className="text-[11px] font-semibold text-gray-400 flex-shrink-0 mt-0.5">{c.date}</span>
-                  <span className="text-xs text-gray-600">{c.change}</span>
-                </div>
-              ))}
-            </div>
-          )}
         </div>
 
       </div>
