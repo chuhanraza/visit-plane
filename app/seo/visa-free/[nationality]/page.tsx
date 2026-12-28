@@ -52,7 +52,9 @@ async function getDestinations(passportCountry: string): Promise<DestRow[]> {
   if (error) throw new Error(`[seo/visa-free] destinations query failed: ${error.message}`)
   // Drop rows with a missing country_name — a null here crashed the build when
   // downstream code called d.country_name.toLowerCase() during prerender.
+  // A passport's own country is not a destination (it linked to /visa/X/X, a 404).
   return applyVisaFactsByCountry(passportCountry, onePerCountry(passportCountry, (data ?? []) as DestRow[]))
+    .filter((d) => d.country_name !== passportCountry)
 }
 
 async function getSeoIntro(nationality: string): Promise<string | null> {
