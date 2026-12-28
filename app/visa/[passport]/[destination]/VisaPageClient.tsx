@@ -10,6 +10,7 @@ import ApplicationSteps from '@/components/visa/ApplicationSteps'
 import TravelReadinessGrid from '@/components/visa/TravelReadinessGrid'
 import SourcesAndTrust from '@/components/visa/SourcesAndTrust'
 import RelatedRoutesAndFAQ from '@/components/visa/RelatedRoutesAndFAQ'
+import type { RelatedPost } from '@/lib/data/relatedPosts'
 import PostLookupModal from '@/components/PostLookupModal'
 import PrintableChecklist from '@/components/visa/PrintableChecklist'
 import VisaDataDisclaimer from '@/components/VisaDataDisclaimer'
@@ -69,6 +70,7 @@ interface Props {
   destinationFlag: string
   relatedDestinations?: string[]
   otherPassports?: string[]
+  relatedBlogs?: RelatedPost[]
   conflictingStatus?: boolean
   heroPhoto?: HeroPhoto | null
   ivisaHref?: string
@@ -140,6 +142,7 @@ export default function VisaPageClient({
   destinationFlag,
   relatedDestinations = [],
   otherPassports = [],
+  relatedBlogs = [],
   conflictingStatus = false,
   heroPhoto = null,
   ivisaHref = '',
@@ -347,6 +350,7 @@ export default function VisaPageClient({
           destinationSlug={destinationSlug}
           relatedDestinations={relatedDestinations}
           otherPassports={otherPassports}
+          relatedBlogs={relatedBlogs}
         />
 
       </div>

@@ -1,4 +1,5 @@
 import { getPublicClient } from '@/lib/supabase/public'
+import { relatedPosts } from '@/lib/data/relatedPosts'
 import { isIndexableVisaRoute } from '@/lib/seo/indexTier'
 import { clampDesc } from '@/lib/seo/clamp'
 import type { Metadata } from 'next'
@@ -456,6 +457,21 @@ export default async function VisaResultPage({
     // relatedDestinations / otherPassports / heroPhoto stay at their defaults.
   }
 
+  // Link each route page to routes of the same passport where visitors can apply
+  // online. The starting point varies by destination so all of them get links.
+  const passportIso = BY_NAME[passportName.toLowerCase()]?.iso3
+  if (passportIso) {
+    const applyOnline = [...IVISA_OFFERED_ROUTES]
+      .filter(r => r.startsWith(`${passportIso}>`))
+      .map(r => BY_ISO3[r.slice(4)]?.name)
+      .filter((n): n is string => Boolean(n) && n!.toLowerCase() !== destinationName.toLowerCase())
+    if (applyOnline.length) {
+      const start = [...destinationName].reduce((sum, c) => sum + c.charCodeAt(0), 0) % applyOnline.length
+      const picks = [0, 1, 2].map(i => applyOnline[(start + i) % applyOnline.length])
+      relatedDestinations = [...picks, ...relatedDestinations]
+    }
+  }
+
   const passportFlag    = resolveFlag(passportSlug,    passportName)
   const destinationFlag = resolveFlag(destinationSlug, destinationName)
   const primaryVisa     = allVisaData[0]
@@ -624,6 +640,7 @@ export default async function VisaResultPage({
         destinationFlag={destinationFlag}
         relatedDestinations={relatedDestinations}
         otherPassports={otherPassports}
+        relatedBlogs={relatedPosts(passportName, destinationName)}
         conflictingStatus={conflictingStatus}
         heroPhoto={heroPhoto}
         ivisaHref={applyHref}

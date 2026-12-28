@@ -3,8 +3,7 @@
 import { BY_NAME } from '@/lib/seo/countries'
 import { useState } from 'react'
 import Link from 'next/link'
-import { blogPosts } from '@/src/lib/posts'
-import { redirectedSlugSet } from '@/lib/data/blogRedirectSlugs'
+import type { RelatedPost } from '@/lib/data/relatedPosts'
 import { getDemonym } from '@/lib/data/demonyms'
 
 // ─── Dedupe a list of country names by normalized slug (case/whitespace safe) ──
@@ -30,6 +29,7 @@ interface RelatedRoutesAndFAQProps {
   destinationSlug: string
   relatedDestinations: string[]
   otherPassports: string[]
+  relatedBlogs?: RelatedPost[]
 }
 
 // ─── FAQ data (route-aware) ───────────────────────────────────────────────────
@@ -132,6 +132,7 @@ export default function RelatedRoutesAndFAQ({
   destinationSlug,
   relatedDestinations,
   otherPassports,
+  relatedBlogs = [],
 }: RelatedRoutesAndFAQProps) {
   const [openFAQ, setOpenFAQ] = useState<number | null>(null)
   const faqItems = resolveFAQ(passportName, destinationName)
@@ -140,17 +141,6 @@ export default function RelatedRoutesAndFAQ({
   const dedupedDestinations = dedupeBySlug(relatedDestinations).slice(0, 5)
   const dedupedPassports = dedupeBySlug(otherPassports).slice(0, 5)
   const passportDemonym = getDemonym(passportName)
-
-  // Auto-match blog posts
-  const relatedBlogs = blogPosts
-    .filter(p => !redirectedSlugSet.has(p.slug))
-    .filter(p =>
-      p.passportCountry?.toLowerCase() === passportName.toLowerCase() ||
-      p.destinationCountry?.toLowerCase() === destinationName.toLowerCase() ||
-      p.title.toLowerCase().includes(destinationName.toLowerCase()) ||
-      p.title.toLowerCase().includes(passportName.toLowerCase())
-    )
-    .slice(0, 3)
 
   return (
     <section id="faq" aria-labelledby="faq-heading" className="scroll-mt-20 space-y-6">
