@@ -22,7 +22,7 @@ A **flight itinerary** is a document that lays out your **planned route and date
 - **What it proves:** that you have a coherent travel plan with a clear entry and exit.
 - **What it does *not* prove:** that you've paid for, or even reserved, anything.
 - **When it's enough:** for destinations that emphasise a **plan** over a booking — Japan's daily schedule requirement is a good example.
-- **Cost:** free. You can build one yourself; our [itinerary generator](/itinerary-generator) structures it cleanly.
+- **Cost:** free. You can write one yourself: dates, cities and where you will stay. Never present it as a booking.
 
 Think of the itinerary as the *story* of your trip. On its own it's weak evidence, but paired with a real reservation it's exactly what consulates want to see.
 

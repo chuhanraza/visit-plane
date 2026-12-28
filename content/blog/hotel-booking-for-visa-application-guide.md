@@ -63,7 +63,7 @@ Accommodation proof is rarely judged in isolation. Officers check it **against**
 - **The location** should make sense with your itinerary — a hotel in one city while your plan is built around another invites questions.
 - **The cost** should be plausible against your declared funds.
 
-Our free [document checklist](/checklist) helps you line all of these up, and the [itinerary generator](/itinerary-generator) keeps your travel dates coherent across documents.
+Our free [document checklist](/checklist) helps you line all of these up.
 
 ---
 

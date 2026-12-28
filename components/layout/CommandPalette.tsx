@@ -61,7 +61,6 @@ const TOOLS = [
   { emoji: '🔐', name: 'Visa Vault',              href: '/visa-vault'         },
   { emoji: '📊', name: 'Visa Tracker',            href: '/visa-tracker'       },
   { emoji: '🎤', name: 'Interview Prep',          href: '/interview-prep'     },
-  { emoji: '✈️', name: 'Itinerary Generator',     href: '/itinerary-generator'},
   { emoji: '💱', name: 'Currency Converter',      href: '/currency-converter' },
   { emoji: '🛡️', name: 'Travel Insurance',        href: '/travel-insurance'   },
 ]

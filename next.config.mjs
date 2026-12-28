@@ -110,6 +110,9 @@ const nextConfig = {
       // Orphan URL with no page — was serving a crawlable 500. Document Check
       // lives inside the visa flow, so send these visitors to the Wizard.
       { source: '/check-my-documents', destination: '/wizard', statusCode: 301 },
+      // Taken offline 28 Dec 2026: it produced documents that looked like real
+      // tickets and hotel confirmations. Temporary (307) so it can be revisited.
+      { source: '/itinerary-generator', destination: '/checklist', statusCode: 307 },
       ...blogRedirects.map(({ source, destination }) => ({
         source,
         destination,

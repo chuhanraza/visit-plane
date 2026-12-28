@@ -108,7 +108,7 @@ For a fuller walkthrough of the cheapest safe routes, see [how to get a flight i
 
 This is the approach we'd recommend for most applicants:
 
-1. **Finalise your real travel plan first.** Decide your intended entry and exit dates and route. Embassies reward a coherent plan; our free [itinerary generator](/itinerary-generator) and [visa document checklist](/checklist) help you structure it.
+1. **Finalise your real travel plan first.** Decide your intended entry and exit dates and route. Embassies reward a coherent plan; our free [visa document checklist](/checklist) helps you structure it.
 
 2. **Choose your hold method.** If your dates are firm and your appointment is soon, use an airline's free 24-hour hold or a refundable fare. If dates are still moving, a short-validity reservation service is more flexible.
 
