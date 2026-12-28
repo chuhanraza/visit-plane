@@ -681,8 +681,8 @@ export default async function BlogPostPage({
                   </p>
                   <p className="text-xs text-gray-600 mt-1 leading-relaxed">
                     Your {post.destinationCountry} visa application requires proof of travel
-                    insurance covering €30,000+ medical emergencies. SafetyWing meets all
-                    Schengen requirements from $1.50/day.
+                    insurance covering €30,000+ medical emergencies. Check that the policy
+                    certificate meets this before you buy.
                   </p>
                   <a
                     href={affiliateTrackingUrl('safetywing', {
@@ -692,7 +692,7 @@ export default async function BlogPostPage({
                     rel="nofollow sponsored"
                     className="mt-2 inline-flex items-center gap-1.5 rounded-lg bg-red-600 px-3 py-1.5 text-xs font-bold text-white transition hover:bg-red-700"
                   >
-                    Get quote — meets Schengen requirements →
+                    Get an insurance quote →
                   </a>
                 </div>
               </div>

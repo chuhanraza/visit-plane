@@ -50,9 +50,9 @@ function resolveCards(
         ? `⚠️ Required for ${destinationName} visa`
         : `Recommended for ${destinationName}`,
       details: insuranceRequired
-        ? 'Mandatory for Schengen visa. Must cover €30,000+ medical emergencies. SafetyWing meets all requirements from $1.50/day.'
-        : 'Not required, but medical bills abroad can be $50,000+. SafetyWing covers you from just $1.50/day.',
-      price: 'From $1.50/day',
+        ? 'Mandatory for Schengen visa. Must cover €30,000+ medical emergencies. Check that the policy certificate meets your visa rules.'
+        : 'Not required, but medical bills abroad can be $50,000+. SafetyWing starts at about US$2 a day, more for older travellers.',
+      price: 'About $2/day and up',
       buttonLabel: insuranceRequired ? 'Get Required Insurance →' : 'Get Quote →',
       required: insuranceRequired,
       requiredLabel: insuranceRequired ? 'Required' : 'Recommended',
@@ -79,7 +79,7 @@ function resolveCards(
       icon: '✈️',
       label: 'Flights',
       tagline: `${passportName} → ${flightCity}${airportCode ? ` (${airportCode})` : ''}`,
-      details: `Compare 700+ airlines. WayAway shows cashback-eligible fares — you can earn back up to 10% on your booking.`,
+      details: `Compare flight prices from many airlines and travel agencies before you book.`,
       price: 'Compare fares',
       buttonLabel: 'Search Flights →',
       required: false,
