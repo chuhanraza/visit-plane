@@ -3,12 +3,13 @@ import { BY_NAME } from '@/lib/seo/countries'
 
 /** Top-of-page apply card for iVisa routes, with the destination's picture. Never says iVisa is official. */
 export default function IvisaApplyBox({
-  passportName, destinationName, href, govFee,
+  passportName, destinationName, href, govFee, shareUrl,
 }: {
   passportName: string
   destinationName: string
   href: string
   govFee?: string // only when known from a sourced row, e.g. "USD 30" or "Free"
+  shareUrl?: string // adds a "send to travel companions" link when given
 }) {
   const knownFee = govFee && !govFee.startsWith('the fee') ? govFee : null
   const fee = govFee === 'Free'
@@ -51,6 +52,19 @@ export default function IvisaApplyBox({
             Opens on iVisa, a private company, not the government. {fee} You can also apply directly with the
             government, and only the government decides approval. VisitPlane may earn a commission.
           </p>
+          {shareUrl && (
+            <p className="mt-4 text-sm text-gray-600">
+              Travelling with someone?{' '}
+              <a
+                href={`https://wa.me/?text=${encodeURIComponent(`${destinationName} visa for ${passportName} passport holders: ${shareUrl}`)}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-block py-1 font-bold text-emerald-700 underline underline-offset-4"
+              >
+                Send this page on WhatsApp
+              </a>
+            </p>
+          )}
         </div>
       </div>
     </section>

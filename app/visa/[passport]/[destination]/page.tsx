@@ -604,7 +604,13 @@ export default async function VisaResultPage({
       </nav>
 
       {applyHref && (
-        <IvisaApplyBox passportName={passportName} destinationName={destinationName} href={applyHref} govFee={ivisaChoice?.fee} />
+        <IvisaApplyBox
+          passportName={passportName}
+          destinationName={destinationName}
+          href={applyHref}
+          govFee={ivisaChoice?.fee}
+          shareUrl={`https://www.visitplane.com/visa/${encodeURIComponent(passportSlug)}/${encodeURIComponent(destinationSlug)}?utm_source=share`}
+        />
       )}
 
       {/* Client component — all 6 sections */}
