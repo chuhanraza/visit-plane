@@ -31,12 +31,12 @@ const COUNTRY_LINKS = ['Thailand', 'Malaysia', 'Vietnam', 'Indonesia', 'Japan', 
 
 // Proven, in-depth guides — all indexed, canonical blog routes.
 const PROVEN_ROUTES = [
-  { emoji: '🇮🇩', title: 'India → Indonesia (Bali) e-VOA', desc: 'Apply online before you fly: fee, 30-day stay and the arrival form most people forget.', href: '/blog/india-to-indonesia-visa-requirements-how-to-apply-2026', tag: 'Most read' },
-  { emoji: '🇰🇭', title: 'Pakistan → Cambodia eVisa', desc: 'USD 30 government fee, online in a few days — step by step.', href: '/blog/pakistan-to-cambodia-visa-requirements-how-to-apply-2026', tag: 'Popular' },
-  { emoji: '🇻🇳', title: 'India → Vietnam eVisa', desc: 'Official portal, fees for single and multiple entry, and how to avoid fake sites.', href: '/blog/india-to-vietnam-visa-requirements-how-to-apply-2026', tag: 'Popular' },
-  { emoji: '🇰🇪', title: 'Bangladesh → Kenya eTA', desc: 'From USD 30, decision in about 72 hours, expedited option explained.', href: '/blog/bangladesh-to-kenya-visa-requirements-how-to-apply-2026', tag: 'Guide' },
-  { emoji: '🇴🇲', title: 'India → Oman eVisa', desc: '10-day, 30-day or 1-year visa — which one to pick and what it costs.', href: '/blog/india-to-oman-visa-requirements-how-to-apply-2026', tag: 'Guide' },
-  { emoji: '🇧🇭', title: 'Pakistan → Bahrain eVisa', desc: 'Apply online at evisa.gov.bh — fee, documents and steps.', href: '/blog/pakistan-to-bahrain-visa-requirements-how-to-apply-2026', tag: 'Guide' },
+  { flag: 'id', title: 'India → Indonesia (Bali) e-VOA', desc: 'Apply online before you fly: fee, 30-day stay and the arrival form most people forget.', href: '/blog/india-to-indonesia-visa-requirements-how-to-apply-2026', tag: 'Most read' },
+  { flag: 'kh', title: 'Pakistan → Cambodia eVisa', desc: 'USD 30 government fee, online in a few days — step by step.', href: '/blog/pakistan-to-cambodia-visa-requirements-how-to-apply-2026', tag: 'Popular' },
+  { flag: 'vn', title: 'India → Vietnam eVisa', desc: 'Official portal, fees for single and multiple entry, and how to avoid fake sites.', href: '/blog/india-to-vietnam-visa-requirements-how-to-apply-2026', tag: 'Popular' },
+  { flag: 'ke', title: 'Bangladesh → Kenya eTA', desc: 'From USD 30, decision in about 72 hours, expedited option explained.', href: '/blog/bangladesh-to-kenya-visa-requirements-how-to-apply-2026', tag: 'Guide' },
+  { flag: 'om', title: 'India → Oman eVisa', desc: '10-day, 30-day or 1-year visa — which one to pick and what it costs.', href: '/blog/india-to-oman-visa-requirements-how-to-apply-2026', tag: 'Guide' },
+  { flag: 'bh', title: 'Pakistan → Bahrain eVisa', desc: 'Apply online at evisa.gov.bh — fee, documents and steps.', href: '/blog/pakistan-to-bahrain-visa-requirements-how-to-apply-2026', tag: 'Guide' },
 ]
 
 // Working tools only — stubs (embassy-finder, cost-calculator) deliberately excluded.
@@ -286,7 +286,8 @@ export default function HomePage() {
             {PROVEN_ROUTES.map((r) => (
               <li key={r.href} className="border-b border-gray-200">
                 <Link href={r.href} className="group flex items-start gap-3 py-4">
-                  <span className="text-2xl">{r.emoji}</span>
+                  {/* A picture: flag emoji show as two letters on Windows. */}
+                  <img src={`https://flagcdn.com/w80/${r.flag}.png`} alt="" loading="lazy" width={28} height={28} className="mt-0.5 h-7 w-7 shrink-0 rounded-full object-cover" />
                   <span className="min-w-0 flex-1">
                     <span className="block text-base font-bold text-gray-900 group-hover:text-emerald-700">{r.title}</span>
                     <span className="mt-1 block text-sm leading-relaxed text-gray-600">{r.desc}</span>
