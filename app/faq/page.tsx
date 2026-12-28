@@ -27,11 +27,11 @@ const FAQS = [
   },
   {
     q: 'How accurate is your visa data?',
-    a: `We work hard to keep our data accurate, cross-referencing official government websites, embassy sources, and immigration authority portals. That said, visa policies change frequently — sometimes with little notice — and we are a small team, not a government database. Always treat VisitPlane as a reliable starting point, then verify the final details with the official embassy or consulate of your destination country before you travel.`,
+    a: `We check official government and embassy sources where we can, but not every route is confirmed yet. Also, visa policies change frequently — sometimes with little notice — and we are a small team, not a government database. Always treat VisitPlane as a reliable starting point, then verify the final details with the official embassy or consulate of your destination country before you travel.`,
   },
   {
     q: 'Do you process visa applications?',
-    a: `No. VisitPlane is an information tool — we tell you what visa you need, what documents are required, and what to expect. We do not submit applications, collect passport details, or act as a travel agency or visa agent. For the actual application, you go directly to the official embassy, consulate, or government e-visa portal of your destination country.`,
+    a: `No. VisitPlane is an information tool — we tell you what visa you need, what documents are required, and what to expect. We do not submit applications, collect passport details, or act as a travel agency or visa agent. You can apply yourself at the official embassy, consulate, or government e-visa portal. On some routes you can also apply online through our partner iVisa, a private company that charges a service fee on top of the government fee. We may earn a commission.`,
   },
   {
     q: 'How often is the data updated?',
