@@ -5,31 +5,15 @@ import { useEffect, useState } from 'react'
 import { Newsreader } from 'next/font/google'
 import { IVISA_OFFERED_ROUTES } from '@/src/lib/ivisa-routes'
 import { affiliateTrackingUrl } from '@/src/lib/affiliates'
-import { BY_ISO3 } from '@/lib/seo/countries'
+import { BY_ISO3, resolveCountry } from '@/lib/seo/countries'
 import { applyPhoto } from '@/lib/data/applyPhotos'
 import { getPublicClient } from '@/lib/supabase/public'
 
 const cardSerif = Newsreader({ subsets: ['latin'], weight: ['500'], display: 'swap' })
 
-const PASSPORTS = [
-  { iso: 'PAK', name: 'Pakistan' },
-  { iso: 'IND', name: 'India' },
-  { iso: 'BGD', name: 'Bangladesh' },
-  { iso: 'PHL', name: 'Philippines' },
-  { iso: 'EGY', name: 'Egypt' },
-  { iso: 'GBR', name: 'United Kingdom' },
-  { iso: 'USA', name: 'United States' },
-  { iso: 'CAN', name: 'Canada' },
-  { iso: 'AUS', name: 'Australia' },
-  { iso: 'DEU', name: 'Germany' },
-]
-
 // Shown first, in this order. Everything else follows A to Z.
 const POPULAR = ['THA', 'MYS', 'LKA', 'ARE', 'VNM', 'EGY', 'KEN', 'IDN', 'KHM', 'AZE', 'SAU', 'USA', 'GBR', 'CAN', 'AUS', 'IND']
 const FIRST_SHOWN = 10
-const REGIONS: Array<[string, string]> = [
-  ['AS', 'Asia & Middle East'], ['AF', 'Africa'], ['EU', 'Europe'], ['NA', 'North America'], ['SA', 'South America'], ['OC', 'Oceania'],
-]
 const RISE = 'duration-[400ms] ease-[cubic-bezier(0.34,1.4,0.64,1)] motion-reduce:transition-none'
 
 type Facts = {
@@ -64,17 +48,9 @@ function flagUrl(emoji: string): string {
 const rank = (iso: string) => { const i = POPULAR.indexOf(iso); return i < 0 ? POPULAR.length : i }
 
 export default function IvisaStrip({ defaultPassport }: { defaultPassport?: string }) {
-  const [picked, setPicked] = useState('')
   const [all, setAll] = useState(false)
-  const [region, setRegion] = useState('')
-  const [query, setQuery] = useState('')
-  // A new passport in the search box above wins over an earlier pick here.
-  const [seen, setSeen] = useState(defaultPassport)
-  if (seen !== defaultPassport) {
-    setSeen(defaultPassport)
-    setPicked('')
-  }
-  const iso = picked || PASSPORTS.find(p => p.name === defaultPassport)?.iso || 'PAK'
+  // The passport comes from the search box above; Pakistan until one is known.
+  const iso = defaultPassport ? resolveCountry(defaultPassport)?.iso3 ?? '' : 'PAK'
   const dests = [...IVISA_OFFERED_ROUTES]
     .filter(r => r.startsWith(iso + '>'))
     .map(r => BY_ISO3[r.slice(4)])
@@ -98,40 +74,17 @@ export default function IvisaStrip({ defaultPassport }: { defaultPassport?: stri
     return () => { live = false }
   }, [iso])
 
-  const regions = REGIONS.filter(([code]) => dests.some(d => d.continent === code))
-  // A region picked for one passport may not exist for the next one.
-  const activeRegion = regions.some(([code]) => code === region) ? region : ''
-  const q = query.trim().toLowerCase()
-  const matches = dests.filter(d => (!activeRegion || d.continent === activeRegion) && (!q || d.name.toLowerCase().includes(q)))
-  const filtering = Boolean(activeRegion || q)
-  const shown = all || filtering ? matches : matches.slice(0, FIRST_SHOWN)
+  const shown = all ? dests : dests.slice(0, FIRST_SHOWN)
+
+  // Nothing to sell for this passport: show no cards rather than another country's.
+  if (dests.length === 0) return null
 
   return (
     <section className="bg-white py-8 sm:py-10" aria-labelledby="apply-now">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <h2 id="apply-now" className="scroll-mt-40 text-center text-2xl sm:text-3xl font-extrabold tracking-tight text-gray-900">Apply for your visa online</h2>
+        <h2 id="apply-now" className="sr-only">Apply for your visa online</h2>
 
-        <div className="z-30 mx-auto mt-4 grid max-w-3xl grid-cols-2 rounded-3xl border border-gray-200 bg-white/95 shadow-lg shadow-gray-900/5 backdrop-blur sm:sticky sm:top-20 sm:grid-cols-3 sm:rounded-full">
-          <label className="block border-r border-gray-200 px-5 py-2.5 sm:pl-8">
-            <span className="block text-xs text-gray-500">My passport</span>
-            <select value={iso} onChange={e => { setPicked(e.target.value); setAll(false) }} className="w-full bg-transparent text-sm font-bold text-gray-900">
-              {PASSPORTS.map(p => <option key={p.iso} value={p.iso}>{p.name}</option>)}
-            </select>
-          </label>
-          <label className="block px-5 py-2.5 sm:border-r sm:border-gray-200">
-            <span className="block text-xs text-gray-500">Region</span>
-            <select value={activeRegion} onChange={e => setRegion(e.target.value)} className="w-full bg-transparent text-sm font-bold text-gray-900">
-              <option value="">All regions</option>
-              {regions.map(([code, name]) => <option key={code} value={code}>{name}</option>)}
-            </select>
-          </label>
-          <label className="col-span-2 block border-t border-gray-200 px-5 py-2.5 sm:col-span-1 sm:border-t-0 sm:pr-8">
-            <span className="block text-xs text-gray-500">Going to</span>
-            <input type="search" value={query} onChange={e => setQuery(e.target.value)} placeholder="Type a country" className="w-full bg-transparent text-base font-bold text-gray-900 placeholder:font-medium placeholder:text-gray-400 sm:text-sm" />
-          </label>
-        </div>
-
-        <ul className="mt-6 grid grid-cols-2 gap-x-3 gap-y-6 sm:grid-cols-3 sm:gap-x-5 lg:grid-cols-5 lg:gap-x-7 lg:gap-y-10">
+        <ul className="grid grid-cols-2 gap-x-3 gap-y-6 sm:grid-cols-3 sm:gap-x-5 lg:grid-cols-5 lg:gap-x-7 lg:gap-y-10">
           {shown.map(d => {
             const photo = applyPhoto(d.iso3)
             const cols = columns(facts.iso === iso ? facts.rows[d.iso3] : undefined)
@@ -187,13 +140,7 @@ export default function IvisaStrip({ defaultPassport }: { defaultPassport?: stri
           })}
         </ul>
 
-        {filtering && matches.length === 0 && (
-          <p className="mt-8 text-center text-sm text-gray-600">
-            No country here matches that. Check any country in the search box at the top of the page.
-          </p>
-        )}
-
-        {!all && !filtering && dests.length > FIRST_SHOWN && (
+        {!all && dests.length > FIRST_SHOWN && (
           <div className="mt-8 text-center">
             <button type="button" onClick={() => setAll(true)} className="rounded-full border border-gray-300 px-6 py-3 text-sm font-bold text-gray-900 transition hover:border-gray-900">
               Show all {dests.length} countries
