@@ -700,6 +700,12 @@ export default async function BlogPostPage({
 
             {/* Social share (mobile — inline below FAQ) */}
             <SocialShare title={post.title} slug={slug} />
+            <p className="mt-6 text-center text-sm text-gray-600">
+              Something wrong or out of date in this guide?{' '}
+              <Link href={`/contact?topic=${slug}`} className="font-semibold text-teal-700 underline underline-offset-4">
+                Tell us and we will check it
+              </Link>
+            </p>
 
             {/* ── ABOUT VISITPLANE — brand + internal links ─────────────────── */}
             <div className="mt-12 rounded-2xl p-6" style={{ border: '1px solid var(--vp-hairline)', background: 'var(--vp-paper)' }}>

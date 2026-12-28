@@ -1,6 +1,6 @@
 'use client'
 
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import Link from 'next/link'
 import { motion } from 'framer-motion'
 
@@ -51,6 +51,12 @@ const FOUNDER_PHOTO_SRC: string | null = '/founder-hamad.jpg'
 export default function ContactPage() {
   const [form, setForm] = useState({ name: '', email: '', subject: '', message: '' })
   const [status, setStatus] = useState<'idle' | 'sending' | 'success' | 'error'>('idle')
+
+  // "Tell us" links on guides arrive as /contact?topic=<slug>.
+  useEffect(() => {
+    const topic = new URLSearchParams(window.location.search).get('topic')
+    if (topic) setForm(f => ({ ...f, subject: `Wrong info: /blog/${topic.slice(0, 120)}` }))
+  }, [])
 
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault()

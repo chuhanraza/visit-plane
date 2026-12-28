@@ -145,7 +145,7 @@ export default function ProcessingTimesPage() {
             <span className="bg-gradient-to-r from-teal-400 to-cyan-400 bg-clip-text text-transparent">Visa Take?</span>
           </h1>
           <p className="mx-auto mt-4 max-w-md text-base text-gray-500">
-            Processing time estimates sourced from official embassy and immigration authority data.
+            Estimated processing times. Check the official website before you book travel.
           </p>
         </div>
       </section>
@@ -302,8 +302,7 @@ export default function ProcessingTimesPage() {
             {/* Source citation */}
             <div className="rounded-2xl border border-gray-100 bg-white/80 px-5 py-4">
               <p className="text-xs text-gray-400 leading-relaxed">
-                <span className="font-semibold text-gray-500">📌 Source:</span>{' '}
-                Data sourced from official embassy, consulate, and national immigration authority records.
+                <span className="font-semibold text-gray-500">📌 Note:</span>{' '}
                 Processing times are estimates and may vary. Always verify current requirements on the
                 official {dest} government or embassy website before applying.{' '}
                 <Link

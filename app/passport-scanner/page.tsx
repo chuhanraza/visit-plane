@@ -624,7 +624,7 @@ export default function PassportScannerPage() {
             <span className="bg-gradient-to-r from-teal-500 via-cyan-400 to-indigo-400 bg-clip-text text-transparent">in Seconds</span>
           </h1>
           <p className="mx-auto mt-5 max-w-xl text-base text-gray-500 sm:text-lg leading-relaxed">
-            Upload your passport photo — the MRZ lines at the bottom are read using ICAO 9303-compliant parsing with check-digit validation. No data ever leaves your device.
+            Upload your passport photo — the MRZ lines at the bottom are read using ICAO 9303-compliant parsing with check-digit validation. Your photo stays on your device unless you choose the optional Gemini scan, which sends it to Google.
           </p>
           <div className="mt-6 flex flex-wrap justify-center gap-3">
             {[
@@ -716,7 +716,7 @@ export default function PassportScannerPage() {
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
             {[
               {icon:'🖥️', text:'OCR runs entirely in your browser (Tesseract WASM)'},
-              {icon:'🚫', text:'No passport image or data is sent to any server'},
+              {icon:'🚫', text:'Your passport photo is not sent to VisitPlane'},
               {icon:'🗑️', text:'Images cleared when you leave or reset the scanner'},
               {icon:'🔐', text:'Gemini fallback only with your explicit consent'},
             ].map(({icon, text}) => (
