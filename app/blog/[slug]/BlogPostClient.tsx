@@ -1,6 +1,6 @@
 'use client'
 
-import { useState, useEffect, useMemo, useCallback, type MouseEvent } from 'react'
+import { useState, useEffect, useCallback, type MouseEvent } from 'react'
 
 // ── Reading Progress Bar ───────────────────────────────────────────────────────
 export function ReadingProgressBar() {
@@ -36,7 +36,6 @@ interface Heading {
 }
 
 function extractHeadings(contentHtml: string): Heading[] {
-  if (typeof window === 'undefined') return []
   const parser = new DOMParser()
   const doc = parser.parseFromString(contentHtml, 'text/html')
   const els = doc.querySelectorAll('h2, h3')
@@ -47,8 +46,16 @@ function extractHeadings(contentHtml: string): Heading[] {
   }))
 }
 
+// Read after mount: the server cannot parse the HTML, so doing it during render
+// made server and client markup differ and React redrew the whole article.
+function useHeadings(contentHtml: string): Heading[] {
+  const [headings, setHeadings] = useState<Heading[]>([])
+  useEffect(() => setHeadings(extractHeadings(contentHtml)), [contentHtml])
+  return headings
+}
+
 export function TableOfContents({ contentHtml }: { contentHtml: string }) {
-  const headings = useMemo(() => extractHeadings(contentHtml), [contentHtml])
+  const headings = useHeadings(contentHtml)
   const [activeId, setActiveId] = useState<string>('')
 
   useEffect(() => {
@@ -121,7 +128,7 @@ export function TableOfContents({ contentHtml }: { contentHtml: string }) {
 // mobile that costs precious vertical space above the fold, so it's collapsed
 // by default and rendered as a <details> — zero JS needed to open/close it.
 export function MobileTableOfContents({ contentHtml }: { contentHtml: string }) {
-  const headings = useMemo(() => extractHeadings(contentHtml), [contentHtml])
+  const headings = useHeadings(contentHtml)
 
   if (headings.length < 3) return null
 
@@ -168,10 +175,8 @@ export function MobileTableOfContents({ contentHtml }: { contentHtml: string }) 
 export function SocialShare({ title, slug }: { title: string; slug: string }) {
   const [copied, setCopied] = useState(false)
 
-  const url =
-    typeof window !== 'undefined'
-      ? `${window.location.origin}/blog/${slug}`
-      : `https://www.visitplane.com/blog/${slug}`
+  // Same string on server and client, or React rejects the hydration.
+  const url = `https://www.visitplane.com/blog/${slug}`
 
   const waText = encodeURIComponent(
     `Check this visa guide: ${title} — ${url}`
