@@ -76,7 +76,9 @@ async function getAllRequirements(passportCountry: string) {
     .ilike('passport_country', passportCountry)
     .order('country_name')
     .order('id')
+  // A passport's own country is not a destination (it linked to /visa/X/X, a 404).
   return applyVisaFactsByCountry(passportCountry, onePerCountry(passportCountry, data ?? []))
+    .filter((d) => d.country_name !== passportCountry)
 }
 
 export async function generateMetadata({

@@ -39,7 +39,7 @@ export async function generateMetadata(): Promise<Metadata> {
 // ─── JSON-LD ItemList schema ───────────────────────────────────────────────
 
 function DestinationsJsonLd({ passport }: { passport: string }) {
-  const items = ALL_COUNTRIES.map((c, i) => ({
+  const items = ALL_COUNTRIES.filter((c) => c.name !== passport).map((c, i) => ({
     '@type': 'ListItem',
     position: i + 1,
     name: c.name,
@@ -52,7 +52,7 @@ function DestinationsJsonLd({ passport }: { passport: string }) {
     '@type': 'ItemList',
     name: `All Visa Requirements for ${passport} Passport Holders`,
     description: `Visa requirements for ${ALL_COUNTRIES.length} countries for ${passport} passport holders`,
-    numberOfItems: ALL_COUNTRIES.length,
+    numberOfItems: items.length,
     itemListElement: items,
   }
 

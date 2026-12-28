@@ -225,7 +225,9 @@ function flagForName(name: string): string {
 
 export function getDocRequirementsIndex(): DocRow[] {
   const rows: DocRow[] = Object.entries(OFFICIAL_REQUIREMENTS).map(([key, req]: [string, OfficialRequirements]) => {
-    const { passport, destination } = splitKey(key)
+    const parts = splitKey(key)
+    const passport = parts.passport
+    const destination = parts.destination === 'Uae' ? 'UAE' : parts.destination
     const count = (tier: 'mandatory' | 'conditional' | 'recommended') =>
       req.groups.filter((g) => g.tier === tier).reduce((sum, g) => sum + g.items.length, 0)
     const mandatory = count('mandatory')

@@ -338,7 +338,7 @@ export default function DestinationsClient() {
             >
               {filtered.map((country) => {
                 const badge = BADGE[country.visa]
-                const href = `/visa/${encodeURIComponent(passport)}/${encodeURIComponent(country.name)}`
+                const href = country.name === passport ? `/destinations/${encodeURIComponent(country.name)}` : `/visa/${encodeURIComponent(passport)}/${encodeURIComponent(country.name)}`
                 return (
                   <Link
                     key={country.name}
