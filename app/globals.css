@@ -146,6 +146,7 @@
 
 /* Links */
 .blog-prose a {
+  overflow-wrap: anywhere;
   color: var(--vp-green);
   font-weight: 600;
   text-decoration: none;
