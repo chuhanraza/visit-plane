@@ -71,7 +71,7 @@ There's no formal appeal for a 214(b) refusal; the remedy is a stronger fresh ap
 
 ## How Much a Refusal Costs You
 
-The **MRV application fee (now US$205) is non-refundable**, so each attempt is a real cost. That's the strongest argument for getting it right the first time: prepare your ties evidence, season your finances, and rehearse the interview before you book. Don't make non-refundable travel bookings until the visa is approved.
+The **MRV application fee (US$185) is non-refundable**, so each attempt is a real cost. That's the strongest argument for getting it right the first time: prepare your ties evidence, season your finances, and rehearse the interview before you book. Don't make non-refundable travel bookings until the visa is approved.
 
 ## Common Myths About US Refusals
 

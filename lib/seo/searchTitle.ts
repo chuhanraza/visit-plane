@@ -49,7 +49,16 @@ export function searchTitle(slug: string, title: string): string {
   return demonymStudents(rewordTitle(slug, title))
 }
 
+// Headlines for guides Google shows often but few open (Search Console, Dec 2026).
+// Fees checked on travel.state.gov and gov.uk, 28 Dec 2026.
+const TITLE_BY_SLUG: Record<string, string> = {
+  'how-much-us-visa-cost-from-pakistan-2026': 'US Visa Fee in Pakistan: $185, Not $435 (2026)',
+  'how-much-us-visa-cost-from-india-2026': 'US Visa Fee in India: $185, Not $435 (2026)',
+  'how-much-uk-visa-cost-from-pakistan-2026': 'UK Visa Fee in Pakistan: £135 Plus Extra Costs (2026)',
+}
+
 function rewordTitle(slug: string, title: string): string {
+  if (TITLE_BY_SLUG[slug]) return TITLE_BY_SLUG[slug]
   if (/^how-much-.*visa-cost-from-/.test(slug)) {
     const m = /^(?:How Much Does an? )?(.+?) Visa Cost from (.+?)(?:\?| \(|:)/.exec(title)
     if (m) {

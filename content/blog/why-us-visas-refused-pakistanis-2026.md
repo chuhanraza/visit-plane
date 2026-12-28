@@ -67,7 +67,7 @@ There's no formal appeal for 214(b); the remedy is a stronger fresh application.
 
 ## How Much a Refusal Costs You
 
-The **MRV fee (now US$205, about PKR 58,000) is non-refundable**, so each attempt is a real cost. Prepare your ties evidence, season your finances, and rehearse the interview before you book, and don't make non-refundable travel bookings until the visa is approved.
+The **MRV fee (US$185, about PKR 52,000) is non-refundable**, so each attempt is a real cost. Prepare your ties evidence, season your finances, and rehearse the interview before you book, and don't make non-refundable travel bookings until the visa is approved.
 
 ## Common Myths About US Refusals
 

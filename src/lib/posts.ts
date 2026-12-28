@@ -2337,7 +2337,7 @@ export const blogPosts: BlogPost[] = [
       { q: 'How much does a UK visit visa cost from India in 2026?', a: 'A 6-month Standard Visitor visa is £135 (about ₹16,500), up from £127 after the April 2026 increase. With VFS service charges, biometrics, and insurance, most applicants spend ₹18,000–₹22,000 all-in.' },
       { q: 'Is the UK visa fee refundable if I am refused?', a: 'No. The UK visa fee and VFS service charges are non-refundable once the application is submitted, whether you are approved or refused. Prepare your documents carefully before paying.' },
       { q: 'What is the UK priority visa service?', a: 'Priority (around £500) aims for a decision in about 5 working days, and Super Priority (around £1,000) targets the next working day. Both are optional add-ons on top of the standard fee.' },
-      { q: 'Are long-term UK visit visas worth it?', a: 'For frequent visitors with family in Britain, 2-, 5-, or 10-year visit visas (roughly £512–£1,165) can be cost-effective, spreading the cost across many trips versus paying for each 6-month visa.' },
+      { q: 'Are long-term UK visit visas worth it?', a: 'For frequent visitors with family in Britain, 2-, 5-, or 10-year visit visas (£506–£1,128) can be cost-effective, spreading the cost across many trips versus paying for each 6-month visa.' },
     ],
   },
   {
@@ -2345,7 +2345,7 @@ export const blogPosts: BlogPost[] = [
     title: 'How Much Does a US Visa Cost from India? 2026 Fees Breakdown',
     date: '2026-06-15',
     excerpt:
-      'A US B1/B2 visitor visa costs about $205 in application fees for Indians in 2026, plus a new $250 Visa Integrity Fee on issuance. This guide breaks down every charge so there are no surprises.',
+      'A US B1/B2 visitor visa fee is $185 for Indians. A $250 Visa Integrity Fee is in US law but was not being collected when we checked in December 2026.',
     category: 'Visa Guides',
     readTime: '10 min read',
     coverEmoji: '🇺🇸',
@@ -2354,8 +2354,8 @@ export const blogPosts: BlogPost[] = [
     visaLink: '/visa/India/United States',
     ctaTitle: 'Check US Visa Requirements from India',
     faqs: [
-      { q: 'How much does a US B1/B2 visa cost from India in 2026?', a: 'The MRV application fee rose to US$205 (about ₹17,500) on 30 May 2026. A new Visa Integrity Fee of US$250 applies to most visitor visas on issuance, pushing the realistic total to around US$455 (~₹39,000).' },
-      { q: 'What is the US Visa Integrity Fee?', a: 'It is a newly introduced 2026 charge of US$250 collected when most non-immigrant visas, including B1/B2, are issued. Check the latest official guidance for exactly how and when it applies to your case.' },
+      { q: 'How much does a US B1/B2 visa cost from India in 2026?', a: 'The MRV application fee is US$185 (about ₹17,000). A US$250 Visa Integrity Fee is in US law but was not being collected when we checked in December 2026. Confirm on travel.state.gov before you pay.' },
+      { q: 'What is the US Visa Integrity Fee?', a: 'A charge of at least US$250 created by a US law in 2025, to be collected when a visa is issued. It was not being collected when we checked in December 2026.' },
       { q: 'Is the US visa application fee refundable?', a: 'No. The MRV (DS-160) application fee is non-refundable whether you are approved, refused, or do not attend the interview. Only book non-refundable travel after the visa is in your passport.' },
       { q: 'How long is a US visitor visa valid?', a: 'US B1/B2 visas for Indians are commonly issued for 10 years, multiple entry, which spreads the one-time fees across many trips and lowers the effective per-visit cost for frequent travellers.' },
     ],
@@ -2618,7 +2618,7 @@ export const blogPosts: BlogPost[] = [
       { q: 'How much does a UK visit visa cost from Pakistan in 2026?', a: 'A 6-month Standard Visitor visa is £135 (around PKR 50,000). With VFS service charges, the mandatory TB test, biometrics, and insurance, most applicants spend PKR 60,000–75,000 all-in.' },
       { q: 'Is the TB test mandatory for a UK visa from Pakistan?', a: 'Yes. Pakistani applicants must complete a TB test at an approved IOM clinic, with its own fee and appointment. A missing certificate delays the application, so do it early.' },
       { q: 'Is the UK visa fee refundable if I am refused?', a: 'No. The UK visa fee, VFS service charges, and TB test cost are non-refundable once you apply, whether approved or refused. Prepare your documents carefully before paying.' },
-      { q: 'Are long-term UK visit visas worth it for Pakistanis?', a: 'For frequent visitors with family in Britain, 2-, 5-, or 10-year visas (roughly £512–£1,165) can be cost-effective, spreading the cost across many trips versus paying for each 6-month visa.' },
+      { q: 'Are long-term UK visit visas worth it for Pakistanis?', a: 'For frequent visitors with family in Britain, 2-, 5-, or 10-year visas (£506–£1,128) can be cost-effective, spreading the cost across many trips versus paying for each 6-month visa.' },
     ],
   },
   {
@@ -2626,7 +2626,7 @@ export const blogPosts: BlogPost[] = [
     title: 'How Much Does a US Visa Cost from Pakistan? 2026 Fees Breakdown',
     date: '2026-06-15',
     excerpt:
-      'A US B1/B2 visitor visa costs about $205 in application fees for Pakistanis in 2026, plus a new $250 Visa Integrity Fee on issuance. This guide breaks down every charge so there are no surprises.',
+      'A US B1/B2 visitor visa fee is $185 for Pakistanis. A $250 Visa Integrity Fee is in US law but was not being collected when we checked in December 2026.',
     category: 'Visa Guides',
     readTime: '10 min read',
     coverEmoji: '🇺🇸',
@@ -2635,8 +2635,8 @@ export const blogPosts: BlogPost[] = [
     visaLink: '/visa/Pakistan/United States',
     ctaTitle: 'Check US Visa Requirements from Pakistan',
     faqs: [
-      { q: 'How much does a US B1/B2 visa cost from Pakistan in 2026?', a: 'The MRV application fee rose to US$205 (about PKR 58,000) on 30 May 2026. A new Visa Integrity Fee of US$250 applies to most visitor visas on issuance, pushing the realistic total to around US$455 (~PKR 128,000).' },
-      { q: 'What is the US Visa Integrity Fee?', a: 'A newly introduced 2026 charge of US$250 collected when most non-immigrant visas, including B1/B2, are issued. Check the latest official guidance for exactly how and when it applies to your case.' },
+      { q: 'How much does a US B1/B2 visa cost from Pakistan in 2026?', a: 'The MRV application fee is US$185 (about PKR 52,000). A US$250 Visa Integrity Fee is in US law but was not being collected when we checked in December 2026. Confirm on travel.state.gov before you pay.' },
+      { q: 'What is the US Visa Integrity Fee?', a: 'A charge of at least US$250 created by a US law in 2025, to be collected when a visa is issued. It was not being collected when we checked in December 2026.' },
       { q: 'Is the US visa application fee refundable?', a: 'No. The MRV (DS-160) application fee is non-refundable whether you are approved, refused, or do not attend the interview. Only book non-refundable travel after the visa is in your passport.' },
       { q: 'How long is a US visitor visa valid for Pakistanis?', a: 'US B1/B2 visas are often issued for multiple years, multiple entry, which spreads the one-time fees across many trips and lowers the effective per-visit cost for frequent travellers.' },
     ],
