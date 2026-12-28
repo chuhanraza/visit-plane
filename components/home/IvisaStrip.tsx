@@ -81,13 +81,14 @@ export default function IvisaStrip({ defaultPassport }: { defaultPassport?: stri
 
   return (
     <section className="bg-white py-8 sm:py-10" aria-labelledby="apply-now">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-[1410px] px-4 sm:px-6 lg:px-8">
         <h2 id="apply-now" className="sr-only">Apply for your visa online</h2>
 
-        <ul className="grid grid-cols-2 gap-x-3 gap-y-6 sm:grid-cols-3 sm:gap-x-5 lg:grid-cols-5 lg:gap-x-7 lg:gap-y-10">
+        <ul className="grid grid-cols-2 gap-x-3.5 gap-y-6 sm:grid-cols-3 sm:gap-x-6 sm:gap-y-10 lg:grid-cols-[repeat(auto-fill,250px)] lg:justify-center">
           {shown.map(d => {
             const photo = applyPhoto(d.iso3)
             const cols = columns(facts.iso === iso ? facts.rows[d.iso3] : undefined)
+            const fee = cols.find(([label]) => label === 'Govt fee')?.[1]
             return (
               <li key={d.iso3}>
                 <a
@@ -114,25 +115,33 @@ export default function IvisaStrip({ defaultPassport }: { defaultPassport?: stri
                     <span className={`absolute inset-x-0 bottom-0 h-[50%] backdrop-blur-[10px] backdrop-brightness-[60%] [mask-image:linear-gradient(to_bottom,transparent,black_30%)] [.group:hover_&]:h-[78%] group-focus-visible:h-[78%] ${RISE} transition-[height]`} />
                     <span className="absolute inset-x-0 bottom-0 h-3/5 bg-gradient-to-t from-black/85 via-black/40 to-transparent" />
                     <span className="absolute inset-x-0 bottom-0 flex flex-col items-center px-3 pb-4 text-center text-white sm:px-5 sm:pb-6">
-                      <img src={flagUrl(d.flag)} alt="" loading="lazy" width={28} height={28} className="h-6 w-6 rounded-full object-cover sm:h-7 sm:w-7" />
-                      <span className={`${cardSerif.className} mt-3 text-base uppercase leading-tight tracking-wide sm:text-xl`}>{d.name}</span>
+                      <img src={flagUrl(d.flag)} alt="" loading="lazy" width={28} height={28} className="h-5 w-5 rounded-full object-cover sm:h-6 sm:w-6" />
+                      <span className={`${cardSerif.className} mt-3 text-sm uppercase leading-tight tracking-wide sm:text-lg`}>{d.name}</span>
                       {cols.length > 0 && (
                         <span className="mt-3 flex w-full justify-between gap-x-1 border-t border-white/15 pt-3">
                           {cols.map(([label, value]) => (
-                            <span key={label} className="block text-left first:text-left last:text-right only:mx-auto only:text-center">
+                            <span
+                              key={label}
+                              // On a phone the fee sits under the card, so "Stay" takes the right side.
+                              className={`block text-left last:text-right only:mx-auto only:text-center ${label === 'Govt fee' ? 'max-sm:hidden' : ''} ${label === 'Stay' && fee ? 'max-sm:text-right' : ''}`}
+                            >
                               <span className="block text-[9px] font-bold uppercase tracking-widest text-white/50 sm:text-[10px]">{label}</span>
-                              <span className="mt-0.5 block whitespace-nowrap text-[10px] font-bold uppercase tracking-wide sm:text-xs">{value}</span>
+                              <span className="mt-0.5 block whitespace-nowrap text-[9px] font-bold uppercase tracking-wide sm:text-xs">{value}</span>
                             </span>
                           ))}
                         </span>
                       )}
-                      {/* Always shown on phones; slides open on hover where there is a mouse. */}
-                      <span className={`grid w-full grid-rows-[1fr] [@media(hover:hover)]:grid-rows-[0fr] [.group:hover_&]:!grid-rows-[1fr] group-focus-visible:!grid-rows-[1fr] ${RISE} transition-[grid-template-rows]`}>
+                      {/* Slides open on hover where there is a mouse; phones tap the card itself. */}
+                      <span className={`grid w-full grid-rows-[1fr] max-sm:hidden [@media(hover:hover)]:grid-rows-[0fr] [.group:hover_&]:!grid-rows-[1fr] group-focus-visible:!grid-rows-[1fr] ${RISE} transition-[grid-template-rows]`}>
                         <span className="block overflow-hidden">
                           <span className="mt-3 block rounded-full bg-white py-2 text-xs font-bold text-gray-900 sm:mt-4 sm:py-3 sm:text-sm">Apply now</span>
                         </span>
                       </span>
                     </span>
+                  </span>
+                  <span className="mt-3 block px-1 sm:hidden">
+                    {fee && <span className="block text-xs font-semibold text-gray-900">Govt fee: {fee}</span>}
+                    <span className="mt-1 block text-xs font-bold text-emerald-700">Apply now</span>
                   </span>
                 </a>
               </li>
@@ -147,10 +156,6 @@ export default function IvisaStrip({ defaultPassport }: { defaultPassport?: stri
             </button>
           </div>
         )}
-
-        <p className="mt-6 text-xs text-gray-600">
-          Applications open on iVisa, a private company (not the government) that charges a service fee on top of any government fee. VisitPlane may earn a commission.
-        </p>
       </div>
     </section>
   )
