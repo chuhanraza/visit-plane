@@ -108,7 +108,6 @@ export default function TripEssentials({
         )}
         <p className="mt-4 text-[11px] text-gray-400 text-center leading-relaxed">
           Affiliate links — VisitPlane may earn a small commission at no extra cost to you.
-          We only feature partners with ≥4★ Trustpilot ratings.
         </p>
       </div>
     </section>
