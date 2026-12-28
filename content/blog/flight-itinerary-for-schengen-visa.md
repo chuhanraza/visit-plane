@@ -37,7 +37,7 @@ The one thing that *won't* help: a **fabricated** reservation. Schengen missions
 
 ## The Safest Legitimate Method for Schengen
 
-1. **Plan real dates first.** A coherent entry/exit that matches your hotel and funds. Our [itinerary generator](/itinerary-generator) keeps dates consistent.
+1. **Plan real dates first.** A coherent entry/exit that matches your hotel and funds.
 2. **Create a genuine reservation.** Use an airline 24-hour free hold (if applying immediately), a fully **refundable fare** you cancel after the decision, or a legitimate reservation service with a verifiable PNR.
 3. **Verify your own PNR.** Confirm it appears on the airline's "Manage Booking" page — if you can see it, so can the consulate.
 4. **Align accommodation.** Your [hotel booking](/blog/hotel-booking-for-visa-application-guide) dates must match your flights.

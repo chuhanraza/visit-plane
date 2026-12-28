@@ -162,7 +162,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${base}/visa-tracker`,            lastModified: LASTMOD },
     { url: `${base}/visa-checker`,            lastModified: LASTMOD },
     { url: `${base}/destinations`,            lastModified: LASTMOD },
-    { url: `${base}/itinerary-generator`,     lastModified: LASTMOD },
     { url: `${base}/support-letter`, lastModified: new Date(CONTENT_REVIEWED) },
     ...allLetterPaths().map((path) => ({ url: `${base}${path}`, lastModified: new Date(CONTENT_REVIEWED) })),
     { url: `${base}/currency-converter`,      lastModified: LASTMOD },
