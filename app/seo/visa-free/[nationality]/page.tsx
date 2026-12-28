@@ -540,7 +540,7 @@ export default async function VisaFreeCountriesPage({
               { href: '/compare', label: '⚖️ Compare Passports' },
               { href: '/visa-free-map', label: '🗺️ Interactive Map' },
               { href: '/checklist', label: '✅ Document Checklist' },
-            ].map(({ href, label }) => (
+            ].filter(({ href }) => href !== visaHref(country.name, country.name)).map(({ href, label }) => (
               <Link key={href} href={href} className="rounded-full border border-gray-200 bg-gray-50 hover:bg-teal-50 hover:border-teal-200 hover:text-teal-700 px-4 py-2 text-xs font-medium text-gray-600 transition-colors">
                 {label}
               </Link>
