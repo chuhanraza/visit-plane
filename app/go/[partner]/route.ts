@@ -6,9 +6,9 @@
  * 1. Validates partner
  * 2. Logs click to affiliate_clicks (Supabase)
  * 3. Builds final affiliate URL with subID
- * 4. Redirects to the partner only after a person interacted with a page (see
- *    lib/affiliate/humanSignal.ts). Everything else gets a one-button page whose
- *    button POSTs here, so link-following bots never reach partners.
+ * 4. iVisa: redirects once a person has interacted with a page (see
+ *    lib/affiliate/humanSignal.ts). Every other partner, and every doubtful hit,
+ *    gets a one-button page whose button POSTs here.
  *
  * SubID format: {partner}_{placement}_{timestamp} (URL-safe)
  * This lets Travelpayouts / partners pass back the subID on conversion.
@@ -231,6 +231,10 @@ async function handle(req: NextRequest, { params }: Ctx, confirmed: boolean) {
   //      - unverified_no_referer: no Referer at all
   //      - rate_limit_exceeded:   >5 clicks from this IP hash in 60s
   //      - no_interaction:        link opened without anyone touching a page
+  // Bot networks now fake a tap too, so the person cookie is not enough for the
+  // partners they target (31 such hits in 5 hours, 28 Dec 2026). Those always
+  // need the Continue button. iVisa stays one tap from our own page.
+  const needsTap = !confirmed && partner !== 'ivisa'
   const crowd = !confirmed && !isBot && isCrowd()
   let burst = false
   if (!dntRequested && !isBot) {
@@ -248,6 +252,7 @@ async function handle(req: NextRequest, { params }: Ctx, confirmed: boolean) {
         if (rateLimited) fraudReason = 'rate_limit_exceeded'
         else if (burst || crowd) fraudReason = 'burst_clicks'
         else if (!isHuman) fraudReason = 'no_interaction'
+        else if (needsTap) fraudReason = 'awaiting_continue'
         else if (refererStatus === 'foreign') fraudReason = 'referer_mismatch'
         else if (refererStatus === 'missing') fraudReason = 'unverified_no_referer'
 
@@ -275,11 +280,14 @@ async function handle(req: NextRequest, { params }: Ctx, confirmed: boolean) {
     }
   }
 
-  // ── Nobody touched a page: ask for one tap. No partner URL in this HTML. ───
-  if (!isHuman || burst || crowd) {
+  // ── Ask for one tap. No partner URL in this HTML. ───
+  if (!isHuman || needsTap || burst || crowd) {
+    // Carry the page the visitor came from into the button's POST.
+    const next = new URLSearchParams(searchParams)
+    if (sourcePage) next.set('source', sourcePage)
     return htmlPage(
       `<p>Continue to ${AFFILIATE_PARTNERS[partner].name}, our partner. It is a private company.</p>` +
-      `<form method="post"><button type="submit" style="font:inherit;font-weight:700;color:#fff;background:#047857;border:0;border-radius:999px;padding:.75rem 2rem">Continue</button></form>`
+      `<form method="post" action="?${next.toString().replace(/&/g, '&amp;')}"><button type="submit" style="font:inherit;font-weight:700;color:#fff;background:#047857;border:0;border-radius:999px;padding:.75rem 2rem">Continue</button></form>`
     )
   }
 
