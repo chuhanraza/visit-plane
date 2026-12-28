@@ -235,7 +235,9 @@ async function handle(req: NextRequest, { params }: Ctx, confirmed: boolean) {
   // partners they target (31 such hits in 5 hours, 28 Dec 2026). Those always
   // need the Continue button. iVisa stays one tap from our own page.
   const needsTap = !confirmed && partner !== 'ivisa'
-  const crowd = !confirmed && !isBot && isCrowd()
+  // Count only iVisa hits: the others are gated anyway, and bots on them were
+  // making real iVisa visitors tap twice.
+  const crowd = partner === 'ivisa' && !confirmed && !isBot && isCrowd()
   let burst = false
   if (!dntRequested && !isBot) {
     try {
