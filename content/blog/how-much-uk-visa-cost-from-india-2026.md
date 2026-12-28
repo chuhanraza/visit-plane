@@ -20,9 +20,9 @@ This guide breaks down exactly what an Indian applicant pays for a **UK Standard
 UK visit visa fees rose across all categories in April 2026. For the **Standard Visitor visa**, the most common type for tourism and family visits:
 
 - **6-month visit visa:** **£135** (~₹16,500)
-- **2-year long-term visit visa:** around **£512**
-- **5-year long-term visit visa:** around **£931**
-- **10-year long-term visit visa:** around **£1,165**
+- **2-year long-term visit visa:** **£506**
+- **5-year long-term visit visa:** **£903**
+- **10-year long-term visit visa:** around **£1,128**
 
 Fees are paid in **Indian Rupees** through VFS Global at the Home Office exchange rate (about ₹122 per £1 in mid-2026), so the rupee figure shifts slightly with the rate.
 

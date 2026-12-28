@@ -1,7 +1,7 @@
 ---
 title: "How Much Does a US Visa Cost from India? 2026 Fees Breakdown"
 date: "2026-06-15"
-excerpt: "A US B1/B2 visitor visa costs about $205 in application fees for Indians in 2026, plus a new $250 Visa Integrity Fee on issuance. This guide breaks down every charge so there are no surprises."
+excerpt: "A US B1/B2 visitor visa fee is $185 for Indians. A $250 Visa Integrity Fee is in US law but was not being collected when we checked in December 2026."
 category: "Visa Guides"
 readTime: "10 min read"
 coverEmoji: "🇺🇸"
@@ -13,31 +13,31 @@ The United States is a top destination for Indian travellers — tourism, family
 
 This guide breaks down exactly what an Indian applicant pays for a US B1/B2 visa in 2026 so you can budget accurately. Visa rules change often, so always confirm the current requirement on the official government portal.
 
-> **Key takeaway:** The **US B1/B2 visa application (MRV) fee** rose to **US$205** (about ₹17,500) on 30 May 2026. A new **Visa Integrity Fee of US$250** now applies to most visitor visas on issuance, pushing the realistic total to roughly **US$455** (around ₹39,000) before travel costs.
+> **Key takeaway:** The **US B1/B2 visa application (MRV) fee is US$185** (about ₹17,000, depending on the exchange rate). A **US$250 Visa Integrity Fee** is written into US law but was **not being collected** when we checked in December 2026. Confirm on travel.state.gov before you pay.
 
 ## The Headline Visa Fee (2026)
 
-The **MRV (Machine Readable Visa) application fee** for a B1/B2 visitor visa is **US$205** as of 30 May 2026 (up from $185). This is paid upfront before your interview and is **non-refundable** whether or not the visa is approved.
+The **MRV (Machine Readable Visa) application fee** for a B1/B2 visitor visa is **US$185**. This is paid upfront before your interview and is **non-refundable** whether or not the visa is approved.
 
-In rupees, $205 is roughly **₹17,500**, though the exact amount depends on the exchange rate at the time you pay.
+In rupees, $185 is about ₹17,000, though the exact amount depends on the exchange rate when you pay.
 
 ## The New Visa Integrity Fee
 
-A significant 2026 change: most non-immigrant visa applicants, including B1/B2 visitors, are now subject to a **Visa Integrity Fee of US$250**, charged when the visa is issued. This is a newly introduced charge, so check the latest official guidance for how and when it applies to your case.
+A US law passed in July 2025 created a **Visa Integrity Fee of at least US$250**, to be charged when a visa is issued. It is **not yet being collected** (checked December 2026) and it is not on the State Department fee list. It could start later, so check before your interview.
 
-Combined with the $205 application fee, the **government cost can reach about US$455** (around ₹39,000) for a successful applicant.
+If collection starts, the government cost for a successful applicant would be about **US$435** (about ₹40,000) instead of US$185.
 
 ## The Full Cost Breakdown
 
 A realistic Indian applicant's budget includes:
 
-- **MRV application fee:** US$205 (~₹17,500).
-- **Visa Integrity Fee:** US$250 on issuance (~₹21,500), where applicable.
+- **MRV application fee:** US$185 (about ₹17,000).
+- **Visa Integrity Fee:** not charged today. US$250 (about ₹23,000) if collection starts.
 - **Photographs and document prep:** a few hundred rupees.
 - **Travel to the consulate/VAC:** travel and time for biometrics and the interview.
 - **Travel insurance:** ₹2,000–₹5,000 (recommended, not mandatory).
 
-The all-in government cost is therefore roughly **₹39,000+** for most successful B1/B2 applicants in 2026.
+The government fee you pay today is therefore **US$185** (about ₹17,000) per applicant.
 
 ## Optional Extras and Faster Interviews
 
@@ -50,7 +50,7 @@ For most travellers, applying early and booking the standard interview slot avoi
 
 ## How to Pay
 
-You pay the MRV fee online through the official US visa appointment system before scheduling your interview. The Visa Integrity Fee, where it applies, is collected at issuance. Pay only through official channels — never third-party "agents" promising guaranteed visas.
+You pay the MRV fee online through the official US visa appointment system before scheduling your interview. The Visa Integrity Fee is not being collected yet. Pay only through official channels — never third-party "agents" promising guaranteed visas.
 
 ## What the Whole Trip Costs
 
@@ -72,7 +72,7 @@ A typical 2-week US trip can land around **₹3–6 lakh per person**, with long
 
 ## How the US Compares
 
-The US is now among the more expensive visitor visas for Indians once the Integrity Fee is included — well above the Schengen €90 (~₹8,500) and the UK's £135 (~₹16,500). However, US visitor visas are often issued for **10 years, multiple entry**, which spreads the cost across many trips and makes the per-visit cost reasonable for frequent travellers.
+The US is among the more expensive visitor visas for Indians — well above the Schengen €90 (~₹8,500) and the UK's £135 (~₹16,500). However, US visitor visas are often issued for **10 years, multiple entry**, which spreads the cost across many trips and makes the per-visit cost reasonable for frequent travellers.
 
 ## Documents That Justify the Spend
 
@@ -80,7 +80,7 @@ Because the fee is non-refundable, prepare a strong case: a valid passport, proo
 
 ## What's Refundable — and What Isn't
 
-A hard truth of the US visa: the **MRV application fee is non-refundable**, whether you're approved, refused, or simply don't attend the interview. The **Visa Integrity Fee**, where it applies, is charged at issuance — check the latest official guidance on whether any portion can be reimbursed under specific conditions, as the rules around this 2026 fee are still settling. Either way, plan as though the government fees are sunk costs once paid.
+A hard truth of the US visa: the **MRV application fee is non-refundable**, whether you're approved, refused, or simply don't attend the interview. The **Visa Integrity Fee** is not being collected yet; if it starts, it would be charged at issuance. Plan as though government fees are sunk costs once paid.
 
 Because so much rides on the interview, the smart sequence is: pay the fees, prepare thoroughly, attend the interview, and only book **non-refundable flights and hotels after the visa is in your passport**. Until then, keep any bookings refundable. This protects the much larger trip budget from a refusal you can't get the visa fee back on.
 
@@ -100,7 +100,7 @@ A practical way to prepare is the [VisitPlane Visa Wizard](/wizard), the [VisitP
 
 ## Common Mistakes to Avoid
 
-- **Budgeting only for the $205 fee** and missing the Visa Integrity Fee.
+- **Trusting a price without checking the date** — confirm the fee on travel.state.gov before you pay.
 - **Paying third-party agents** for "guaranteed" visas.
 - **Booking non-refundable flights** before approval.
 - **Applying late** and being forced into costly expedited slots.
@@ -110,8 +110,8 @@ A practical way to prepare is the [VisitPlane Visa Wizard](/wizard), the [VisitP
 
 To put the fees in context, here are realistic all-in budgets for an Indian traveller:
 
-- **First US visit (2 weeks, one region):** government fees ~₹39,000 + flights ~₹90,000 + hotels ~₹1.6 lakh + daily spend ~₹80,000 = roughly **₹3.7–4.5 lakh per person**.
-- **Coast-to-coast trip (3 weeks):** government fees ~₹39,000 + flights ~₹1.1 lakh + internal flights + hotels and spend ~₹3 lakh = **₹5–6.5 lakh per person**.
+- **First US visit (2 weeks, one region):** government fee ~₹17,000 + flights ~₹90,000 + hotels ~₹1.6 lakh + daily spend ~₹80,000 = roughly **₹3.5–4.2 lakh per person**.
+- **Coast-to-coast trip (3 weeks):** government fee ~₹17,000 + flights ~₹1.1 lakh + internal flights + hotels and spend ~₹3 lakh = **₹4.8–6.3 lakh per person**.
 
 Because the B1/B2 visa is usually valid **10 years, multiple entry**, the one-time fees spread across many future trips — so the per-visit cost falls sharply if you travel again.
 
