@@ -102,7 +102,7 @@ export default function BlogTripBox({
     {
       icon: '✈️',
       label: `Flights: ${passportCountry} → ${destinationName}`,
-      description: `Compare 700+ airlines and find cashback-eligible fares with WayAway.`,
+      description: `Compare flight prices from many airlines and travel agencies with WayAway.`,
       cta: 'Search Flights →',
       href: flightsUrl,
     },

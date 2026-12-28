@@ -32,7 +32,7 @@ const CARDS: Record<Essential, { partner: AffiliatePartner; icon: string; label:
   insurance: {
     partner: 'safetywing', icon: '🛡️', label: 'Travel insurance',
     desc: 'Required for Schengen and recommended everywhere — a medical bill abroad can run into the thousands.',
-    price: 'From $1.50/day', cta: 'Get a quote →',
+    price: 'About $2/day and up', cta: 'Get a quote →',
   },
   esim: {
     partner: 'airalo', icon: '📶', label: 'eSIM data',
@@ -41,7 +41,7 @@ const CARDS: Record<Essential, { partner: AffiliatePartner; icon: string; label:
   },
   flights: {
     partner: 'wayaway', icon: '✈️', label: 'Flights',
-    desc: 'Compare 700+ airlines and see cashback-eligible fares before you book.',
+    desc: 'Compare flight prices from many airlines and travel agencies before you book.',
     price: 'Compare fares', cta: 'Search flights →',
   },
   // Not shown anywhere yet — iVisa affiliate application is still in review.

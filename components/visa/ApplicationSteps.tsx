@@ -101,7 +101,7 @@ function resolveSteps(record: VisaRecord, passportName: string, destinationName:
 
   if (isFree) {
     return [
-      { num: '✅', emoji: '✅', title: `Check eligibility`, summary: `${passportName} passport holders can enter ${destinationName} visa-free`, status: 'done' },
+      { num: 1, emoji: '🔎', title: 'Check the rule', summary: `${destinationName} is listed as visa-free for ${passportName} passport holders` },
       { num: 2, emoji: '🛂', title: 'Pack travel documents', summary: 'Bring your valid passport (6+ months), return ticket, and proof of accommodation', detail: 'No visa required — just ensure your passport has sufficient validity and you have your travel documents.' },
       { num: 3, emoji: '✈️', title: 'Board your flight', summary: 'Check in and fly directly — no pre-approval needed', detail: 'Your entry is automatic upon arrival. Immigration will stamp your passport.' },
       { num: 4, emoji: '🛂', title: 'Clear immigration on arrival', summary: 'Present your passport at the border, get your entry stamp', detail: 'You may be asked about your stay duration, accommodation, and return plans. Keep your documents accessible.' },
@@ -110,7 +110,7 @@ function resolveSteps(record: VisaRecord, passportName: string, destinationName:
 
   if (isArrival) {
     return [
-      { num: '✅', emoji: '✅', title: 'Check eligibility', summary: `${passportName} passport holders qualify for visa on arrival`, status: 'done' },
+      { num: 1, emoji: '🔎', title: 'Check the rule', summary: `Visa on arrival is listed for ${passportName} passport holders` },
       { num: 2, emoji: '📋', title: 'Prepare documents', summary: 'Gather passport, photo, return ticket, proof of funds', detail: 'Pack a small envelope with your airport documents for easy access at immigration.' },
       { num: 3, emoji: '✈️', title: 'Fly to your destination', summary: 'Book and board your flight — no pre-approval required' },
       { num: 4, emoji: '🏦', title: 'Pay visa fee on arrival', summary: feeResolved ? `Pay ${feeDisplay} in cash at the airport counter` : 'Pay the visa fee in cash at the airport counter (check official source for current amount)', detail: 'Most airports only accept USD or local currency. Bring exact change if possible.' },
@@ -125,12 +125,11 @@ function resolveSteps(record: VisaRecord, passportName: string, destinationName:
 
   return [
     {
-      num: '✅',
-      emoji: '✅',
-      title: 'Check eligibility — you qualify',
-      summary: `${passportName} passport holders can apply for this visa`,
-      detail: `You are eligible to apply for a ${destinationName} visa. Proceed to gather your documents.`,
-      status: 'done',
+      num: 1,
+      emoji: '🔎',
+      title: 'Check the visa type',
+      summary: `This is the visa listed for ${passportName} passport holders`,
+      detail: `Make sure it matches the purpose of your trip to ${destinationName}. Only the government decides approval.`,
     },
     {
       num: 2,
