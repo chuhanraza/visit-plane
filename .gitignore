@@ -54,3 +54,6 @@ next-env.d.ts
 
 # folder moved aside during build (next.config.mjs)
 .next-old-*/
+
+# old build files kept for cached pages
+.static-archive/

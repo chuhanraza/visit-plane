@@ -5,6 +5,7 @@
 // errors on a route and offers a graceful recovery instead of a raw 500.
 import Link from 'next/link'
 import { useEffect } from 'react'
+import { reloadIfNewBuild } from '@/lib/reloadIfNewBuild'
 
 export default function Error({
   error,
@@ -16,6 +17,7 @@ export default function Error({
   useEffect(() => {
     // Surface the error for diagnostics; no PII is logged.
     console.error(error)
+    if (reloadIfNewBuild(error)) return
     // Fire-and-forget server-side capture so we have a stack trace to query
     // later, without needing wrangler tail running at the exact moment this
     // fires. Never awaited, never allowed to affect the UI.

@@ -4,6 +4,7 @@
 // when an error is thrown in the root layout itself. Must therefore render its
 // own <html>/<body> and cannot rely on SiteHeader/SiteFooter.
 import { useEffect } from 'react'
+import { reloadIfNewBuild } from '@/lib/reloadIfNewBuild'
 
 export default function GlobalError({
   error,
@@ -14,6 +15,7 @@ export default function GlobalError({
 }) {
   useEffect(() => {
     console.error(error)
+    if (reloadIfNewBuild(error)) return
     // Fire-and-forget server-side capture — same sink as app/error.tsx.
     // Never awaited, never allowed to affect the UI.
     try {
