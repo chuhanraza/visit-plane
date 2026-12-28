@@ -74,7 +74,7 @@ export default function CurrencyConverterPage() {
             <span className="text-[#0f0c29]">Know Your Money</span><br />
             <span className="bg-gradient-to-r from-indigo-400 via-purple-300 to-cyan-400 bg-clip-text text-transparent">Before You Go</span>
           </h1>
-          <p className="mx-auto mt-5 max-w-md text-base text-gray-500 sm:text-lg">Real-time exchange rates for 200+ currencies. Always free, always accurate.</p>
+          <p className="mx-auto mt-5 max-w-md text-base text-gray-500 sm:text-lg">Daily exchange rates for 200+ currencies. Free to use. Your bank’s rate may differ.</p>
         </div>
       </section>
 
@@ -113,7 +113,7 @@ export default function CurrencyConverterPage() {
                 className="w-full rounded-xl bg-gradient-to-r from-teal-500 to-cyan-500 py-3.5 text-sm font-bold text-white shadow-lg shadow-teal-500/30 hover:from-teal-600 hover:to-cyan-600 transition-all disabled:opacity-60 disabled:cursor-not-allowed">
                 {loading ? 'Converting…' : 'Convert'}
               </button>
-              <p className="text-center text-[10px] text-white/25">Rates updated daily via European Central Bank</p>
+              <p className="text-center text-[10px] text-white/25">Rates updated daily. For guidance only.</p>
               {error && <p className="text-center text-xs text-red-400">{error}</p>}
               {result !== null && rate !== null && (
                 <div className="rounded-xl border border-teal-500/20 bg-teal-500/5 p-4 text-center">

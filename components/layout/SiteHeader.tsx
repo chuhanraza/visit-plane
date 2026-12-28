@@ -39,7 +39,7 @@ const TOOLS = [
   // Column right — More Tools
   { href: '/cost-calculator',     emoji: '💰', name: 'Cost Calculator',      desc: 'Total visa cost estimate',      col: 'right' },
   { href: '/embassy-finder',      emoji: '🏛️', name: 'Embassy Finder',       desc: 'Addresses & contact info',      col: 'right' },
-  { href: '/currency-converter',  emoji: '💱', name: 'Currency Converter',   desc: 'Real-time exchange rates',      col: 'right' },
+  { href: '/currency-converter',  emoji: '💱', name: 'Currency Converter',   desc: 'Daily exchange rates',      col: 'right' },
   { href: '/travel-insurance',    emoji: '🛡️', name: 'Travel Insurance',     desc: 'Compare plans instantly',       col: 'right' },
   { href: '/visa-tracker',        emoji: '📊', name: 'Visa Tracker',         desc: 'Track your applications',       col: 'right' },
   { href: '/interview-prep',      emoji: '🎤', name: 'Interview Prep',       desc: 'Practice your answers',         col: 'right' },
