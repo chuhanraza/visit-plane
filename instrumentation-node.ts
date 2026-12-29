@@ -82,3 +82,13 @@ try {
 } catch (e) {
   console.error('[dns-cache] not installed:', e)
 }
+
+/**
+ * Fast restarts (29 Dec 2026). When the internet dropped, requests stuck waiting on
+ * Supabase kept the old server from closing, so systemd waited 15s and killed it.
+ * Nothing listened on the port in that time and visitors and Google got 502.
+ * Next still closes cleanly when it can; after 3s we stop waiting.
+ */
+process.once('SIGTERM', () => {
+  setTimeout(() => process.exit(143), 3000).unref()
+})
