@@ -434,10 +434,10 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: '15-cheapest-countries-to-visit-from-kenya-in-2026',
-    title: '15 Cheapest Countries to Visit from Kenya in 2026',
-    date: '2026-06-27',
+    title: '15 Cheapest Countries to Visit from Kenya in 2027',
+    date: '2027-01-02',
     excerpt:
-      'From overland East African neighbours to Indian Ocean islands and Gulf stopovers, here are 15 genuinely affordable destinations for Kenyan travellers leaving Nairobi in 2026.',
+      'Fifteen budget trips for Kenyan passport holders in 2027, with the entry rule for each one, checked January 2027.',
     category: 'Travel Tips',
     readTime: '11 min read',
     coverEmoji: '💸',
@@ -450,7 +450,7 @@ export const blogPosts: BlogPost[] = [
       { q: 'Is overland travel within the East African Community easier for Kenyans?', a: 'Generally it is more straightforward to move between East African Community member states, and through-buses run from Nairobi to cities like Kampala, Kigali and Arusha. However, free movement is not the same as a guaranteed entry, and requirements can change. Always confirm the current rules for your specific passport with the Visa Wizard before you travel or book.' },
       { q: 'When is the cheapest time to travel from Nairobi?', a: 'Shoulder season — the quieter weeks just before or after peak periods — typically offers the lowest flights and lodging across this list. Travelling mid-week and avoiding major holidays helps too. For regional trips, prices are fairly steady year-round, but for long-haul and island destinations, timing your dates flexibly can make a real difference to the total cost.' },
       { q: 'Can I do a safari on a tight budget?', a: 'Yes. Self-drive trips, camping, and parks in Zambia, Zimbabwe and Botswana often cost far less than marquee lodges elsewhere, and East Africa’s own parks are reachable overland. Park fees are the main fixed cost, so budget those separately. Travelling in shoulder season and sleeping in budget camps or guesthouses keeps daily spending low while still delivering excellent wildlife.' },
-      { q: 'Are Gulf stopovers in the UAE worth it for budget travellers?', a: 'They can be. Frequent flights make the UAE an easy add-on to a longer journey, and a short stopover lets you see Dubai or Abu Dhabi without committing to an expensive full stay. Lean on free beaches, public transport and self-catering to keep costs in check. Check your entry requirements with the Visa Wizard before counting on a stopover visit.' },
+      { q: 'Are Gulf stopovers in the UAE worth it for budget travellers?', a: 'They can be, but most Kenyans need a UAE visa before they fly. Frequent flights make the UAE an easy add-on to a longer journey, and a short stopover lets you see Dubai or Abu Dhabi without committing to an expensive full stay. Lean on free beaches, public transport and self-catering to keep costs in check. Check your entry requirements with the Visa Wizard before counting on a stopover visit.' },
       { q: 'Which destinations are best reached overland versus by flight?', a: 'Tanzania, Uganda and Rwanda are the classic overland trips from Nairobi, with buses making them very affordable. Ethiopia and the Southern Africa picks are better by flight, while the Asian and Gulf destinations require long-haul travel. Choosing the road for nearby countries and saving flights for distant ones is the core of stretching your shilling on this list.' },
       { q: 'Do I need travel insurance for these trips?', a: 'It is not always mandatory, but for budget travel it is wise — a single clinic visit or cancelled flight can wipe out the savings a careful trip earned. A flexible travel-medical plan lets you cover only your exact travel dates, keeping the cost small. Check whether any destination on your itinerary requires proof of cover before you depart.' },
       { q: 'How do I confirm the visa situation before booking?', a: 'Use the VisitPlane Visa Wizard at /wizard, which gives entry guidance for your specific passport and destination, and review the document checklist for what you may need to prepare. Because rules differ by nationality and change frequently, always confirm the current requirement before booking any non-refundable flights or accommodation, rather than relying on older advice.' },
