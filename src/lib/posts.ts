@@ -7860,10 +7860,10 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: '15-cheapest-countries-to-visit-from-philippines-in-2026',
-    title: '15 Cheapest Countries to Visit from the Philippines in 2026',
-    date: '2026-06-27',
+    title: '15 Cheapest Countries to Visit from the Philippines in 2027',
+    date: '2027-01-02',
     excerpt:
-      'The fifteen cheapest countries to visit from the Philippines in 2026 — where flights and daily costs are lowest, what to see, and how to check the visa for your passport.',
+      'Fifteen budget trips for Filipino passport holders in 2027, with the entry rule for each one, checked January 2027.',
     category: 'Travel Tips',
     readTime: '11 min read',
     coverEmoji: '💸',
@@ -7872,9 +7872,9 @@ export const blogPosts: BlogPost[] = [
     visaLink: '/wizard',
     ctaTitle: 'Check your visa with the VisitPlane Wizard',
     faqs: [
-      { q: 'How many countries can Filipino passport holders visit visa-free?', a: 'Filipino passport holders have visa-free or visa-on-arrival access to a substantial number of countries, including much of ASEAN. The exact list changes, so confirm each destination with the Visa Wizard before you book.' },
+      { q: 'How many countries can Filipino passport holders visit visa-free?', a: 'The count changes, so we do not quote one. On this list, Thailand, Malaysia, Indonesia, Vietnam, Cambodia, Singapore and Morocco need no visa for a short holiday, and the Maldives gives a free visa on arrival. Checked January 2027.' },
       { q: 'Which is the cheapest country to visit from the Philippines?', a: 'Southeast Asian neighbours such as Thailand, Vietnam, Cambodia, and Indonesia usually offer the lowest daily costs and the cheapest flights from Manila or Cebu. Compare live airfares for your dates to find the best-value trip.' },
-      { q: 'Do Filipinos need a visa for Thailand?', a: 'Filipino passport holders typically enjoy visa-free entry to Thailand for short tourist stays, but conditions and limits change. Always confirm the current Philippines to Thailand rule with the Visa Wizard before travel.' },
+      { q: 'Do Filipinos need a visa for Thailand?', a: 'Not for a tourist stay of up to 30 days. Fill in the Thailand Digital Arrival Card before you travel. Rules checked January 2027.' },
       { q: 'When is the cheapest time to visit Southeast Asia from the Philippines?', a: 'Shoulder seasons generally bring lower flight and hotel prices than peak holiday periods. Travelling outside school holidays and major festivals usually stretches a tight budget furthest.' },
       { q: 'How do I choose a destination?', a: 'Match your interest with flight cost, the visa route for your Filipino passport, and the season you can travel.' },
       { q: 'Are these visa-free for my passport?', a: 'Not necessarily — visa rules differ by nationality and change often. Confirm each with the VisitPlane Wizard before booking.' },
