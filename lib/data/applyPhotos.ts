@@ -3,10 +3,7 @@
 // Countries in OWN use our own illustration made with Gemini (public/apply/<ISO3>.webp).
 // The rest use Unsplash photos (Unsplash licence).
 const OWN = new Set([
-  'ARE', 'ARM', 'AUS', 'AZE', 'BHR', 'BRA', 'BTN', 'CAN', 'EGY', 'ETH', 'GBR', 'IDN',
-  'IND', 'KEN', 'KGZ', 'KHM', 'LAO', 'LKA', 'MDA', 'MDG', 'MWI', 'MYS', 'NGA', 'NZL',
-  'OMN', 'PAK', 'PNG', 'SAU', 'THA', 'TJK', 'TZA', 'UGA', 'USA', 'UZB', 'VNM', 'ZMB',
-  'ZWE',
+  'ARE', 'ARM', 'AUS', 'AZE', 'BHR', 'BRA', 'BTN', 'CAN', 'EGY', 'ETH', 'GBR', 'IDN', 'IND', 'ISR', 'KEN', 'KGZ', 'KHM', 'LAO', 'LKA', 'MDA', 'MDG', 'MWI', 'MYS', 'NGA', 'NZL', 'OMN', 'PAK', 'PNG', 'SAU', 'THA', 'TJK', 'TZA', 'UGA', 'USA', 'UZB', 'VNM', 'ZMB', 'ZWE',
 ])
 
 const IDS: Record<string, string> = {
@@ -28,7 +25,7 @@ const IDS: Record<string, string> = {
 // High-resolution set (1200x1800 plus a 600x900 copy), made with Gemini on 2 Jan 2027.
 // Bump the ?v= number when a file is replaced, so caches fetch the new one.
 const SHARP = new Set([
-  'BHR', 'BTN', 'KGZ', 'KHM', 'LKA', 'MDA', 'MDG', 'MYS', 'THA', 'TJK', 'ZWE',
+  'ARE', 'ARM', 'AUS', 'AZE', 'BHR', 'BRA', 'BTN', 'CAN', 'EGY', 'ETH', 'GBR', 'IDN', 'IND', 'ISR', 'KEN', 'KGZ', 'KHM', 'LAO', 'LKA', 'MDA', 'MDG', 'MWI', 'MYS', 'NGA', 'NZL', 'OMN', 'PAK', 'PNG', 'SAU', 'THA', 'TJK', 'TZA', 'UGA', 'USA', 'UZB', 'VNM', 'ZMB', 'ZWE',
 ])
 
 export function applyPhotoSrcSet(iso3: string): string | undefined {
