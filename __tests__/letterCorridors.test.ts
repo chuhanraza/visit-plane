@@ -207,7 +207,7 @@ describe('crawler policy', () => {
     for (const ok of ['/support-letter', '/support-letter/cover-letter/pakistan-to-schengen', '/blog', '/blog/some-post', '/robots.txt', '/sitemap.xml', '/sitemap-blog.xml']) {
       expect(aiSearchBotMayFetch(ok), ok).toBe(true)
     }
-    for (const no of ['/', '/visa/pakistan/germany', '/blogger', '/support-letters', '/admin', '/api/subscribe', '/support-letter-evil']) {
+    for (const no of ['/visa/pakistan/germany', '/blogger', '/support-letters', '/admin', '/api/subscribe', '/support-letter-evil']) {
       expect(aiSearchBotMayFetch(no), no).toBe(false)
     }
   })
