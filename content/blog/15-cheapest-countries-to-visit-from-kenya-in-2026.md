@@ -1,7 +1,7 @@
 ---
-title: "15 Cheapest Countries to Visit from Kenya in 2026"
-date: "2026-06-27"
-excerpt: "From overland East African neighbours to Indian Ocean islands and Gulf stopovers, here are 15 genuinely affordable destinations for Kenyan travellers leaving Nairobi in 2026."
+title: "15 Cheapest Countries to Visit from Kenya in 2027"
+date: "2027-01-02"
+excerpt: "Fifteen budget trips for Kenyan passport holders in 2027, with the entry rule for each one, checked January 2027."
 category: "Travel Tips"
 readTime: "11 min read"
 coverEmoji: "💸"
@@ -9,7 +9,7 @@ coverEmoji: "💸"
 
 ## Quick Answer
 
-For Kenyan travellers leaving Nairobi, the best-value trips in 2026 start close to home: Tanzania, Uganda and Rwanda are reachable overland and easy on the shilling, with Ethiopia adding a short, cheap northern hop. South Africa, Zambia, Zimbabwe and Botswana stretch a budget for safari and city breaks, while Malaysia, Thailand and the UAE offer strong long-haul value. Cost is only half the story, so confirm entry rules with the [Visa Wizard](/wizard) before booking.
+The best-value trips from Nairobi in 2027 start close to home: **Tanzania, Uganda, Rwanda and Ethiopia** need no visa. Further south, **South Africa, Zambia, Zimbabwe, Botswana and Mauritius** are also visa-free for a holiday, and so are **Malaysia and Singapore** in Asia. **Dubai and Thailand** need a visa before you fly. Confirm each rule before you book.
 
 **Related on VisitPlane:** [Visa-free countries for Kenyan passport holders](/blog/visa-free-countries-for-kenya-passport-holders-2026) · [Kenya to Tanzania visa requirements](/visa/Kenya/Tanzania)
 
@@ -20,6 +20,21 @@ For Kenyan travellers leaving Nairobi, the best-value trips in 2026 start close 
 Beyond the region, Southern Africa rewards anyone who plans around shoulder season, and a handful of Asian and Gulf destinations punch above their weight once you land. This is a value guide, not a visa guarantee. Entry requirements differ by passport and change without much warning, so treat every cost note below as a starting point and check the specifics before you commit money.
 
 > **Key takeaway:** The cheapest trips from Kenya usually begin overland or with a short regional flight. Build your shortlist around daily budget feel and travel time first, then confirm the visa situation for your exact passport with the Visa Wizard.
+
+## Entry Rules at a Glance for Kenyan Passports (checked January 2027)
+
+| Country | What you need |
+|---|---|
+| Tanzania, Uganda, Rwanda | No visa (East African Community). |
+| Ethiopia | No visa. |
+| South Africa | No visa, up to 90 days a year. Carry a yellow fever certificate. |
+| Mauritius, Zambia, Zimbabwe, Botswana | No visa, up to 90 days. |
+| Malaysia | No visa, up to 30 days. Fill in the Malaysia Digital Arrival Card first. |
+| Singapore | No visa for a short visit. Fill in the SG Arrival Card first. |
+| Seychelles | No visa, but get the travel authorisation before you fly. |
+| Indonesia | Visa on arrival, up to 30 days. Applying online before you fly is safer. |
+| Thailand | e-Visa before travel. |
+| United Arab Emirates | Visa before travel. Exceptions apply to some holders of foreign residence permits. |
 
 ## Your Cheapest Picks, Ranked
 
@@ -51,8 +66,13 @@ A few common questions from Nairobi-based travellers planning a budget trip.
 
 ## Sources
 
-- VisitPlane Visa Wizard — https://www.visitplane.com/wizard
-- VisitPlane document checklist — https://www.visitplane.com/checklist
-- Confirm current entry rules with each destination's official immigration authority before travel.
+Checked January 2027 against official pages where we could find them, and recent travel reports elsewhere. Confirm with the official service before you travel:
 
-*VisitPlane — visa requirements, decoded in seconds. Free, accurate, always updated. Visa rules and prices change constantly; always confirm the current requirement for your passport before booking.*
+- East African Community: https://www.eac.int/
+- Malaysia Immigration: https://www.imi.gov.my/
+- Singapore ICA: https://www.ica.gov.sg/
+- Indonesia e-Visa: https://evisa.imigrasi.go.id/
+- Thailand e-Visa: https://www.thaievisa.go.th/
+- Seychelles travel authorisation: https://seychelles.govtas.com/
+
+*VisitPlane — visa requirements, decoded in seconds. Visa rules and prices change constantly; always confirm the current requirement for your passport before booking.*

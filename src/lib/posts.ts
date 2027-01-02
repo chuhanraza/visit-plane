@@ -434,10 +434,10 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: '15-cheapest-countries-to-visit-from-kenya-in-2026',
-    title: '15 Cheapest Countries to Visit from Kenya in 2026',
-    date: '2026-06-27',
+    title: '15 Cheapest Countries to Visit from Kenya in 2027',
+    date: '2027-01-02',
     excerpt:
-      'From overland East African neighbours to Indian Ocean islands and Gulf stopovers, here are 15 genuinely affordable destinations for Kenyan travellers leaving Nairobi in 2026.',
+      'Fifteen budget trips for Kenyan passport holders in 2027, with the entry rule for each one, checked January 2027.',
     category: 'Travel Tips',
     readTime: '11 min read',
     coverEmoji: '💸',
