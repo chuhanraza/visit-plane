@@ -1,5 +1,6 @@
 'use client'
 import { useState, useRef, useEffect } from 'react'
+import { createPortal } from 'react-dom'
 
 const ALL_COUNTRIES = [
   { name: 'Afghanistan', code: 'AF', flag: '🇦🇫' },
@@ -323,6 +324,11 @@ export default function CountrySelect({
   const inputRef = useRef<HTMLInputElement>(null)
   const containerRef = useRef<HTMLDivElement>(null)
   const listRef = useRef<HTMLDivElement>(null)
+  const sheetRef = useRef<HTMLDivElement>(null)
+  // Phones get a full-screen list: a small dropdown under the keyboard was hard to scroll.
+  const [isMobile, setIsMobile] = useState(false)
+  // The part of the screen left visible above the on-screen keyboard.
+  const [viewport, setViewport] = useState<{ top: number; height: number } | null>(null)
 
   // The field itself is the search box — while open, its value IS the query.
   // While closed, it shows the selected country's name (or the placeholder).
@@ -358,7 +364,8 @@ export default function CountrySelect({
   // Close on outside click
   useEffect(() => {
     const handleClick = (e: MouseEvent) => {
-      if (containerRef.current && !containerRef.current.contains(e.target as Node)) {
+      const target = e.target as Node
+      if (containerRef.current && !containerRef.current.contains(target) && !sheetRef.current?.contains(target)) {
         setIsOpen(false)
         setSearch('')
       }
@@ -367,12 +374,39 @@ export default function CountrySelect({
     return () => document.removeEventListener('mousedown', handleClick)
   }, [])
 
-  // Focus input when opened
   useEffect(() => {
-    if (isOpen && inputRef.current) {
-      inputRef.current.focus()
+    const query = window.matchMedia('(max-width: 639px)')
+    const update = () => setIsMobile(query.matches)
+    update()
+    query.addEventListener('change', update)
+    return () => query.removeEventListener('change', update)
+  }, [])
+
+  // Focus input when opened (not on phones: the keyboard would hide half the list)
+  useEffect(() => {
+    if (isOpen && !isMobile) inputRef.current?.focus()
+  }, [isOpen, isMobile])
+
+  // Full-screen list: stop the page behind from scrolling and follow the keyboard.
+  useEffect(() => {
+    if (!isOpen || !isMobile) return
+    // iPhone Safari ignores overflow:hidden on the body, so pin the page where it is.
+    const body = document.body
+    const scrollY = window.scrollY
+    const previous = { position: body.style.position, top: body.style.top, width: body.style.width, overflow: body.style.overflow }
+    Object.assign(body.style, { position: 'fixed', top: `-${scrollY}px`, width: '100%', overflow: 'hidden' })
+    const vv = window.visualViewport
+    const fit = () => setViewport(vv ? { top: vv.offsetTop, height: vv.height } : null)
+    fit()
+    vv?.addEventListener('resize', fit)
+    vv?.addEventListener('scroll', fit)
+    return () => {
+      Object.assign(body.style, previous)
+      window.scrollTo({ top: scrollY, behavior: 'instant' })
+      vv?.removeEventListener('resize', fit)
+      vv?.removeEventListener('scroll', fit)
     }
-  }, [isOpen])
+  }, [isOpen, isMobile])
 
   // Scroll highlighted item into view
   useEffect(() => {
@@ -384,8 +418,13 @@ export default function CountrySelect({
 
   const selectCountry = (name: string) => {
     onChange(name)
+    close()
+  }
+
+  const close = () => {
     setIsOpen(false)
     setSearch('')
+    inputRef.current?.blur()
   }
 
   const handleKeyDown = (e: React.KeyboardEvent) => {
@@ -441,6 +480,43 @@ export default function CountrySelect({
   const emptySubText = isDark ? 'text-gray-500' : 'text-gray-400'
   // ────────────────────────────────────────────────────────────────────────────
 
+  const items = filtered.length === 0 ? (
+    <div className="px-4 py-8 text-center">
+      <span className="text-3xl">🔍</span>
+      <p className={`text-sm mt-2 ${emptyText}`}>No country found for &quot;{search}&quot;</p>
+      <p className={`text-xs mt-1 ${emptySubText}`}>Try a different spelling</p>
+    </div>
+  ) : (
+    filtered.map((country, index) => {
+      const isSelected = value === country.name
+      const isHighlighted = !isMobile && index === highlightedIndex
+      return (
+        <button
+          key={`${country.code}-${country.name}-${index}`}
+          type="button"
+          onMouseEnter={() => setHighlightedIndex(index)}
+          onClick={() => selectCountry(country.name)}
+          className={[
+            'w-full flex items-center gap-3',
+            'px-4 py-3 transition-colors duration-100',
+            itemBase,
+            isSelected ? itemSelected : '',
+            !isSelected && isHighlighted ? itemHighlighted : '',
+            'group',
+          ].join(' ')}
+        >
+          {/* Left: flag + name */}
+          <span className="text-xl flex-shrink-0 leading-none">
+            {country.flag}
+          </span>
+          <span className={`text-base font-semibold truncate text-left ${itemNameHover} transition-colors`}>
+            {search ? highlightMatch(country.name, search, isDark) : country.name}
+          </span>
+        </button>
+      )
+    })
+  )
+
   return (
     <div ref={containerRef} className={`relative min-w-0 ${className}`}>
       {label && (
@@ -467,7 +543,10 @@ export default function CountrySelect({
           ref={inputRef}
           type="text"
           disabled={disabled}
-          value={fieldValue}
+          value={isMobile ? value : fieldValue}
+          readOnly={isMobile}
+          inputMode={isMobile ? 'none' : undefined}
+          onClick={() => { if (!disabled) setIsOpen(true) }}
           placeholder={placeholder}
           onFocus={() => { if (!disabled) { setIsOpen(true); setSearch('') } }}
           onChange={e => { setSearch(e.target.value); if (!isOpen) setIsOpen(true) }}
@@ -483,7 +562,7 @@ export default function CountrySelect({
       </div>
 
       {/* ── DROPDOWN ── */}
-      {isOpen && (
+      {isOpen && !isMobile && (
         <div className={[
           'absolute z-50 w-full mt-2',
           'border rounded-2xl overflow-hidden',
@@ -492,42 +571,7 @@ export default function CountrySelect({
 
           {/* Countries list */}
           <div ref={listRef} className={isDark ? 'max-h-[min(16rem,45vh)] overflow-y-auto' : 'max-h-[min(320px,45vh)] overflow-y-auto'}>
-            {filtered.length === 0 ? (
-              <div className="px-4 py-8 text-center">
-                <span className="text-3xl">🔍</span>
-                <p className={`text-sm mt-2 ${emptyText}`}>No country found for &quot;{search}&quot;</p>
-                <p className={`text-xs mt-1 ${emptySubText}`}>Try a different spelling</p>
-              </div>
-            ) : (
-              filtered.map((country, index) => {
-                const isSelected = value === country.name
-                const isHighlighted = index === highlightedIndex
-                return (
-                  <button
-                    key={`${country.code}-${country.name}-${index}`}
-                    type="button"
-                    onMouseEnter={() => setHighlightedIndex(index)}
-                    onClick={() => selectCountry(country.name)}
-                    className={[
-                      'w-full flex items-center gap-3',
-                      'px-4 py-3 transition-colors duration-100',
-                      itemBase,
-                      isSelected ? itemSelected : '',
-                      !isSelected && isHighlighted ? itemHighlighted : '',
-                      'group',
-                    ].join(' ')}
-                  >
-                    {/* Left: flag + name */}
-                    <span className="text-xl flex-shrink-0 leading-none">
-                      {country.flag}
-                    </span>
-                    <span className={`text-base font-semibold truncate text-left ${itemNameHover} transition-colors`}>
-                      {search ? highlightMatch(country.name, search, isDark) : country.name}
-                    </span>
-                  </button>
-                )
-              })
-            )}
+            {items}
           </div>
 
           {/* Footer */}
@@ -537,6 +581,45 @@ export default function CountrySelect({
             </p>
           </div>
         </div>
+      )}
+
+      {/* ── FULL-SCREEN LIST (phones) ── */}
+      {isOpen && isMobile && createPortal(
+        <div
+          ref={sheetRef}
+          role="dialog"
+          aria-modal="true"
+          aria-label={label ?? 'Choose a country'}
+          className={`fixed inset-x-0 z-[1000] flex flex-col ${isDark ? 'bg-[#0f0c29]' : 'bg-white'}`}
+          style={viewport ? { top: viewport.top, height: viewport.height } : { top: 0, bottom: 0 }}
+        >
+          <div className={`flex items-center justify-between px-4 pt-3 ${triggerText}`}>
+            <span className="text-base font-bold">{label ?? 'Choose a country'}</span>
+            <button type="button" onClick={close} className="px-2 py-2 text-base font-bold text-emerald-600">
+              Close
+            </button>
+          </div>
+          <div className="px-4 pb-2">
+            <input
+              type="search"
+              value={search}
+              onChange={e => setSearch(e.target.value)}
+              onKeyDown={handleKeyDown}
+              placeholder="Type a country name"
+              aria-label="Search country"
+              className={`w-full rounded-xl border px-4 py-3 text-base font-semibold outline-none focus:border-[#10B981] ${triggerBase} ${triggerText}`}
+            />
+          </div>
+          <div
+            ref={listRef}
+            onTouchMove={() => { const el = document.activeElement; if (el instanceof HTMLInputElement) el.blur() }}
+            className="min-h-0 flex-1 overflow-y-auto overscroll-contain pb-8"
+            style={{ WebkitOverflowScrolling: 'touch' }}
+          >
+            {items}
+          </div>
+        </div>,
+        document.body,
       )}
     </div>
   )
