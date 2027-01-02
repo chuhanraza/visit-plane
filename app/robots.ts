@@ -1,5 +1,6 @@
 import { MetadataRoute } from 'next'
 import {
+  AI_SEARCH_ALLOWED_PAGES,
   AI_SEARCH_ALLOWED_PREFIXES,
   AI_SEARCH_BOT_USER_AGENTS,
   BLOCKED_BOT_USER_AGENTS,
@@ -30,11 +31,12 @@ export default function robots(): MetadataRoute.Robots {
         allow: ['/', '/api/photo', '/api/og'],
         disallow: PRIVATE,
       },
-      // AI search crawlers: welcome on the letter tool and the blog, nowhere else.
+      // AI search crawlers: welcome on the pages listed in botBlocklist.ts, nowhere else.
+      // "$" means that exact page only.
       // (Most-specific rule wins, so these Allow lines override the Disallow below.)
       {
         userAgent: [...AI_SEARCH_BOT_USER_AGENTS],
-        allow: [...AI_SEARCH_ALLOWED_PREFIXES],
+        allow: [...AI_SEARCH_ALLOWED_PREFIXES, ...AI_SEARCH_ALLOWED_PAGES.map((p) => `${p}$`)],
         disallow: '/',
       },
       // Advisory block for aggressive/non-essential crawlers (SEO scrapers,

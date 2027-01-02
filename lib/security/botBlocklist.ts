@@ -1,3 +1,7 @@
+import { BY_ISO3 } from '@/lib/seo/countries'
+import { visaHref } from '@/lib/seo/visaHref'
+import { IVISA_OFFERED_ROUTES } from '@/src/lib/ivisa-routes'
+
 /**
  * Crawler policy, in two tiers.
  *
@@ -51,11 +55,23 @@ export const AI_SEARCH_BOT_USER_AGENTS = [
   'DuckAssistBot',
 ] as const
 
-/** Path prefixes AI search crawlers may fetch: the letter tool and its guides, and the blog. */
-export const AI_SEARCH_ALLOWED_PREFIXES = ['/support-letter', '/blog'] as const
+/** Path prefixes AI search crawlers may fetch: letter tool, blog, country apply pages. */
+export const AI_SEARCH_ALLOWED_PREFIXES = ['/support-letter', '/blog', '/destinations'] as const
+
+/** Single pages worth citing: home, trust pages and the online-apply visa routes
+ *  (added 2 Jan 2027, now the site is self-hosted). The other ~39,000 pairs stay closed. */
+export const AI_SEARCH_ALLOWED_PAGES: readonly string[] = [
+  '/', '/visa-requirements', '/faq', '/about', '/how-it-works', '/editorial-standards',
+  ...[...IVISA_OFFERED_ROUTES].flatMap((route) => {
+    const [p, d] = route.split('>')
+    const passport = BY_ISO3[p]?.name
+    const destination = BY_ISO3[d]?.name
+    return passport && destination ? [visaHref(passport, destination)] : []
+  }),
+]
 
 /** Exact paths they also need in order to follow the rules and find pages. */
-const AI_SEARCH_ALLOWED_EXACT = new Set(['/robots.txt', '/sitemap.xml', '/sitemap-blog.xml'])
+const AI_SEARCH_ALLOWED_EXACT = new Set(['/robots.txt', '/sitemap.xml', '/sitemap-blog.xml', ...AI_SEARCH_ALLOWED_PAGES])
 
 // Escape regex metacharacters just in case any token above ever contains one.
 function escapeRegExp(s: string): string {
