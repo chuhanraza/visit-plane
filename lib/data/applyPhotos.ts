@@ -25,8 +25,20 @@ const IDS: Record<string, string> = {
   ZMB: '1603201236596-eb1a63eb0ede', ZWE: '1618811308896-d279d72fdf4d',
 }
 
+// High-resolution set (1200x1800 plus a 600x900 copy), made with Gemini on 2 Jan 2027.
+// Bump the ?v= number when a file is replaced, so caches fetch the new one.
+const SHARP = new Set([
+  'BHR', 'BTN', 'KGZ', 'KHM', 'LKA', 'MDA', 'MDG', 'MYS', 'THA', 'TJK', 'ZWE',
+])
+
+export function applyPhotoSrcSet(iso3: string): string | undefined {
+  return SHARP.has(iso3)
+    ? `/apply/${iso3}-600.webp?v=2 600w, /apply/${iso3}.webp?v=2 1200w`
+    : undefined
+}
+
 export function applyPhoto(iso3: string): string | null {
-  if (OWN.has(iso3)) return `/apply/${iso3}.webp`
+  if (OWN.has(iso3)) return `/apply/${iso3}.webp${SHARP.has(iso3) ? '?v=2' : ''}`
   const id = IDS[iso3]
   return id ? `https://images.unsplash.com/photo-${id}?w=500&h=800&fit=crop&q=70&auto=format` : null
 }

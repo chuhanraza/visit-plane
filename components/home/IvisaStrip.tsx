@@ -6,7 +6,7 @@ import { Playfair_Display } from 'next/font/google'
 import { IVISA_OFFERED_ROUTES } from '@/src/lib/ivisa-routes'
 import { affiliateTrackingUrl } from '@/src/lib/affiliates'
 import { BY_ISO3, resolveCountry } from '@/lib/seo/countries'
-import { applyPhoto } from '@/lib/data/applyPhotos'
+import { applyPhoto, applyPhotoSrcSet } from '@/lib/data/applyPhotos'
 import { getPublicClient } from '@/lib/supabase/public'
 
 const cardSerif = Playfair_Display({ subsets: ['latin'], weight: ['700'], display: 'swap' })
@@ -102,6 +102,8 @@ export default function IvisaStrip({ defaultPassport }: { defaultPassport?: stri
                     {photo && (
                       <img
                         src={photo}
+                        srcSet={applyPhotoSrcSet(d.iso3)}
+                        sizes="(min-width: 1360px) 325px, (min-width: 1024px) 24vw, (min-width: 640px) 32vw, 48vw"
                         alt=""
                         loading="lazy"
                         decoding="async"
