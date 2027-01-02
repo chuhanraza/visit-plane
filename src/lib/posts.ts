@@ -10246,10 +10246,10 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: '15-cheapest-countries-to-visit-from-nigeria-in-2026',
-    title: '15 Cheapest Countries to Visit from Nigeria in 2026',
-    date: '2026-07-02',
+    title: '15 Cheapest Countries to Visit from Nigeria in 2027',
+    date: '2027-01-02',
     excerpt:
-      'Fifteen genuinely affordable trips for Nigerian passport holders in 2026 — ranked by visa cost and ease of entry, from free ECOWAS neighbours to Rwanda, Kenya and the Maldives.',
+      'Fifteen budget trips for Nigerian passport holders in 2027, with the entry rule for each one, checked January 2027.',
     category: 'Travel Tips',
     readTime: '13 min read',
     coverEmoji: '💸',
@@ -10259,9 +10259,9 @@ export const blogPosts: BlogPost[] = [
     ctaTitle: 'Check your visa with the VisitPlane Wizard',
     faqs: [
       { q: 'What is the cheapest country to travel to from Nigeria?', a: 'Benin Republic — it is visa-free under ECOWAS and reachable by road from Lagos through the Seme border, so there is no visa fee and no flight cost. Togo and Ghana follow closely on the same visa-free, low-cost logic.' },
-      { q: 'Which countries can Nigerians visit without a visa?', a: 'All ECOWAS states (including Ghana, Benin, Togo, Côte d’Ivoire, Senegal, The Gambia and Cabo Verde) are visa-free for Nigerians, and Rwanda admits African nationals visa-free. Barbados has a visa-waiver arrangement with Nigeria, and São Tomé & Príncipe allows short visa-free stays. Rules change — confirm each route before booking.' },
-      { q: 'Do Nigerians need a visa for Kenya?', a: 'Kenya replaced visas with an electronic travel authorisation (eTA) in 2024, then moved to waive the fee for most African nationals, including Nigerians, for stays of up to about two months. The rules have changed more than once — confirm on the official portal, etakenya.go.ke, before travelling.' },
-      { q: 'Is Dubai cheap to visit from Nigeria?', a: 'It is the priciest pick on our list: the visa is sponsor-applied at roughly AED 350 for 30 days plus service fees, and daily costs are high. Direct flights and stopover deals help, but for pure value the visa-free ECOWAS and East African options win comfortably.' },
+      { q: 'Which countries can Nigerians visit without a visa?', a: 'On this list, ECOWAS neighbours such as Ghana, Benin, Togo, Côte d’Ivoire, Senegal, The Gambia and Cabo Verde need no visa, Rwanda gives free entry for up to 30 days and Kenya needs no visa or eTA for up to 60 days. Rules change, so confirm each one before booking.' },
+      { q: 'Do Nigerians need a visa for Kenya?', a: 'Not for a visit of up to 60 days. Nigeria is on Kenya’s list of countries exempt from the electronic travel authorisation (eTA). For a longer stay, check etakenya.go.ke. Rules checked January 2027.' },
+      { q: 'Is Dubai cheap to visit from Nigeria?', a: 'No. It is the priciest pick on our list, and Nigerian news reports since July 2025 describe tight conditions, including no tourist visa for people aged 18 to 45 travelling alone. Confirm the current position before paying anything.' },
       { q: 'Can Nigerians get a visa on arrival in the Maldives?', a: 'Yes — the Maldives grants all nationalities, including Nigerians, a free 30-day visa on arrival, with proof of accommodation, funds and onward travel plus the pre-arrival traveller declaration. Check your transit airport’s rules, as Gulf and European layovers may need a transit visa.' },
       { q: 'How do I keep travel costs down from Nigeria?', a: 'Book flights early and midweek, travel in shoulder season, favour guesthouses and local food, and never pay twice for a visa: prepare applications properly the first time, and where entry is visa-free, don’t let an agent charge you for a visa that doesn’t exist.' },
     ],
